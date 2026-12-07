@@ -9,7 +9,16 @@ import { pingIndexNow } from "./lib/indexnow.mjs";
 import { renderHero } from "./templates/hero.mjs";
 import { renderPageListe } from "./templates/page-liste.mjs";
 import { renderRss } from "./templates/rss.mjs";
+import { renderSitemap } from "./templates/sitemap.mjs";
 import SILOS from "./config.mjs";
+
+// URLs statiques à inclure dans le sitemap SEO (guides éditoriaux posés hors cron)
+const GUIDES_STATIQUES = [
+  { url: "/rappels-alimentaires/produit-rappele-consomme-que-faire/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
+  { url: "/rappels-alimentaires/remboursement-produit-rappele/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
+  { url: "/guides/scanner-code-barres/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
+  { url: "/guides/yuka-vs-veille-citoyenne/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
+];
 
 const SITE = "https://veillecitoyenne.fr";
 const REPO_ROOT = new URL("../../", import.meta.url).pathname;
@@ -137,6 +146,20 @@ for (const silo of SILOS) {
   }
 }
 await buildRssAlimentaire(allAlertes);
+
+// Sitemap XML dédié au silo SEO (déclaré dans robots.txt comme /sitemap-seo.xml)
+const sitemapEntries = [
+  ...results.map((r) => ({
+    url: r.urlPage,
+    lastmod: r.latestDate ? r.latestDate.slice(0, 10) : new Date().toISOString().slice(0, 10),
+    changefreq: "daily",
+    priority: r.urlPage.endsWith("/rappels-alimentaires/") || r.urlPage.endsWith("/rappels-bebe-enfant/") ? "0.9" : "0.8",
+  })),
+  ...GUIDES_STATIQUES.map((g) => ({ ...g, url: SITE + g.url })),
+];
+const sitemapXml = renderSitemap({ siteUrl: SITE, entries: sitemapEntries });
+writeFileSync(REPO_ROOT + "sitemap-seo.xml", sitemapXml);
+info(`\n✓ sitemap-seo.xml (${sitemapXml.length} octets, ${sitemapEntries.length} URLs)`);
 
 // IndexNow : ping avec toutes les URLs régénérées (clé publique à poser à la racine en <key>.txt)
 // La clé est publique par design IndexNow : le fichier <key>.txt est servi publiquement à la racine du site.

@@ -4,5 +4,6 @@
 User-agent: *
 Allow: /
 
-# Sitemap
+# Sitemaps
 Sitemap: https://veillecitoyenne.fr/sitemap.xml
+Sitemap: https://veillecitoyenne.fr/sitemap-seo.xml

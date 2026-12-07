@@ -94,6 +94,11 @@ export function renderPageListe({
   author = { name: "Rédaction Veille Citoyenne", url: "https://veillecitoyenne.fr/qui-sommes-nous.html" },
 }) {
   const nbAlertes = alertes.length;
+  // Pagination : on affiche au plus 100 rappels sur la page (les plus récents).
+  // La stat "N rappels en cours" garde le total ; les anciens sont dans le RSS silo.
+  const MAX_AFFICHES = 100;
+  const alertesAffichees = alertes.slice(0, MAX_AFFICHES);
+  const trop = alertes.length > MAX_AFFICHES;
   const nbGraves = alertes.filter((a) => a.criticite === "critique").length;
   const dernierRappel = alertes[0]?.date_publication;
   const dernierRelatif = dernierRappel ? tempsRelatif(dernierRappel) : "";
@@ -128,7 +133,7 @@ export function renderPageListe({
       "mainEntity": {
         "@type": "ItemList",
         "numberOfItems": nbAlertes,
-        "itemListElement": alertes.slice(0, 20).map((a, i) => ({
+        "itemListElement": alertesAffichees.slice(0, 20).map((a, i) => ({
           "@type": "ListItem",
           position: i + 1,
           url: urlPage + "#rappel-" + a.fiche,
@@ -145,13 +150,13 @@ export function renderPageListe({
         acceptedAnswer: { "@type": "Answer", text: f.r },
       })),
     },
-    ...alertes.slice(0, 5).map((a) => jsonLdRecall(a, urlPage)),
+    ...alertesAffichees.slice(0, 5).map((a) => jsonLdRecall(a, urlPage)),
   ];
 
   const schemasHtml = schemas.map((s) => `<script type="application/ld+json">${JSON.stringify(s, null, 0)}</script>`).join("\n");
 
   // Liste des alertes (carte produit adaptée de v12_alerte.html)
-  const alertesHtml = alertes.map((a) => `
+  const alertesHtml = alertesAffichees.map((a) => `
       <li class="alert" id="rappel-${esc(a.fiche)}">
         <div class="txt">
           <h3>${esc(a.produit)}</h3>
@@ -311,17 +316,26 @@ ${GTM_BODY}
 <main class="content wrap">
   <div class="block">
     <div class="stats">
-      <div class="stat"><b>${nbAlertes}</b><span>rappels en cours</span></div>
+      <div class="stat"><b>${nbAlertes}</b><span>rappels sur 90 jours</span></div>
       <div class="stat"><b>${nbGraves}</b><span>pour un risque grave</span></div>
       <div class="stat"><b>${dernierRappel ? dateFr(dernierRappel) : "—"}</b><span>dernier rappel publié</span></div>
     </div>
   </div>
 
+  ${nbAlertes === 0 ? `
   <div class="block" id="liste">
-    <h2>Derniers ${esc(sujet)} rappelés</h2>
+    <h2>Aucun rappel actif actuellement</h2>
+    <p>Aucun rappel ne concerne ${esc(sujet)} dans les 90 derniers jours. Nous recommandons d'activer les notifications de l'application pour être prévenu en temps réel dès qu'un nouveau rappel est publié par RappelConso.</p>
+    <p>En attendant, vous pouvez consulter l'historique complet sur <a href="https://rappel.conso.gouv.fr/" target="_blank" rel="noopener">rappel.conso.gouv.fr</a>.</p>
+  </div>
+  ` : `
+  <div class="block" id="liste">
+    <h2>${trop ? `${MAX_AFFICHES} derniers rappels` : `Derniers ${esc(sujet)} rappelés`}</h2>
+    ${trop ? `<p style="font-size:.95rem;color:var(--muted);margin-bottom:12px">Les ${MAX_AFFICHES} rappels les plus récents sont affichés ci-dessous (sur un total de ${nbAlertes} sur 90 jours). L'historique complet est disponible sur <a href="https://rappel.conso.gouv.fr/" target="_blank" rel="noopener">rappel.conso.gouv.fr</a>.</p>` : ""}
     <ul class="alerts">${alertesHtml}
     </ul>
   </div>
+  `}
 
   <div class="block">
     <div class="endcta">

@@ -124,7 +124,13 @@ const SILOS = [
     sujet: "produits chez Lidl",
     titreSujet: "Rappels produits Lidl",
     heroImageAlt: "Veille Citoyenne — Rappels produits chez Lidl",
-    filtre: (a) => contient(a.distributeurs_raw, ["lidl"]),
+    // Lidl distribue massivement sous marques de distributeur (MDD) exclusives.
+    // Un rappel sur ces MDD est un rappel Lidl, même si "Lidl" n'est pas dans distributeurs.
+    filtre: (a) => contient(a.distributeurs_raw, ["lidl"]) || contient(a.marque_raw, [
+      "milbona", "chef select", "deluxe", "vemondo", "pilos", "dulano", "combino",
+      "favorina", "formil", "lupilu", "cien", "esmara", "crivit", "silvercrest",
+      "livarno", "parkside", "ernesto", "freeway", "lidl",
+    ]),
     intro: "Cette page recense les produits rappelés vendus dans les magasins Lidl France, d'après les avis officiels publiés sur RappelConso. Lidl commercialise beaucoup de produits sous marque de distributeur (Milbona, Chef Select, Deluxe, Vemondo), qui apparaissent fréquemment dans les rappels. Chaque fiche indique le lot, la marque et la conduite à tenir.",
     faq: [
       { q: "Comment me faire rembourser un produit rappelé chez Lidl ?", r: "Rapportez le produit à l'accueil d'un magasin Lidl. Le remboursement est obligatoire, avec ou sans ticket de caisse selon la politique du magasin. Lidl rembourse en liquide, par virement ou en bon d'achat selon le montant." },
@@ -134,6 +140,73 @@ const SILOS = [
     related: [
       { url: "/rappels-alimentaires/leclerc/", titre: "Rappels chez Leclerc", resume: "Dernières alertes" },
       { url: "/rappels-alimentaires/carrefour/", titre: "Rappels chez Carrefour", resume: "Dernières alertes" },
+      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Pilier général" },
+    ],
+  },
+  // --- 3 marques industrielles (phase 0 V3) ---
+  {
+    key: "marque-buitoni",
+    slug: "/rappels-alimentaires/buitoni/",
+    isMarque: true,
+    marque: "Buitoni",
+    silo: { label: "Rappels alimentaires", slug: "/rappels-alimentaires/", parentLabel: "Rappels alimentaires", parentSlug: "/rappels-alimentaires/" },
+    sujet: "Buitoni",
+    titreSujet: "Rappels Buitoni",
+    heroImageAlt: "Veille Citoyenne — Rappels des produits Buitoni",
+    filtre: (a) => contient(a.marque_raw, ["buitoni"]) || contient(a.produit, ["buitoni"]),
+    intro: "Cette page recense les rappels de produits Buitoni en cours ou récents en France, d'après RappelConso. La marque, propriété de Nestlé, est inscrite dans la mémoire collective depuis l'affaire des pizzas Fraîch'Up contaminées à E. coli en 2022. Cette page suit en continu les éventuels nouveaux rappels de pizzas, gnocchis, sauces ou autres produits Buitoni.",
+    faq: [
+      { q: "L'affaire Fraîch'Up a-t-elle été résolue ?", r: "Les pizzas Fraîch'Up ont été retirées et l'usine de Caudry a été fermée au printemps 2022 puis démantelée. Une instruction pénale est en cours pour les familles de victimes. La marque Buitoni continue de distribuer d'autres références (gnocchis, pâtes, sauces) qui ne sont pas liées à cette affaire." },
+      { q: "Toutes les pizzas Buitoni ont-elles été retirées ?", r: "Seule la gamme Fraîch'Up a été retirée. Les autres pizzas et produits Buitoni restent en vente, et sont contrôlés comme tout autre produit alimentaire via les procédures RappelConso." },
+      { q: "Comment être prévenu dès qu'un rappel Buitoni est publié ?", r: "L'application Veille Citoyenne envoie une notification en temps réel pour les marques que vous suivez. Ajoutez Buitoni à vos marques surveillées." },
+    ],
+    related: [
+      { url: "/rappels-alimentaires/kinder/", titre: "Rappels Kinder", resume: "Liste à jour" },
+      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Pilier général" },
+      { url: "/rappels-alimentaires/fromages/", titre: "Rappels de fromages", resume: "Produits laitiers" },
+    ],
+  },
+  {
+    key: "marque-kinder",
+    slug: "/rappels-alimentaires/kinder/",
+    isMarque: true,
+    marque: "Kinder",
+    silo: { label: "Rappels alimentaires", slug: "/rappels-alimentaires/", parentLabel: "Rappels alimentaires", parentSlug: "/rappels-alimentaires/" },
+    sujet: "Kinder et Ferrero",
+    titreSujet: "Rappels Kinder et Ferrero",
+    heroImageAlt: "Veille Citoyenne — Rappels des produits Kinder et Ferrero",
+    filtre: (a) => contient(a.marque_raw, ["kinder", "ferrero", "nutella"]) || contient(a.produit, ["kinder", "ferrero rocher", "nutella", "tic tac", "mon chéri"]),
+    intro: "Cette page recense les rappels de produits Kinder et plus largement du groupe Ferrero (Nutella, Ferrero Rocher, Tic Tac, Mon Chéri) en France, d'après RappelConso. La marque Kinder a été massivement rappelée en avril 2022 pour une contamination à la salmonelle en provenance d'une usine belge, principalement sur les chocolats Kinder Surprise, Schoko-Bons et Mini Eggs. Cette page suit les éventuels rappels actuels.",
+    faq: [
+      { q: "L'affaire des chocolats Kinder de 2022 est-elle terminée ?", r: "Les lots concernés en 2022 provenaient de l'usine d'Arlon (Belgique). Ils ont été intégralement retirés et détruits. L'usine a été fermée temporairement puis a repris sa production après mise en conformité." },
+      { q: "Tous les Kinder du commerce ont-ils été retirés ?", r: "Non. Le rappel 2022 concernait uniquement certains lots de Kinder Surprise, Schoko-Bons, Mini Eggs et Happy Moments produits à Arlon. Les autres lots et références Kinder restent en circulation normale." },
+      { q: "Comment être prévenu d'un nouveau rappel Kinder ou Ferrero ?", r: "L'application Veille Citoyenne surveille en temps réel les publications RappelConso. Ajoutez Kinder et Ferrero à vos marques suivies pour recevoir une notification en moins de 2 heures après la publication officielle." },
+    ],
+    related: [
+      { url: "/rappels-alimentaires/buitoni/", titre: "Rappels Buitoni", resume: "Liste à jour" },
+      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Pilier général" },
+      { url: "/rappels-bebe-enfant/", titre: "Rappels bébé & enfant", resume: "Produits enfant" },
+    ],
+  },
+  {
+    key: "marque-perrier",
+    slug: "/rappels-alimentaires/perrier/",
+    isMarque: true,
+    marque: "Perrier",
+    silo: { label: "Rappels alimentaires", slug: "/rappels-alimentaires/", parentLabel: "Rappels alimentaires", parentSlug: "/rappels-alimentaires/" },
+    sujet: "Perrier et Nestlé Waters",
+    titreSujet: "Rappels Perrier et Nestlé Waters",
+    heroImageAlt: "Veille Citoyenne — Rappels Perrier et Nestlé Waters",
+    filtre: (a) => contient(a.marque_raw, ["perrier", "vittel", "contrex", "hepar", "nestlé waters", "nestle waters"]) || contient(a.produit, ["perrier", "vittel", "contrex", "hépar", "hepar"]),
+    intro: "Cette page recense les rappels des eaux minérales du groupe Nestlé Waters (Perrier, Vittel, Contrex, Hépar) en France, d'après RappelConso. La marque Perrier a fait l'objet d'alertes à répétition depuis 2023 sur la qualité microbiologique de ses sources et sur des traitements interdits en eau minérale. Cette page suit les éventuels nouveaux rappels de bouteilles.",
+    faq: [
+      { q: "Est-ce que l'eau Perrier est toujours en vente ?", r: "Oui, Perrier est toujours commercialisée. Des lots précis ont pu être retirés ponctuellement sur des périodes spécifiques, mais la marque continue sa distribution globale. Les fiches RappelConso actives sont visibles sur cette page." },
+      { q: "Pourquoi tant de rappels sur les eaux minérales ces dernières années ?", r: "Les eaux minérales naturelles bénéficient d'un cadre réglementaire strict qui interdit la plupart des traitements, contrairement aux eaux de source. Depuis 2023, plusieurs enquêtes ont mis en lumière des traitements non autorisés ou des contaminations microbiologiques sur des sources Nestlé Waters, conduisant à des rappels." },
+      { q: "Comment être prévenu d'un nouveau rappel d'eau Perrier ou Vittel ?", r: "L'application Veille Citoyenne envoie une notification en temps réel dès qu'un rappel est publié, pour les marques que vous suivez." },
+    ],
+    related: [
+      { url: "/rappels-alimentaires/buitoni/", titre: "Rappels Buitoni", resume: "Liste à jour" },
+      { url: "/rappels-alimentaires/kinder/", titre: "Rappels Kinder et Ferrero", resume: "Liste à jour" },
       { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Pilier général" },
     ],
   },
