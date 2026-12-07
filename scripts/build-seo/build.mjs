@@ -18,6 +18,9 @@ const GUIDES_STATIQUES = [
   { url: "/rappels-alimentaires/remboursement-produit-rappele/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
   { url: "/guides/scanner-code-barres/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
   { url: "/guides/yuka-vs-veille-citoyenne/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
+  { url: "/rappels-automobiles/airbags-takata/", lastmod: "2026-12-07", changefreq: "weekly", priority: "0.9" },
+  { url: "/dossiers/buitoni-2022/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.7" },
+  { url: "/dossiers/kinder-2022/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.7" },
 ];
 
 const SITE = "https://veillecitoyenne.fr";
