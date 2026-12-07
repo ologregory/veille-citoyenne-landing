@@ -54,3 +54,19 @@ jobs:
             git -c push.negotiate=true push origin seo-silo
             echo "✓ Pushé sur seo-silo"
           fi
+
+      - name: Créer issue si échec
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # Ouvre une issue si le workflow a échoué, sauf s'il en existe déjà une ouverte
+          EXISTING=$(gh issue list --label "silo-fail" --state open --json number --jq 'length')
+          if [ "$EXISTING" -eq "0" ]; then
+            gh issue create \
+              --title "⚠️ Silo rebuild en échec — $(date -u +"%Y-%m-%dT%H:%MZ")" \
+              --label "silo-fail" \
+              --body "Le workflow silo-rebuild a échoué.\n\nRun : ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}\n\nVérifier les logs, corriger, et fermer cette issue manuellement une fois résolu. Les runs suivants ne créeront pas de nouvelle issue tant que celle-ci est ouverte."
+          else
+            echo "Issue silo-fail déjà ouverte, pas de nouvelle issue créée"
+          fi

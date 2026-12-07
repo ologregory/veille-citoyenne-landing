@@ -22,6 +22,27 @@ const GUIDES_STATIQUES = [
   { url: "/dossiers/buitoni-2022/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.7" },
   { url: "/dossiers/kinder-2022/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.7" },
   { url: "/arnaques-finances/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.9" },
+  // Guides conversion
+  { url: "/guides/activer-notifications-rappels/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.9" },
+  { url: "/qualite-eau-robinet/ma-commune/", lastmod: "2026-12-07", changefreq: "weekly", priority: "0.8" },
+  { url: "/alertes-medicaments/alerte-personnalisee/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.9" },
+  // Guides arnaques
+  { url: "/arnaques-finances/sentimentale/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
+  { url: "/arnaques-finances/antai-fausse-amende/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
+  { url: "/arnaques-finances/cpf/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
+  { url: "/arnaques-finances/sms-frauduleux/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
+  { url: "/arnaques-finances/faux-conseiller-bancaire/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
+  { url: "/arnaques-finances/victime-que-faire/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
+  { url: "/arnaques-finances/crypto/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
+  { url: "/arnaques-finances/verifier-societe-autorisee/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
+  // Guides Odissé
+  { url: "/epidemies/grippe-cette-semaine/", lastmod: "2026-12-07", changefreq: "weekly", priority: "0.9" },
+  { url: "/epidemies/bronchiolite-nourrisson/", lastmod: "2026-12-07", changefreq: "weekly", priority: "0.9" },
+  { url: "/epidemies/pollen-allergie/", lastmod: "2026-12-07", changefreq: "weekly", priority: "0.8" },
+  // Guides médicaments
+  { url: "/alertes-medicaments/rappel-doliprane/", lastmod: "2026-12-07", changefreq: "weekly", priority: "0.9" },
+  { url: "/alertes-medicaments/penurie-amoxicilline/", lastmod: "2026-12-07", changefreq: "weekly", priority: "0.9" },
+  { url: "/alertes-medicaments/rupture-ozempic/", lastmod: "2026-12-07", changefreq: "weekly", priority: "0.8" },
 ];
 
 const SITE = "https://veillecitoyenne.fr";

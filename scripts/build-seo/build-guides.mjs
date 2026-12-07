@@ -665,8 +665,1107 @@ const guide8 = {
   author: AUTHOR,
 };
 
+// ============================================================================
+// GUIDES CONVERSION BOTTOM-FUNNEL
+// ============================================================================
+
+const guide9 = {
+  slugPage: "/guides/activer-notifications-rappels/",
+  title: "Activer les notifications de rappels sur iPhone et Android",
+  h1: "Activer les notifications de rappels sur iPhone et Android",
+  h1Highlight: "notifications",
+  description: "Comment activer les notifications push pour recevoir instantanément les rappels de produits : procédure iPhone, Android, et choix des catégories à suivre.",
+  eyebrow: "Guide pratique",
+  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Guides", url: SITE + "/guides/" }, { name: "Activer les notifications", url: SITE + "/guides/activer-notifications-rappels/" }],
+  lead: "Les rappels officiels tombent chaque jour, parfois plusieurs par heure sur l'alimentaire. Pour ne pas rater celui qui vous concerne, l'idéal est de recevoir une notification push dès qu'un rappel sort dans un domaine que vous suivez. Voici comment configurer ça en moins de deux minutes.",
+  heroImageUrl: SITE + "/og-image.png",
+  heroImageAlt: "Veille Citoyenne — Activer les notifications",
+  datePublished: NOW, dateModified: NOW,
+  contentHtml: `
+<h2>Prérequis</h2>
+<p>Il vous faut l'application <strong>Veille Citoyenne</strong> installée (gratuite sur iOS et Android). Les notifications utilisent le système natif iOS / Android et respectent vos réglages globaux.</p>
+
+<h2>Sur iPhone (iOS 16+)</h2>
+<ol>
+  <li>Ouvrez l'app Veille Citoyenne.</li>
+  <li>Au premier lancement, iOS vous demande l'autorisation des notifications. Appuyez sur <strong>Autoriser</strong>. Si vous avez refusé, allez dans Réglages iOS → Notifications → Veille Citoyenne → activez "Autoriser les notifications".</li>
+  <li>Dans l'app, allez dans <strong>Mon profil → Catégories suivies</strong>.</li>
+  <li>Sélectionnez les domaines que vous voulez suivre : Alimentation (actif par défaut), et un domaine supplémentaire si vous êtes en version gratuite (Bébé, Médicaments, Automobile, Eau, Arnaques financières…). En Premium, tous les domaines sont actifs.</li>
+  <li>C'est fait. Vous recevrez une notification push dès qu'un rappel concerne un de vos domaines, généralement en moins de 2 heures après la publication officielle.</li>
+</ol>
+
+<h2>Sur Android (12+)</h2>
+<ol>
+  <li>Ouvrez l'app Veille Citoyenne.</li>
+  <li>Android vous demande l'autorisation des notifications. Appuyez sur <strong>Autoriser</strong>. Si refusé : Paramètres Android → Applications → Veille Citoyenne → Notifications → activez.</li>
+  <li>Dans l'app, allez dans <strong>Mon profil → Catégories suivies</strong>, cochez les domaines à surveiller.</li>
+  <li>Si vous utilisez un mode Économie d'énergie, assurez-vous que Veille Citoyenne a le droit de tourner en arrière-plan (Paramètres → Batterie → Veille Citoyenne → Autoriser).</li>
+</ol>
+
+<h2>Personnaliser les alertes</h2>
+<p>Dans l'app, deux niveaux de filtrage sont possibles :</p>
+<ul>
+  <li><strong>Par domaine</strong> : alimentation, bébé, auto, médicaments, eau, air, arnaques, carburant, météo, épidémies.</li>
+  <li><strong>Par gravité</strong> : vous pouvez choisir de n'être notifié que pour les rappels de niveau "critique" (contaminations bactériologiques graves, stop drive…), ou pour tous les rappels y compris les moins graves (allergènes, corps étrangers).</li>
+</ul>
+
+<h2>Suivre une marque ou un distributeur précis</h2>
+<p>Au-delà des domaines, l'app permet de suivre des marques (Nestlé, Lactalis, Buitoni, Picot…) ou des enseignes (Leclerc, Carrefour, Lidl…). Vous ne recevez alors que les rappels qui concernent ces entités.</p>
+
+<h2>Que faire si les notifications ne fonctionnent pas</h2>
+<p>Trois causes fréquentes :</p>
+<ol>
+  <li><strong>Autorisation système refusée</strong> : vérifiez dans les réglages iOS ou Android (voir plus haut).</li>
+  <li><strong>Mode Ne pas déranger actif</strong> : les notifications sont reçues mais silencieuses. Désactivez le mode, ou autorisez l'app à ignorer le Ne pas déranger pour les alertes critiques.</li>
+  <li><strong>Économie d'énergie Android</strong> : l'app peut être bloquée en arrière-plan sur certains constructeurs (Samsung, Xiaomi, Huawei). Ajoutez l'app à la liste blanche.</li>
+</ol>
+`,
+  faq: [
+    { q: "Les notifications sont-elles gratuites ?", r: "Oui. Les notifications pour les catégories gratuites (alimentation + un domaine au choix) sont incluses. La version Premium (3,99 €/mois) débloque toutes les catégories et le scan complet." },
+    { q: "Les notifications fonctionnent-elles hors connexion ?", r: "Non, l'appareil doit avoir une connexion internet pour recevoir les push. Dès qu'il se reconnecte, les notifications manquées sont reçues." },
+    { q: "Puis-je recevoir aussi par email ?", r: "La notification push est la méthode principale. Un résumé quotidien par email est en cours de développement." },
+  ],
+  related: [
+    { url: "/guides/scanner-code-barres/", titre: "Scanner un produit", resume: "Vérification ponctuelle" },
+    { url: "/guides/yuka-vs-veille-citoyenne/", titre: "Yuka vs Veille Citoyenne", resume: "Comparatif" },
+    { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Pilier général" },
+  ],
+  author: AUTHOR,
+};
+
+const guide10 = {
+  slugPage: "/qualite-eau-robinet/ma-commune/",
+  title: "Ma commune : eau non conforme ? Vérifier le dernier relevé Hub'Eau",
+  h1: "Ma commune : eau non conforme ?",
+  h1Highlight: "non conforme",
+  description: "Comment vérifier si l'eau du robinet de votre commune est actuellement non conforme : données Hub'Eau, polluants surveillés (PFAS, pesticides, nitrates, plomb), que faire.",
+  eyebrow: "Guide local",
+  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Qualité de l'eau", url: SITE + "/qualite-eau-robinet/" }, { name: "Ma commune", url: SITE + "/qualite-eau-robinet/ma-commune/" }],
+  lead: "La qualité de l'eau du robinet en France est contrôlée par les ARS (Agences Régionales de Santé) qui publient leurs analyses sur Hub'Eau. Une commune peut être ponctuellement déclarée en non-conformité pour un polluant précis (pesticides, nitrates, PFAS, plomb). Voici comment vérifier la vôtre.",
+  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Eau non conforme ma commune",
+  datePublished: NOW, dateModified: NOW,
+  contentHtml: `
+<h2>Les deux questions auxquelles vous voulez une réponse</h2>
+<p>Quand on cherche "qualité eau ma commune", on veut savoir deux choses :</p>
+<ul>
+  <li><strong>Est-ce qu'il y a une alerte en cours ?</strong> (eau déclarée non conforme sur un polluant, restriction de consommation, interdiction temporaire)</li>
+  <li><strong>Quel est le profil habituel de la commune ?</strong> (niveau de nitrates, pesticides, dureté, chlore…)</li>
+</ul>
+<p>Les deux ne se consultent pas au même endroit. Les alertes actives sont communiquées par la mairie et l'ARS. Le profil habituel est public sur Hub'Eau.</p>
+
+<h2>Consulter Hub'Eau (dernier relevé officiel)</h2>
+<ol>
+  <li>Allez sur <a href="https://hubeau.eaufrance.fr/page/api-qualite-eau-potable" target="_blank" rel="noopener">hubeau.eaufrance.fr</a> ou sur le site <strong>Qualité de l'eau potable</strong> du ministère de la Santé.</li>
+  <li>Entrez le nom de votre commune ou son code postal.</li>
+  <li>Hub'Eau affiche les derniers prélèvements effectués, la date, et le verdict : conforme / non conforme sur chaque paramètre (bactériologique, chimique).</li>
+</ol>
+<p>Note : les ARS prélèvent à des fréquences très variables selon la taille de la commune. Une petite commune peut n'avoir qu'un contrôle par an ; une grande ville en a plusieurs par mois.</p>
+
+<h2>Les polluants les plus surveillés</h2>
+<ul>
+  <li><strong>Nitrates</strong> : agriculture intensive, zones d'élevage. Limite 50 mg/L.</li>
+  <li><strong>Pesticides et métabolites</strong> : traces d'herbicides (atrazine, chlortoluron…) souvent détectées à des niveaux faibles mais persistants.</li>
+  <li><strong>PFAS (polluants éternels)</strong> : les analyses sont obligatoires depuis 2026 pour certains PFAS. Première vague de résultats en cours de publication.</li>
+  <li><strong>Plomb</strong> : plutôt un enjeu de canalisation (anciens tuyaux) que de production.</li>
+  <li><strong>Bactériologie</strong> : E. coli, entérocoques. Rare en France mais déclenche des interdictions immédiates.</li>
+  <li><strong>CVM (chlorure de vinyle monomère)</strong> : issu de certaines canalisations PVC anciennes.</li>
+</ul>
+
+<h2>Que faire si votre commune est en alerte</h2>
+<ul>
+  <li><strong>Restriction de consommation pour une catégorie précise</strong> (nourrissons, femmes enceintes, immunodéprimés) : respectez la restriction tant qu'elle est active. Buvez de l'eau en bouteille pour la préparation des biberons.</li>
+  <li><strong>Interdiction totale</strong> : n'utilisez pas l'eau pour boire, cuisiner, laver des légumes, se brosser les dents. Ne pas faire bouillir — cela n'élimine pas les pesticides, PFAS ou nitrates.</li>
+  <li><strong>Non-conformité pesticide ou PFAS</strong> : dans la majorité des cas, la consommation reste autorisée (la non-conformité est un dépassement de seuil réglementaire qui n'implique pas un danger immédiat). Les autorités sanitaires précisent toujours la portée.</li>
+</ul>
+
+<h2>Être prévenu automatiquement</h2>
+<p>Hub'Eau publie les données mais ne pousse pas d'alerte vers les habitants. L'application <strong>Veille Citoyenne</strong> combine Hub'Eau, VigiEau (sécheresse) et les communiqués ARS pour envoyer une notification dès qu'une alerte concerne votre commune. Vous entrez votre commune une fois, et vous êtes prévenu à chaque incident.</p>
+`,
+  faq: [
+    { q: "L'eau de ma commune est déclarée non conforme, puis-je la boire ?", r: "Cela dépend du paramètre et du degré de dépassement. Pour les paramètres bactériologiques, non. Pour les nitrates et pesticides, souvent oui mais avec restrictions sur les publics sensibles (bébés, femmes enceintes). L'ARS publie systématiquement une consigne précise." },
+    { q: "Pourquoi certains polluants (PFAS, pesticides) peuvent-ils être présents sans alerte ?", r: "Un polluant peut être détecté à un niveau inférieur au seuil réglementaire, ce qui n'est pas une non-conformité. Les seuils sont fixés pour éviter des effets sanitaires, mais la détection à bas niveau peut quand même alerter sur une tendance de fond." },
+    { q: "Hub'Eau est-il à jour ?", r: "Les ARS publient leurs analyses quelques jours à quelques semaines après le prélèvement. La fréquence varie fortement selon la commune. Les très petites communes peuvent n'avoir qu'un contrôle annuel." },
+  ],
+  related: [
+    { url: "/qualite-eau-robinet/", titre: "Qualité de l'eau du robinet", resume: "Pilier général" },
+    { url: "/guides/activer-notifications-rappels/", titre: "Activer les notifications", resume: "Guide app" },
+    { url: "/rappels-alimentaires/", titre: "Rappels alimentaires", resume: "Liste à jour" },
+  ],
+  author: AUTHOR,
+};
+
+const guide11 = {
+  slugPage: "/alertes-medicaments/alerte-personnalisee/",
+  title: "Alerte rupture médicament personnalisée : être prévenu pour votre traitement",
+  h1: "Alerte rupture médicament personnalisée",
+  h1Highlight: "personnalisée",
+  description: "Comment configurer une alerte personnalisée pour votre traitement : surveillance ANSM, rupture d'approvisionnement, rappel de lot, prochaines disponibilités.",
+  eyebrow: "Guide pratique",
+  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Alertes médicaments", url: SITE + "/alertes-medicaments/" }, { name: "Alerte personnalisée", url: SITE + "/alertes-medicaments/alerte-personnalisee/" }],
+  lead: "Les ruptures de médicaments sont devenues fréquentes en France : amoxicilline en hiver, paracétamol, antidiabétiques (Ozempic), traitements de fond. Pour les patients chroniques, dépendre d'un traitement et apprendre sa rupture via le pharmacien est un stress évitable. Voici comment être prévenu en amont.",
+  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Alerte rupture médicament personnalisée",
+  datePublished: NOW, dateModified: NOW,
+  contentHtml: `
+<h2>Quelles ruptures sont tracées ?</h2>
+<p>L'<strong>ANSM</strong> publie en continu deux listes qui concernent les médicaments :</p>
+<ul>
+  <li><strong>Rappels de lots</strong> : un lot précis est retiré pour défaut (contamination, erreur d'étiquetage, défaut de dosage). Rare mais ponctuel.</li>
+  <li><strong>Tensions et ruptures d'approvisionnement</strong> : un médicament est en pénurie nationale ou régionale, avec conseils d'alternative publiés par les autorités sanitaires.</li>
+</ul>
+<p>Les deux sont des sources distinctes. Un médicament peut être en rupture sans que les lots déjà vendus soient rappelés.</p>
+
+<h2>Configurer une alerte pour votre traitement</h2>
+<ol>
+  <li>Dans l'application <strong>Veille Citoyenne</strong>, allez dans <strong>Mon profil → Médicaments suivis</strong>.</li>
+  <li>Entrez le nom commercial (ex. Doliprane, Ventoline, Lévothyrox, Ozempic, Jardiance) ou le principe actif (paracétamol, salbutamol, lévothyroxine, sémaglutide).</li>
+  <li>Vous pouvez aussi ajouter vos ordonnances via le scan de la boîte (code-barres ou Data Matrix).</li>
+  <li>Vous recevez une notification dès que :</li>
+</ol>
+<ul>
+  <li>Un <strong>rappel de lot</strong> est publié pour votre médicament.</li>
+  <li>Une <strong>rupture d'approvisionnement</strong> est annoncée au niveau national ou régional.</li>
+  <li>La situation évolue (retour à la normale, alternative recommandée par l'ANSM).</li>
+</ul>
+
+<h2>Ce qu'il faut faire si votre traitement est en rupture</h2>
+<ul>
+  <li><strong>Ne stoppez pas votre traitement</strong> sans avis médical, même quelques jours. Certains médicaments (anticoagulants, antiépileptiques, insuline, antirejet) demandent une continuité stricte.</li>
+  <li><strong>Contactez votre pharmacien</strong> dès que vous êtes au courant. Il peut souvent proposer une alternative générique, un dosage proche ou une spécialité équivalente disponible.</li>
+  <li><strong>Contactez votre médecin</strong> si le pharmacien n'a pas d'équivalent. Une adaptation d'ordonnance peut être nécessaire.</li>
+  <li><strong>Vérifiez le site de l'ANSM</strong> : pour les médicaments d'intérêt thérapeutique majeur (MITM), l'ANSM publie un point de situation avec les molécules de substitution recommandées.</li>
+</ul>
+
+<h2>Les ruptures récentes les plus notables</h2>
+<ul>
+  <li><strong>Amoxicilline</strong> (antibiotique pédiatrique) : tensions récurrentes en hiver depuis 2022, souvent liées à des problèmes d'approvisionnement mondiaux en matière première.</li>
+  <li><strong>Paracétamol pédiatrique</strong> (Doliprane sirop) : tensions saisonnières en hiver.</li>
+  <li><strong>Ozempic / Wegovy (sémaglutide)</strong> : rupture persistante depuis 2023, liée à une demande massive hors indication initiale (perte de poids).</li>
+  <li><strong>Lévothyrox</strong> : disponibilité stabilisée depuis la nouvelle formule, mais tensions ponctuelles.</li>
+  <li><strong>Insuline (certaines marques)</strong> : tensions logistiques épisodiques.</li>
+</ul>
+
+<h2>Cas particulier : les patients chroniques</h2>
+<p>Pour les affections longue durée (ALD) et les traitements de fond (antidiabétiques, thyroïde, anticoagulants, immunosuppresseurs), vous pouvez demander à votre médecin une ordonnance renouvelable pour 3 mois au lieu de 1, ce qui donne un matelas de sécurité en cas de rupture ponctuelle. Vérifiez avec votre pharmacien si c'est possible pour votre traitement.</p>
+`,
+  faq: [
+    { q: "L'application lit-elle mon ordonnance ?", r: "Non. L'application ne traite pas de données médicales personnelles, elle surveille uniquement la disponibilité des médicaments que vous avez saisis vous-même. Aucune information sur votre traitement n'est transmise à qui que ce soit." },
+    { q: "Mon médicament est en rupture : puis-je le commander sur internet ?", r: "Pour les médicaments avec ordonnance, non. Seules les pharmacies en ligne autorisées (listées sur le site de l'Ordre des pharmaciens) peuvent délivrer. Toute autre source est à risque de contrefaçon." },
+    { q: "Combien de temps dure une rupture en moyenne ?", r: "Variable : quelques jours pour un problème logistique local, plusieurs semaines voire mois pour une pénurie mondiale (amoxicilline, Ozempic). L'ANSM met à jour sa fiche en continu." },
+  ],
+  related: [
+    { url: "/alertes-medicaments/", titre: "Pilier médicaments", resume: "Alertes ANSM" },
+    { url: "/guides/activer-notifications-rappels/", titre: "Activer les notifications", resume: "Guide app" },
+    { url: "/rappels-alimentaires/produit-rappele-consomme-que-faire/", titre: "J'ai mangé un produit rappelé", resume: "Guide pratique" },
+  ],
+  author: AUTHOR,
+};
+
+// ============================================================================
+// GUIDES ARNAQUES (8 pages)
+// ============================================================================
+
+function makeArnaqueGuide({ slug, title, h1, h1Highlight, description, eyebrow = "Guide arnaques", crumbLabel, lead, contentHtml, faq, related }) {
+  return {
+    slugPage: slug, title, h1, h1Highlight, description, eyebrow,
+    breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Arnaques & entreprises", url: SITE + "/arnaques-finances/" }, { name: crumbLabel, url: SITE + slug }],
+    lead, heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — " + title,
+    datePublished: NOW, dateModified: NOW,
+    contentHtml, faq, related, author: AUTHOR,
+  };
+}
+
+const guide12 = makeArnaqueGuide({
+  slug: "/arnaques-finances/sentimentale/",
+  title: "Arnaque sentimentale (arnaque amoureuse) : reconnaître et réagir",
+  h1: "Arnaque sentimentale : comment la reconnaître",
+  h1Highlight: "sentimentale",
+  description: "Arnaque sentimentale (romance scam) : les signaux typiques (demande d'argent, profil idéal, drame en urgence), que faire si vous êtes victime, où signaler.",
+  crumbLabel: "Arnaque sentimentale",
+  lead: "L'arnaque sentimentale (romance scam ou pig-butchering dans sa variante crypto) est l'une des arnaques qui rapporte le plus en France : des centaines de milliers d'euros par victime dans les cas les plus graves. Voici comment la reconnaître.",
+  contentHtml: `
+<h2>Le mécanisme</h2>
+<p>Un escroc crée un faux profil (souvent une personne séduisante, cadre expatrié, militaire en mission, ingénieur à l'étranger) sur un site de rencontre ou un réseau social. Après plusieurs semaines voire mois de messages tendres, apparaît une <strong>demande d'argent</strong> : un drame familial, un investissement à sécuriser, une urgence médicale, des frais de douane, une opération financière à débloquer.</p>
+<p>Dans la variante <strong>pig-butchering</strong>, l'arnaqueur convainc la victime d'investir avec lui en cryptomonnaies via une plateforme (fausse) qui montre des gains fictifs. La victime verse de plus en plus, jusqu'à la rupture brutale du contact et la perte totale.</p>
+
+<h2>Les 7 signaux à connaître</h2>
+<ul>
+  <li><strong>Profil trop parfait</strong> : physique, situation professionnelle, situation familiale (veuf, enfant malade, etc.).</li>
+  <li><strong>Jamais de visioconférence réelle</strong>, ou alors des appels très courts avec des excuses techniques récurrentes.</li>
+  <li><strong>Déclarations amoureuses très rapides</strong>, souvent dans les premières semaines.</li>
+  <li><strong>Impossibilité de se rencontrer</strong> malgré des projets évoqués (visa bloqué, mission prolongée, accident, hôpital).</li>
+  <li><strong>Demande d'argent</strong>, quelle que soit sa forme (virement, cryptomonnaie, cartes cadeau iTunes ou Steam, Western Union).</li>
+  <li><strong>Pression émotionnelle</strong> : "si tu m'aimais vraiment, tu m'aiderais". Isolement progressif : "n'en parle pas à ta famille, ils ne comprendraient pas".</li>
+  <li><strong>Plateforme d'investissement</strong> présentée comme une opportunité unique, avec des gains qui s'affichent en continu sur un tableau de bord.</li>
+</ul>
+
+<h2>Que faire si vous êtes victime</h2>
+<ol>
+  <li><strong>Arrêtez tout contact</strong>. Ne tentez pas de récupérer l'argent vous-même en continuant la relation.</li>
+  <li><strong>Déposez plainte</strong> en gendarmerie ou commissariat. Apportez toutes les preuves (échanges, relevés bancaires, virements).</li>
+  <li><strong>Contactez votre banque</strong> : si des virements sont récents (moins de 24 h), ils peuvent parfois être bloqués.</li>
+  <li><strong>Signalez</strong> sur <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">internet-signalement.gouv.fr</a> et <a href="https://signal.conso.gouv.fr" target="_blank" rel="noopener">signal.conso.gouv.fr</a>.</li>
+  <li><strong>Méfiez-vous des "récupérateurs de fonds"</strong> qui vous démarcheraient ensuite en promettant de récupérer l'argent : c'est une deuxième arnaque.</li>
+  <li><strong>Parlez-en</strong> : associations d'aide aux victimes, France Victimes au 116 006, votre médecin ou un psychologue. Le traumatisme est réel.</li>
+</ol>
+
+<h2>Prévention</h2>
+<p>Ne versez jamais d'argent à une personne rencontrée exclusivement en ligne, quel que soit le motif. Un vrai partenaire ne demande pas de virement. Avant toute transaction, faites une recherche d'image inversée du profil (Google Images) pour vérifier que la photo n'est pas volée. Vérifiez le nom et l'identité dans les registres officiels (associations, entreprises).</p>
+`,
+  faq: [
+    { q: "Comment vérifier qu'une photo de profil n'est pas volée ?", r: "Faites un clic droit sur la photo, enregistrez-la, puis chargez-la sur Google Images (icône appareil photo dans la barre de recherche). Si la photo apparaît sur plusieurs profils avec des noms différents, ou sur un site d'agence de mannequins, c'est très suspect." },
+    { q: "Ma banque peut-elle me rembourser ?", r: "Pour un virement SEPA autorisé, la banque n'est généralement pas tenue de rembourser. Pour un paiement par carte dont vous contestez la validité, un rappel de débit (chargeback) est parfois possible sous 70 jours. Consultez votre banque sans tarder." },
+    { q: "Est-ce que je risque des poursuites si j'ai transféré de l'argent pour un escroc à mon insu ?", r: "Dans certains cas (blanchiment, complicité involontaire), oui — par exemple si vous avez relayé des virements reçus. Déposez plainte vous-même rapidement : la victime qui dénonce bénéficie en général d'une approche compréhensive." },
+  ],
+  related: [
+    { url: "/arnaques-finances/", titre: "Pilier arnaques", resume: "Guide général" },
+    { url: "/arnaques-finances/crypto/", titre: "Arnaque crypto", resume: "Variante pig-butchering" },
+    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'arnaque, que faire", resume: "Démarches" },
+  ],
+});
+
+const guide13 = makeArnaqueGuide({
+  slug: "/arnaques-finances/antai-fausse-amende/",
+  title: "Arnaque ANTAI : fausse amende, SMS ou email à ignorer",
+  h1: "Arnaque ANTAI : fausse amende, comment la reconnaître",
+  h1Highlight: "fausse amende",
+  description: "Arnaque ANTAI : un SMS ou email vous annonce une amende impayée à régler en urgence. Voici comment distinguer le vrai courrier de l'arnaque et que faire.",
+  crumbLabel: "Arnaque ANTAI",
+  lead: "L'Agence Nationale de Traitement Automatisé des Infractions (ANTAI) est l'organisme qui gère la plupart des amendes de la route en France. Son nom est massivement usurpé par des escrocs qui envoient de faux SMS ou emails annonçant une amende impayée.",
+  contentHtml: `
+<h2>Le mécanisme de l'arnaque</h2>
+<p>Vous recevez un SMS ou un email qui ressemble à ceci : <em>"ANTAI : vous avez une amende impayée de 35€. Majoration dans 48h. Réglez ici : antai-amende[.]fr/paiement"</em>. Le site ressemble au site officiel de l'ANTAI, avec un logo, une Marianne, les couleurs du gouvernement. Vous entrez vos coordonnées bancaires pour payer. L'argent part vers un compte frauduleux et vos coordonnées bancaires peuvent être réutilisées pour d'autres fraudes.</p>
+
+<h2>Comment reconnaître une vraie amende</h2>
+<ul>
+  <li><strong>Un courrier papier</strong> est la règle pour les amendes forfaitaires. L'ANTAI envoie des avis de contravention par la Poste, à l'adresse indiquée sur la carte grise.</li>
+  <li><strong>L'URL officielle</strong> est <strong>antai.gouv.fr</strong> ou <strong>stationnement.gouv.fr</strong>. Jamais antai-amende.fr, amende-antai.com, impayee-gov.fr, etc.</li>
+  <li><strong>Les SMS officiels de l'ANTAI sont rares</strong> et ne demandent jamais de paiement dans l'immédiat.</li>
+  <li><strong>Un vrai avis contient le numéro de contravention, la date, le lieu, le véhicule</strong>. Un SMS générique "amende impayée" sans détails est forcément faux.</li>
+  <li><strong>Un vrai mail de relance</strong> provient de @dgfip.finances.gouv.fr ou @antai.gouv.fr, pas d'une adresse gmail ou d'un nom de domaine proche.</li>
+</ul>
+
+<h2>Ce qu'il faut faire</h2>
+<ol>
+  <li><strong>Ne cliquez sur aucun lien</strong> dans le SMS ou l'email.</li>
+  <li><strong>Supprimez le message</strong>.</li>
+  <li><strong>Signalez</strong> le SMS au 33700 (gratuit) en le transférant.</li>
+  <li><strong>Signalez</strong> le site sur <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">internet-signalement.gouv.fr</a>.</li>
+  <li><strong>Si vous avez un doute</strong> sur une vraie amende : allez vous-même sur <a href="https://www.antai.gouv.fr" target="_blank" rel="noopener">antai.gouv.fr</a>, section "Consulter mon dossier", et connectez-vous avec FranceConnect.</li>
+</ol>
+
+<h2>Si vous avez déjà payé</h2>
+<ol>
+  <li><strong>Contactez votre banque immédiatement</strong> pour faire opposition sur votre carte bancaire. Changez vos codes.</li>
+  <li><strong>Déposez plainte</strong> (en ligne ou en commissariat).</li>
+  <li><strong>Surveillez vos comptes</strong> pendant les semaines qui suivent : d'autres prélèvements frauduleux peuvent arriver.</li>
+  <li><strong>Demandez un rappel de débit</strong> à votre banque si le paiement s'est fait par carte (chargeback). Sous conditions, la banque peut rembourser.</li>
+</ol>
+`,
+  faq: [
+    { q: "Comment l'ANTAI a-t-elle obtenu mon numéro de téléphone ?", r: "Elle ne l'a pas. Les escrocs envoient leurs SMS en masse sur des numéros aléatoires ou issus de fuites de données. Recevoir ce SMS ne signifie pas que vous avez une vraie amende." },
+    { q: "Je viens de payer, puis-je récupérer l'argent ?", r: "C'est possible mais rarement rapide. Prévenez votre banque dans les premières heures. Pour un paiement carte, le chargeback peut aboutir dans un délai de 70 jours. Déposez plainte même si la somme est petite — elle contribue à l'enquête." },
+    { q: "Pourquoi tant de gens tombent-ils dans le piège ?", r: "L'arnaque joue sur deux ressorts : la peur d'une majoration légale, et la familiarité avec le logo officiel. Le SMS arrive souvent au moment où la personne est pressée. Le site reproduit l'habillage institutionnel pour endormir la vigilance." },
+  ],
+  related: [
+    { url: "/arnaques-finances/", titre: "Pilier arnaques", resume: "Guide général" },
+    { url: "/arnaques-finances/sms-frauduleux/", titre: "Arnaque SMS colis", resume: "Autre variante" },
+    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'arnaque, que faire", resume: "Démarches" },
+  ],
+});
+
+const guide14 = makeArnaqueGuide({
+  slug: "/arnaques-finances/cpf/",
+  title: "Arnaque CPF : démarchage téléphonique et faux organismes de formation",
+  h1: "Arnaque au CPF (Compte Personnel de Formation)",
+  h1Highlight: "CPF",
+  description: "Arnaque CPF : comment la reconnaître (démarchage téléphonique, formations fictives, vol de droits CPF), nouvelles règles depuis 2023, que faire.",
+  crumbLabel: "Arnaque CPF",
+  lead: "Depuis 2019, l'arnaque au Compte Personnel de Formation (CPF) a coûté des centaines de millions d'euros à l'État français. Des organismes frauduleux soutirent les droits CPF des salariés via un démarchage téléphonique abusif ou de fausses inscriptions. Voici où en sont les règles depuis la loi 2022-1587.",
+  contentHtml: `
+<h2>Les deux formes d'arnaque CPF</h2>
+
+<h3>1. Le démarchage trompeur</h3>
+<p>Un appel ou un SMS vous informe que vos droits CPF vont expirer, ou vous propose une formation "100% financée par le CPF" (anglais, bureautique, permis). L'organisme mobilise vos droits CPF sans que vous suiviez réellement la formation. L'État paie, l'organisme encaisse, vous perdez vos droits.</p>
+
+<h3>2. Le vol d'identité CPF</h3>
+<p>Après avoir obtenu vos identifiants (numéro de sécurité sociale, coordonnées) par phishing ou démarchage, l'escroc crée un dossier à votre nom, inscrit à une formation fictive et récupère la somme. Vous pouvez ne pas vous en rendre compte avant plusieurs mois.</p>
+
+<h2>Les règles depuis 2023</h2>
+<p>La <strong>loi du 19 décembre 2022</strong> a apporté trois changements majeurs :</p>
+<ul>
+  <li><strong>Interdiction totale du démarchage CPF</strong> par téléphone, SMS, email, réseaux sociaux. Si on vous appelle pour une formation CPF, c'est illégal, donc suspect.</li>
+  <li><strong>Reste à charge de 100 €</strong> depuis mai 2024 pour la plupart des formations financées par le CPF (hors publics spécifiques). L'organisme qui prétend un financement "à 100% CPF" sans reste à charge est hors cadre.</li>
+  <li><strong>Authentification obligatoire via FranceConnect+</strong> pour accéder à son compte MonCompteFormation. Plus difficile de voler une identité.</li>
+</ul>
+
+<h2>Comment reconnaître une arnaque</h2>
+<ul>
+  <li><strong>Un appel ou SMS vous propose une formation CPF</strong> : illégal depuis 2023, donc arnaque certaine.</li>
+  <li><strong>On vous propose une formation "financée 100% CPF sans reste à charge"</strong> : hors cadre légal pour la plupart des cas depuis 2024.</li>
+  <li><strong>Un intermédiaire vous demande vos identifiants CPF</strong> ou votre numéro de sécurité sociale.</li>
+  <li><strong>On vous propose un cadeau</strong> (iPhone, bon d'achat, voyage) en échange d'une inscription CPF.</li>
+  <li><strong>Un organisme inconnu vous propose un permis de conduire "à 1€ via le CPF"</strong>.</li>
+</ul>
+
+<h2>Que faire</h2>
+<ul>
+  <li><strong>Ne donnez jamais d'information par téléphone</strong>. Raccrochez.</li>
+  <li><strong>Vérifiez vous-même vos droits</strong> sur <a href="https://www.moncompteformation.gouv.fr" target="_blank" rel="noopener">moncompteformation.gouv.fr</a>, avec FranceConnect+. C'est le seul site officiel.</li>
+  <li><strong>Vérifiez l'organisme de formation</strong> dans le registre public <strong>Qualiopi</strong>.</li>
+  <li><strong>Signalez le démarchage</strong> au <strong>33700</strong> (envoi du SMS gratuit) ou sur la plateforme <strong>SignalConso</strong>.</li>
+  <li><strong>Si vos droits ont été utilisés à votre insu</strong>, contactez immédiatement la Caisse des Dépôts et déposez plainte.</li>
+</ul>
+`,
+  faq: [
+    { q: "On m'a inscrit à une formation CPF sans mon accord, que faire ?", r: "Signalez immédiatement à la Caisse des Dépôts via moncompteformation.gouv.fr. Déposez plainte. Vos droits peuvent être restaurés après enquête." },
+    { q: "Les formations en langues ou bureautique sont-elles toutes des arnaques ?", r: "Non. Elles sont massivement proposées par des organismes légitimes. L'arnaque n'est pas la formation elle-même mais le démarchage illégal ou la fausse inscription. Un organisme Qualiopi qui vous propose spontanément une formation sans que vous l'ayez contacté est toujours à vérifier." },
+    { q: "Je dois payer 100 € de reste à charge, est-ce normal ?", r: "Oui, depuis mai 2024 le reste à charge est de 100 € pour la plupart des formations CPF, sauf exonérations (demandeur d'emploi, bilan de compétences, VAE). Un organisme qui vous dit l'inverse est hors cadre." },
+  ],
+  related: [
+    { url: "/arnaques-finances/", titre: "Pilier arnaques", resume: "Guide général" },
+    { url: "/arnaques-finances/sentimentale/", titre: "Arnaque sentimentale", resume: "Autre variante" },
+    { url: "/arnaques-finances/sms-frauduleux/", titre: "Arnaque SMS", resume: "Autre variante" },
+  ],
+});
+
+const guide15 = makeArnaqueGuide({
+  slug: "/arnaques-finances/sms-frauduleux/",
+  title: "Arnaque SMS : colis, Ameli, amende, carte vitale — les pièges courants",
+  h1: "Arnaque SMS : colis, Ameli, amende, carte vitale",
+  h1Highlight: "SMS",
+  description: "Les arnaques par SMS les plus fréquentes en France : faux colis, faux Ameli, fausse amende ANTAI, fausse carte vitale. Comment les reconnaître et signaler.",
+  crumbLabel: "Arnaque SMS",
+  lead: "L'arnaque par SMS (smishing) est devenue l'arnaque numérique la plus fréquente en France. Un faux message sur un colis, votre Ameli, votre carte vitale ou une amende, suivi d'un lien piégé. Voici les variantes à connaître et les réflexes à avoir.",
+  contentHtml: `
+<h2>Les principales variantes</h2>
+
+<h3>1. Faux colis</h3>
+<p><em>"Votre colis n'a pas pu être livré, cliquez pour reprogrammer : la-poste-livraison-colis[.]com"</em>. Le site demande vos informations personnelles et un paiement de "frais de dédouanement" ou "frais de re-livraison" de quelques euros. Vos coordonnées bancaires sont capturées.</p>
+
+<h3>2. Faux Ameli / CPAM</h3>
+<p><em>"Nouvelle attestation Vitale disponible. Mettez à jour vos informations avant [date] pour conserver vos droits : ameli-verification[.]fr"</em>. Le site récupère numéro de sécu, RIB, carte bancaire.</p>
+
+<h3>3. Fausse amende ANTAI</h3>
+<p>Voir le guide dédié <a href="/arnaques-finances/antai-fausse-amende/">Arnaque ANTAI</a>.</p>
+
+<h3>4. Fausse carte vitale</h3>
+<p><em>"Votre nouvelle carte Vitale est prête, renseignez votre adresse pour la recevoir : carte-vitale-gouv[.]fr"</em>. Même mécanisme : récupération d'informations personnelles + frais de "traitement" prélevés.</p>
+
+<h3>5. Faux impôts</h3>
+<p><em>"Remboursement en attente de 384€. Confirmez vos coordonnées : impots-remboursement[.]fr"</em>. L'ADMINISTRATION fiscale ne demande jamais une confirmation par SMS.</p>
+
+<h3>6. Faux appels bancaires (vishing + smishing)</h3>
+<p>Un SMS vous prévient d'une opération suspecte, puis vous êtes rappelé par un "conseiller" qui vous demande de valider des opérations réelles dépouillant votre compte.</p>
+
+<h2>Comment reconnaître</h2>
+<ul>
+  <li><strong>URL douteuse</strong> : l'URL officielle est courte (laposte.fr, ameli.fr, antai.gouv.fr, impots.gouv.fr). Toute URL avec un tiret, un suffixe inhabituel ou un domaine .com/.info/.fr suspect est un indicateur fort.</li>
+  <li><strong>Urgence imposée</strong> : "sous 24h", "dernière chance", "sinon vos droits sont perdus".</li>
+  <li><strong>Demande de paiement d'une petite somme</strong> (2€, 3€, 5€) : un prétexte pour capturer la carte bancaire.</li>
+  <li><strong>Fautes de français</strong>, formulations bizarres.</li>
+  <li><strong>Expéditeur inconnu ou numéro court étranger</strong>.</li>
+</ul>
+
+<h2>Que faire</h2>
+<ol>
+  <li><strong>Ne cliquez pas</strong>. Supprimez.</li>
+  <li><strong>Transférez le SMS au 33700</strong> (gratuit). Si on vous demande le numéro de l'expéditeur, envoyez-le aussi.</li>
+  <li><strong>Signalez</strong> sur <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">internet-signalement.gouv.fr</a>.</li>
+  <li><strong>Si vous avez un doute</strong> sur un vrai message, allez vous-même sur le site officiel (jamais via le lien du SMS).</li>
+</ol>
+
+<h2>Si vous avez déjà cliqué et saisi des informations</h2>
+<ol>
+  <li><strong>Faites opposition</strong> sur votre carte bancaire immédiatement.</li>
+  <li><strong>Changez vos mots de passe</strong> si vous les avez saisis sur le faux site.</li>
+  <li><strong>Déposez plainte</strong>.</li>
+  <li><strong>Surveillez vos comptes</strong> pendant plusieurs semaines.</li>
+</ol>
+`,
+  faq: [
+    { q: "Pourquoi tant de SMS frauduleux ces dernières années ?", r: "Le smishing est bon marché à envoyer (quelques centimes par SMS) et rapporte vite : il suffit que 1 personne sur 10 000 cliquer et paie pour que l'opération soit rentable. Les escrocs opèrent souvent depuis l'étranger avec des numéros virtuels." },
+    { q: "Mon numéro a-t-il fuité quelque part ?", r: "Probablement, mais souvent sans lien avec votre comportement. Les bases de numéros sont vendues sur le dark web après des fuites de données massives (grandes entreprises, assureurs, opérateurs). Changer de numéro ne règle pas le problème à long terme." },
+    { q: "Le 33700 est-il efficace ?", r: "Oui, à condition que beaucoup de personnes signalent le même numéro. Les opérateurs identifient les numéros utilisés pour du smishing et les bloquent. Signaler reste utile même si vous n'avez pas cliqué." },
+  ],
+  related: [
+    { url: "/arnaques-finances/antai-fausse-amende/", titre: "Arnaque ANTAI", resume: "Variante spécifique" },
+    { url: "/arnaques-finances/", titre: "Pilier arnaques", resume: "Guide général" },
+    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'arnaque", resume: "Démarches" },
+  ],
+});
+
+const guide16 = makeArnaqueGuide({
+  slug: "/arnaques-finances/faux-conseiller-bancaire/",
+  title: "Arnaque au faux conseiller bancaire : spoofing et manipulation",
+  h1: "Arnaque au faux conseiller bancaire",
+  h1Highlight: "faux conseiller",
+  description: "Arnaque au faux conseiller bancaire : spoofing du numéro, prétexte d'opération suspecte, manipulation pour transférer vos fonds sur un \"compte sécurisé\". Que faire.",
+  crumbLabel: "Faux conseiller bancaire",
+  lead: "L'arnaque au faux conseiller bancaire est l'une des plus dommageables en France : pertes moyennes autour de 15 000 € par victime, jusqu'à plusieurs centaines de milliers d'euros dans les cas graves. L'escroc se fait passer pour votre banque et manipule avec un sang-froid remarquable.",
+  contentHtml: `
+<h2>Le mécanisme</h2>
+<ol>
+  <li><strong>Préparation</strong> : l'escroc dispose de vos données (nom, banque, parfois numéros de compte) obtenues par une fuite ou un précédent phishing.</li>
+  <li><strong>Mise en scène</strong> : vous recevez un SMS ou un email alarmant ("opération suspecte sur votre compte"). Peu après, votre téléphone sonne. Le numéro affiché est celui de votre banque (spoofing : la technique falsifie l'identifiant d'appelant).</li>
+  <li><strong>Persuasion</strong> : le "conseiller" vous explique calmement qu'une opération frauduleuse est en cours et qu'il faut la bloquer avec vous. Il connaît votre nom, votre banque, des détails vraisemblables.</li>
+  <li><strong>Action</strong> : il vous demande de valider des opérations sur votre application bancaire — soi-disant pour "annuler" les mouvements suspects. En réalité, vous validez des virements vers des comptes qu'il contrôle, ou l'ajout de bénéficiaires frauduleux.</li>
+  <li><strong>Pression temporelle</strong> : "ne raccrochez pas, c'est urgent", "ne contactez personne, l'enquête est en cours".</li>
+</ol>
+
+<h2>Ce qui doit vous alerter immédiatement</h2>
+<ul>
+  <li><strong>Le conseiller vous demande de valider une opération</strong> via votre application sécurisée ou de communiquer un code reçu par SMS.</li>
+  <li><strong>On vous demande vos codes d'accès</strong> (jamais un vrai conseiller ne le fait).</li>
+  <li><strong>On vous demande de virer de l'argent vers un "compte sécurisé"</strong> ou un "compte tampon". Ce compte n'existe pas dans les banques : les vraies banques ne font pas transiter de l'argent pour "le mettre à l'abri".</li>
+  <li><strong>Pression extrême</strong> à ne raccrocher sous aucun prétexte, à ne pas contacter la famille, un avocat, la police.</li>
+  <li><strong>Discours anormalement calme</strong> et professionnel, mais insistant.</li>
+</ul>
+
+<h2>La bonne réaction</h2>
+<ol>
+  <li><strong>Raccrochez</strong>. Dites simplement "je vais vous rappeler" et coupez.</li>
+  <li><strong>Appelez vous-même votre banque</strong> via le numéro imprimé au dos de votre carte bancaire. Ne rappelez pas le numéro qui vient de vous appeler.</li>
+  <li><strong>Vérifiez</strong> avec le vrai conseiller. Dans 99% des cas, aucun incident n'est en cours.</li>
+</ol>
+
+<h2>Si vous avez déjà validé une opération</h2>
+<ol>
+  <li><strong>Contactez immédiatement votre banque</strong> par téléphone et par email, avec preuve. Demandez l'annulation urgente des virements.</li>
+  <li><strong>Déposez plainte</strong> le jour même. Un délai rapide aide pour une éventuelle procédure de retour des fonds.</li>
+  <li><strong>Le droit au remboursement bancaire</strong> : si vous avez été victime d'une fraude dont la cause est un détournement de vos codes (spoofing), votre banque doit en principe vous rembourser. Depuis 2024, les banques ont une obligation renforcée sur ce point. Si votre banque refuse, saisissez le <strong>Médiateur de l'ACPR</strong>.</li>
+  <li><strong>Changez tous vos mots de passe bancaires</strong>, demandez une nouvelle carte, activez l'authentification forte sur tous vos comptes.</li>
+</ol>
+`,
+  faq: [
+    { q: "Comment le voleur connaît-il mon nom et ma banque ?", r: "Souvent par une fuite de données antérieure (banque, assureur, grande enseigne). Cela ne signifie pas que votre banque est complice : c'est une donnée volée ailleurs et achetée sur des marchés illégaux." },
+    { q: "Ma banque doit-elle me rembourser ?", r: "Oui dans la plupart des cas de spoofing suivi de fraude non autorisée, en vertu de l'article L.133-18 du Code monétaire et financier et de la directive DSP2. Si votre banque refuse ou tarde, saisissez le Médiateur de l'ACPR, gratuit et compétent." },
+    { q: "Que faire si la banque prétend que \"j'ai validé l'opération\" ?", r: "C'est précisément le mécanisme de l'arnaque : la validation a été faite mais obtenue par tromperie. Ce n'est pas de la négligence si vous avez été manipulé par un spoofing crédible. Insistez, saisissez le médiateur, consultez une association de consommateurs." },
+  ],
+  related: [
+    { url: "/arnaques-finances/", titre: "Pilier arnaques", resume: "Guide général" },
+    { url: "/arnaques-finances/sms-frauduleux/", titre: "Arnaque SMS", resume: "Phase initiale" },
+    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'arnaque", resume: "Démarches" },
+  ],
+});
+
+const guide17 = makeArnaqueGuide({
+  slug: "/arnaques-finances/victime-que-faire/",
+  title: "J'ai été victime d'une arnaque financière : les démarches urgentes",
+  h1: "Victime d'une arnaque : les démarches",
+  h1Highlight: "démarches",
+  description: "Victime d'une arnaque financière : les 8 démarches à faire dans les 72 premières heures pour maximiser les chances de récupérer les fonds et sanctionner l'escroc.",
+  crumbLabel: "Victime : que faire",
+  lead: "Vous venez de réaliser que vous avez été victime d'une arnaque financière. La rapidité des premières démarches conditionne fortement vos chances de récupérer tout ou partie de l'argent. Voici la marche à suivre.",
+  contentHtml: `
+<h2>Les 72 premières heures sont cruciales</h2>
+<p>Les procédures bancaires de recouvrement sont rapides mais fenêtrées. Un virement SEPA peut parfois être bloqué s'il n'est pas encore exécuté. Un paiement carte peut faire l'objet d'un rappel de débit (chargeback) dans un délai court.</p>
+
+<h2>Étape 1 : opposition et sécurisation</h2>
+<ul>
+  <li><strong>Carte bancaire</strong> : opposition immédiate via votre application bancaire, ou le numéro d'opposition imprimé au dos de la carte (24/7).</li>
+  <li><strong>Virement SEPA</strong> : contactez votre banque, demandez le gel si le virement n'est pas encore exécuté.</li>
+  <li><strong>Codes d'accès</strong> : changez tous vos mots de passe (banque, impôts, Ameli, messagerie). Activez l'authentification forte partout.</li>
+</ul>
+
+<h2>Étape 2 : déposer plainte</h2>
+<ul>
+  <li>Allez au commissariat ou en gendarmerie avec toutes les preuves (échanges, captures d'écran, relevés, preuves de virement).</li>
+  <li>Ou utilisez <a href="https://www.pre-plainte-en-ligne.gouv.fr" target="_blank" rel="noopener">pre-plainte-en-ligne.gouv.fr</a> pour préparer le dossier à l'avance.</li>
+  <li>Un récépissé de plainte vous est remis : conservez-le, vous en aurez besoin pour la banque et votre assurance.</li>
+</ul>
+
+<h2>Étape 3 : signaler à l'autorité compétente</h2>
+<ul>
+  <li><strong>Arnaque à l'investissement</strong> (faux livret, crypto, Forex, placement atypique) : signalez à l'<strong>AMF</strong> (Épargne Info Service : 01 53 45 62 00).</li>
+  <li><strong>Arnaque bancaire / crédit</strong> : signalez à l'<strong>ACPR</strong>.</li>
+  <li><strong>Arnaque à la consommation</strong> (faux site, SMS, démarchage) : <a href="https://signal.conso.gouv.fr" target="_blank" rel="noopener">signal.conso.gouv.fr</a>.</li>
+  <li><strong>Contenu internet illicite</strong> : <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">internet-signalement.gouv.fr</a>.</li>
+  <li><strong>Démarchage téléphonique</strong> : <strong>33700</strong> ou Bloctel.</li>
+</ul>
+
+<h2>Étape 4 : écrire à votre banque en recommandé</h2>
+<p>Au-delà du contact téléphonique, envoyez un courrier recommandé avec accusé de réception. Rappelez les faits, joignez le récépissé de plainte, demandez explicitement le remboursement.</p>
+<p>Depuis la DSP2 et le Code monétaire et financier, la banque doit vous rembourser les opérations non autorisées sauf négligence grave de votre part. Un spoofing crédible n'est pas une négligence grave.</p>
+
+<h2>Étape 5 : saisir le médiateur si la banque refuse</h2>
+<ul>
+  <li><strong>Médiateur bancaire</strong> interne à votre banque (coordonnées sur votre convention de compte).</li>
+  <li><strong>Médiateur de l'ACPR</strong> si celui de la banque ne répond pas ou refuse.</li>
+  <li><strong>Médiateur national de la consommation</strong>.</li>
+</ul>
+<p>La médiation est gratuite. L'avis du médiateur n'est pas contraignant mais influence fortement la décision.</p>
+
+<h2>Étape 6 : protéger votre identité</h2>
+<p>Si l'escroc a obtenu votre numéro de sécurité sociale, votre pièce d'identité ou des documents personnels :</p>
+<ul>
+  <li>Signalez un vol d'identité à la gendarmerie.</li>
+  <li>Alertez votre Caisse d'Assurance Maladie, votre employeur, votre banque.</li>
+  <li>Surveillez les ouvertures de compte à votre nom (demandez un extrait du FICOBA auprès du fisc).</li>
+</ul>
+
+<h2>Étape 7 : attention aux "récupérateurs de fonds"</h2>
+<p>Dans les semaines qui suivent, vous pourriez être démarché par un "cabinet de récupération de fonds" ou un "avocat" qui promet de récupérer l'argent moyennant une avance. <strong>C'est une deuxième arnaque qui cible les victimes</strong>. Aucun professionnel sérieux ne demande d'avance. Si vous voulez vous faire assister, prenez conseil auprès d'une association reconnue (France Victimes au 116 006, UFC-Que Choisir, Fédération Française des Usagers de la Banque).</p>
+
+<h2>Étape 8 : soutien psychologique</h2>
+<p>Le choc financier et moral est réel. France Victimes (116 006) offre un soutien gratuit. Parlez-en à votre entourage, votre médecin, un psychologue. La honte est une réaction normale mais ne doit pas vous isoler.</p>
+`,
+  faq: [
+    { q: "Dans quel délai dois-je agir ?", r: "Le plus vite possible. L'opposition bancaire doit être faite dans les heures qui suivent. La plainte doit être déposée dans les 48-72 heures idéalement. Pour les paiements par carte, la contestation peut être faite jusqu'à 70 jours après le débit." },
+    { q: "Ma banque refuse de me rembourser, est-ce normal ?", r: "Non. En cas d'opération non autorisée (spoofing, fraude), la banque doit rembourser sauf négligence grave prouvée. Si elle refuse, saisissez systématiquement le médiateur. 60 % des médiations aboutissent favorablement à la victime." },
+    { q: "Vais-je récupérer l'argent ?", r: "Dans les cas de fraude bancaire (faux conseiller, spoofing), les chances sont réelles. Dans les cas d'arnaque à l'investissement (crypto, forex) où vous avez volontairement transféré l'argent, le recouvrement est très rare mais pas impossible via la justice internationale, sur le long terme." },
+  ],
+  related: [
+    { url: "/arnaques-finances/", titre: "Pilier arnaques", resume: "Guide général" },
+    { url: "/arnaques-finances/faux-conseiller-bancaire/", titre: "Faux conseiller bancaire", resume: "Cas spécifique" },
+    { url: "/arnaques-finances/sentimentale/", titre: "Arnaque sentimentale", resume: "Cas spécifique" },
+  ],
+});
+
+const guide18 = makeArnaqueGuide({
+  slug: "/arnaques-finances/crypto/",
+  title: "Arnaque crypto : plateforme bidon, pig-butchering, faux trading",
+  h1: "Arnaque crypto : les pièges courants",
+  h1Highlight: "crypto",
+  description: "Arnaques aux cryptomonnaies : faux brokers, pig-butchering, faux rug pull, faux experts. Comment reconnaître et vérifier via la liste noire AMF.",
+  crumbLabel: "Arnaque crypto",
+  lead: "L'arnaque aux cryptomonnaies représente aujourd'hui les plus grosses pertes financières individuelles signalées à l'AMF en France : parfois des centaines de milliers d'euros par victime. Voici les mécanismes les plus répandus et comment les éviter.",
+  contentHtml: `
+<h2>Les quatre arnaques crypto les plus fréquentes</h2>
+
+<h3>1. Faux broker ou fausse plateforme de trading</h3>
+<p>Un site d'apparence professionnelle promet des rendements rapides et élevés en Bitcoin, Ethereum ou altcoin. Les gains sont fictifs (un faux tableau de bord montre votre portefeuille qui grossit). Au retrait, des "frais de déblocage" vous sont demandés. Ils ne débloquent rien. Finalement le contact disparaît.</p>
+
+<h3>2. Pig-butchering (variante crypto de l'arnaque sentimentale)</h3>
+<p>Une relation en ligne (Tinder, Bumble, WhatsApp) débouche progressivement sur un "conseil d'investissement" en crypto via une plateforme recommandée par la personne. L'arnaqueur vous accompagne, les premiers "gains" sont retirables pour vous rassurer, puis des versements de plus en plus importants sont encouragés. À la fin, la plateforme est inaccessible et la "relation" disparaît.</p>
+
+<h3>3. Faux expert crypto sur les réseaux sociaux</h3>
+<p>Un influenceur ou un faux "trader" sur TikTok, Instagram, YouTube promeut un token obscur ou invite à rejoindre un groupe Telegram payant. Dans la plupart des cas, il s'agit soit d'un pump-and-dump (le token est manipulé, l'influenceur vend quand les abonnés achètent), soit d'un faux broker promu contre commission.</p>
+
+<h3>4. Rug pull et faux memecoin</h3>
+<p>Un token viral est créé, les créateurs communiquent intensément pour attirer les acheteurs, puis retirent brutalement toute la liquidité du pool et disparaissent. Le token devient invendable et vaut zéro.</p>
+
+<h2>Comment vérifier avant d'investir</h2>
+<ul>
+  <li><strong>Vérifiez la plateforme sur la liste noire AMF</strong> : <a href="https://www.amf-france.org/" target="_blank" rel="noopener">amf-france.org</a>, section Listes noires. La section dédiée aux cryptoactifs s'enrichit chaque mois.</li>
+  <li><strong>Vérifiez que l'acteur est enregistré PSAN</strong> (Prestataire de Services sur Actifs Numériques) en France, via la liste positive de l'AMF.</li>
+  <li><strong>Méfiez-vous de tout rendement garanti</strong> en crypto : la volatilité rend impossible une promesse de rendement.</li>
+  <li><strong>Méfiez-vous des "coachs" qui vous guident vers une plateforme spécifique</strong> : le coach gagne à vous faire verser.</li>
+</ul>
+
+<h2>Que faire si vous êtes victime</h2>
+<p>Voir le guide détaillé <a href="/arnaques-finances/victime-que-faire/">Victime d'arnaque : les démarches</a>. Spécifiquement pour la crypto :</p>
+<ul>
+  <li><strong>Le traçage est possible</strong> pour les transactions sur blockchain publique (Bitcoin, Ethereum), mais long et coûteux. Les enquêteurs spécialisés existent (gendarmerie C3N).</li>
+  <li><strong>Déposez plainte avec le maximum de preuves</strong> : historique des transactions, adresses de wallet concernées, échanges avec l'escroc.</li>
+  <li><strong>Signalez à l'AMF</strong> et sur <a href="https://signal.conso.gouv.fr" target="_blank" rel="noopener">signal.conso.gouv.fr</a>.</li>
+  <li><strong>Attention aux faux récupérateurs</strong> qui prétendent retracer vos bitcoins contre avance : deuxième arnaque.</li>
+</ul>
+`,
+  faq: [
+    { q: "Le bitcoin est-il une arnaque ?", r: "Non. Le bitcoin est un actif numérique volatile mais parfaitement légal. L'arnaque n'est pas la cryptomonnaie, mais la manière dont certains acteurs manipulent les épargnants pour qu'ils achètent via eux ou via de fausses plateformes." },
+    { q: "Comment récupérer des cryptomonnaies perdues ?", r: "Techniquement, c'est très difficile. Si les fonds ont transité par une plateforme d'échange régulée, celle-ci peut parfois geler et restituer après décision de justice. Sinon, le dépôt de plainte reste utile mais le recouvrement est rare." },
+    { q: "Quelles plateformes crypto sont sûres en France ?", r: "Les Prestataires de Services sur Actifs Numériques (PSAN) enregistrés auprès de l'AMF. La liste positive est publique sur amf-france.org. Un acteur enregistré PSAN n'est pas une garantie de sécurité ou de gain, mais c'est le minimum réglementaire." },
+  ],
+  related: [
+    { url: "/arnaques-finances/", titre: "Pilier arnaques", resume: "Guide général" },
+    { url: "/arnaques-finances/sentimentale/", titre: "Arnaque sentimentale", resume: "Variante pig-butchering" },
+    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'arnaque", resume: "Démarches" },
+  ],
+});
+
+const guide19 = makeArnaqueGuide({
+  slug: "/arnaques-finances/verifier-societe-autorisee/",
+  title: "Vérifier qu'une société financière est autorisée avant de placer",
+  h1: "Vérifier qu'une société financière est autorisée",
+  h1Highlight: "autorisée",
+  description: "Comment vérifier qu'une société qui vous propose un placement, un crédit ou de l'assurance est autorisée à exercer en France : REGAFI, GECO, ORIAS.",
+  crumbLabel: "Vérifier une société autorisée",
+  lead: "Avant de confier le moindre euro à une société financière démarchée (placement, crédit, assurance, courtier), vérifiez qu'elle est autorisée à exercer en France. Trois registres publics permettent de le faire gratuitement en moins d'une minute.",
+  contentHtml: `
+<h2>Les trois registres à utiliser</h2>
+
+<h3>REGAFI (ACPR) — banques, sociétés de crédit, assurances</h3>
+<p><strong>Qui</strong> : banques, sociétés de crédit, établissements de paiement, assureurs.<br>
+<strong>Accès</strong> : <a href="https://acpr.banque-france.fr/" target="_blank" rel="noopener">acpr.banque-france.fr</a>, section "REGAFI".<br>
+<strong>Comment vérifier</strong> : entrez le nom de la société. Si elle y apparaît, elle est autorisée. Vérifiez aussi l'adresse et le dirigeant indiqués, qui doivent correspondre à ce que vous a dit le démarcheur.</p>
+
+<h3>GECO (AMF) — gestion d'actifs, fonds, conseils en investissement</h3>
+<p><strong>Qui</strong> : sociétés de gestion, fonds d'investissement, conseillers en investissements financiers (CIF), PSAN (prestataires crypto).<br>
+<strong>Accès</strong> : <a href="https://www.amf-france.org/" target="_blank" rel="noopener">amf-france.org</a>, section "Protéger son épargne".<br>
+<strong>Comment vérifier</strong> : saisissez le nom. L'AMF indique si la société est agréée, enregistrée, ou absente.</p>
+
+<h3>ORIAS — intermédiaires en assurance et finances</h3>
+<p><strong>Qui</strong> : courtiers en assurance, courtiers en crédit, courtiers en opérations de banque, intermédiaires en financement participatif.<br>
+<strong>Accès</strong> : <a href="https://www.orias.fr" target="_blank" rel="noopener">orias.fr</a>.<br>
+<strong>Comment vérifier</strong> : le courtier doit figurer dans l'ORIAS avec le numéro qui lui est attribué. Toute société qui se présente comme courtier sans numéro ORIAS exerce illégalement.</p>
+
+<h2>Signaux complémentaires à vérifier</h2>
+<ul>
+  <li><strong>Immatriculation INSEE</strong> : vérifiez sur <a href="https://annuaire-entreprises.data.gouv.fr" target="_blank" rel="noopener">annuaire-entreprises.data.gouv.fr</a> que la société existe légalement, avec son SIREN, sa date de création, sa forme juridique. Attention : avoir un SIREN ne suffit pas pour exercer une activité financière réglementée.</li>
+  <li><strong>Site web</strong> : regardez le certificat SSL, la date de création du domaine (via whois), la cohérence des mentions légales, l'adresse postale réelle. Un site récent (créé il y a quelques semaines) pour une activité financière est suspect.</li>
+  <li><strong>Avis en ligne</strong> : vérifiez Google, Trustpilot, les forums spécialisés. Attention aux faux avis élogieux, souvent générés en masse.</li>
+  <li><strong>Liste noire AMF</strong> : vérifiez en parallèle que la société n'y figure pas (c'est différent de REGAFI/GECO : la liste noire concerne les acteurs <em>non autorisés</em>, REGAFI/GECO les <em>autorisés</em>).</li>
+</ul>
+
+<h2>Que faire si la société est absente des registres</h2>
+<p>Si une société vous propose un placement, un crédit ou de l'assurance et qu'elle n'apparaît ni sur REGAFI, ni sur GECO, ni sur ORIAS, <strong>elle est très probablement non autorisée et ne doit pas commercialiser son offre en France</strong>.</p>
+<ul>
+  <li><strong>Ne versez aucun euro</strong>.</li>
+  <li><strong>Signalez</strong> à l'AMF (Épargne Info Service : 01 53 45 62 00) ou à l'ACPR selon le type d'offre.</li>
+  <li><strong>Signalez</strong> sur <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">internet-signalement.gouv.fr</a>.</li>
+</ul>
+
+<h2>Cas particuliers des sociétés étrangères</h2>
+<p>Une société basée dans un autre pays de l'Union européenne peut commercialiser en France sous le régime de la libre prestation de services (LPS). Elle doit alors être autorisée dans son pays <em>et</em> notifiée en France. Cette notification apparaît également dans REGAFI ou GECO. Une société basée hors UE qui démarche des Français est, dans la quasi-totalité des cas, hors du cadre légal français.</p>
+`,
+  faq: [
+    { q: "Une société étrangère peut-elle commercialiser légalement en France ?", r: "Oui, si elle est agréée dans un pays de l'Union européenne et a notifié son activité à l'AMF ou l'ACPR française (libre prestation de services). Hors UE, c'est rarement le cas. Vérifiez toujours la présence dans les registres français." },
+    { q: "La société est dans REGAFI mais me propose un rendement de 8 %, est-ce fiable ?", r: "L'enregistrement REGAFI ne garantit ni le rendement, ni l'absence de risque. C'est une condition nécessaire mais non suffisante. Croisez avec d'autres signaux (ancienneté, notoriété, avis, cohérence du discours). Un rendement garanti élevé reste un drapeau rouge, même pour une société agréée." },
+    { q: "Je soupçonne une société non autorisée, qui prévenir ?", r: "L'AMF ou l'ACPR selon le type d'offre. Signalez aussi sur signal.conso.gouv.fr et internet-signalement.gouv.fr. Même si vous n'avez pas été victime, le signalement aide à constituer un dossier d'enquête." },
+  ],
+  related: [
+    { url: "/arnaques-finances/", titre: "Pilier arnaques", resume: "Guide général" },
+    { url: "/arnaques-finances/crypto/", titre: "Arnaque crypto", resume: "Variante" },
+    { url: "/arnaques-finances/sentimentale/", titre: "Arnaque sentimentale", resume: "Variante" },
+  ],
+});
+
+// ============================================================================
+// GUIDES ODISSÉ (3 pages)
+// ============================================================================
+
+const guide20 = {
+  slugPage: "/epidemies/grippe-cette-semaine/",
+  title: "Grippe en France cette semaine : bulletin épidémiologique",
+  h1: "Grippe en France cette semaine",
+  h1Highlight: "cette semaine",
+  description: "Point sur la circulation de la grippe en France cette semaine : niveau épidémique, régions les plus touchées, symptômes à surveiller, conseils de prévention.",
+  eyebrow: "Épidémies",
+  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Épidémies", url: SITE + "/epidemies/" }, { name: "Grippe cette semaine", url: SITE + "/epidemies/grippe-cette-semaine/" }],
+  lead: "Santé Publique France publie chaque semaine un bulletin sur la circulation des virus respiratoires en France (grippe, bronchiolite, Covid). Voici où consulter les données et comment les interpréter.",
+  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Grippe cette semaine",
+  datePublished: NOW, dateModified: NOW,
+  contentHtml: `
+<div class="callout"><p><b>Page à mise à jour hebdomadaire</b> — Les chiffres et la phase épidémique évoluent chaque semaine. Consultez le dernier bulletin officiel sur <a href="https://www.santepubliquefrance.fr/" target="_blank" rel="noopener">santepubliquefrance.fr</a> pour le point à jour.</p></div>
+
+<h2>Comment lire le bulletin grippe</h2>
+<p>Chaque semaine, Santé Publique France publie le <strong>Bulletin Infections Respiratoires Aiguës</strong> qui synthétise :</p>
+<ul>
+  <li><strong>Le niveau épidémique</strong> en France entière et par région : pré-épidémique, épidémique, post-épidémique.</li>
+  <li><strong>Les indicateurs de recours aux soins</strong> : taux d'incidence des consultations pour syndrome grippal, passages aux urgences, hospitalisations, admissions en soins critiques, décès.</li>
+  <li><strong>Les virus circulants</strong> : grippe A (H1N1, H3N2), grippe B, Covid-19, VRS (bronchiolite).</li>
+</ul>
+
+<h2>Les 4 phases de l'épidémie</h2>
+<ul>
+  <li><strong>Pré-épidémique</strong> : circulation de virus mais peu de cas. Vaccination préventive encore utile.</li>
+  <li><strong>Épidémie</strong> : dépassement des seuils d'alerte dans plusieurs régions. Pic attendu dans les semaines qui viennent.</li>
+  <li><strong>Post-épidémique</strong> : décrue, mais virus encore présent. Cas individuels possibles.</li>
+  <li><strong>Hors saison</strong> : circulation sporadique faible, surtout en été.</li>
+</ul>
+
+<h2>Symptômes de la grippe</h2>
+<ul>
+  <li>Début brutal (quelques heures).</li>
+  <li>Fièvre forte (souvent au-dessus de 38,5 °C) avec frissons.</li>
+  <li>Courbatures, maux de tête intenses, grande fatigue.</li>
+  <li>Toux sèche, mal de gorge.</li>
+  <li>Durée typique : 5 à 7 jours pour les symptômes aigus, suivis d'une fatigue qui peut persister 1 à 2 semaines.</li>
+</ul>
+
+<h2>Quand consulter</h2>
+<p>Consultez votre médecin ou le 15 si :</p>
+<ul>
+  <li>Difficulté respiratoire, essoufflement anormal.</li>
+  <li>Douleur thoracique.</li>
+  <li>Fièvre élevée persistante au-delà de 3 jours.</li>
+  <li>Signes de déshydratation.</li>
+  <li>Aggravation brutale de l'état général, surtout chez les personnes à risque : plus de 65 ans, femmes enceintes, immunodéprimés, affections chroniques (diabète, insuffisance cardiaque, BPCO).</li>
+  <li>Chez le nourrisson ou l'enfant : fièvre très élevée, refus de boire, somnolence anormale, difficulté respiratoire.</li>
+</ul>
+
+<h2>Prévention</h2>
+<ul>
+  <li><strong>Vaccination</strong> : la campagne annuelle commence à l'automne et est particulièrement recommandée pour les personnes à risque et les soignants.</li>
+  <li><strong>Gestes barrières</strong> : lavage des mains, mouchoirs à usage unique, port du masque en période épidémique si vous êtes symptomatique ou en contact avec une personne fragile.</li>
+  <li><strong>Aération</strong> des pièces plusieurs fois par jour.</li>
+  <li><strong>Limiter les contacts</strong> avec les personnes fragiles si vous êtes malade.</li>
+</ul>
+
+<h2>Être prévenu de l'évolution</h2>
+<p>L'application Veille Citoyenne, via la source <strong>Odissé</strong> de Santé Publique France, envoie une notification hebdomadaire sur l'évolution des virus respiratoires, et une alerte dès qu'une région passe en phase épidémique. Les parents d'enfants en bas âge peuvent configurer un suivi spécifique pour la bronchiolite.</p>
+`,
+  faq: [
+    { q: "La grippe est-elle grave ?", r: "Pour une personne en bonne santé, généralement non — elle dure 5 à 7 jours et guérit spontanément. Pour les personnes à risque (plus de 65 ans, immunodéprimés, pathologies chroniques, femmes enceintes), elle peut provoquer des complications graves (pneumonie, décompensation d'une maladie chronique). Plusieurs milliers de décès lui sont attribués chaque année en France." },
+    { q: "Dois-je me faire vacciner ?", r: "La vaccination est particulièrement recommandée pour les personnes à risque et les soignants. Pour les autres, c'est un choix individuel qui protège aussi les proches fragiles. Le vaccin ne provoque pas la grippe mais peut donner des effets secondaires mineurs (fièvre modérée, courbatures)." },
+    { q: "Comment savoir si c'est une grippe ou un simple rhume ?", r: "La grippe débute brutalement avec une fièvre élevée et des courbatures intenses. Le rhume commence progressivement avec le nez qui coule, sans forte fièvre. En cas de doute, consultez : seul un médecin peut trancher, et pour certains cas un test rapide est disponible." },
+  ],
+  related: [
+    { url: "/epidemies/bronchiolite-nourrisson/", titre: "Bronchiolite du nourrisson", resume: "Signes à surveiller" },
+    { url: "/epidemies/pollen-allergie/", titre: "Pollen et allergie", resume: "Carte en direct" },
+    { url: "/guides/activer-notifications-rappels/", titre: "Activer les notifications", resume: "Guide app" },
+  ],
+  author: AUTHOR,
+};
+
+const guide21 = {
+  slugPage: "/epidemies/bronchiolite-nourrisson/",
+  title: "Bronchiolite du nourrisson : signes, conduite à tenir, urgences",
+  h1: "Bronchiolite du nourrisson : les signes à surveiller",
+  h1Highlight: "nourrisson",
+  description: "Bronchiolite du nourrisson : virus VRS, symptômes, signes de gravité, quand aller aux urgences, nouveaux traitements préventifs (Beyfortus, nirsévimab).",
+  eyebrow: "Épidémies",
+  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Épidémies", url: SITE + "/epidemies/" }, { name: "Bronchiolite", url: SITE + "/epidemies/bronchiolite-nourrisson/" }],
+  lead: "La bronchiolite est une infection respiratoire virale qui touche massivement les nourrissons chaque hiver en France. Dans la majorité des cas elle est bénigne, mais certains signes doivent amener à consulter rapidement. Voici ce qu'il faut surveiller.",
+  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Bronchiolite du nourrisson",
+  datePublished: NOW, dateModified: NOW,
+  contentHtml: `
+<h2>Le virus VRS, cause principale</h2>
+<p>La bronchiolite est le plus souvent due au <strong>virus respiratoire syncytial (VRS)</strong>, très contagieux, qui circule surtout de novembre à février. L'infection se fait par gouttelettes (toux, éternuement) ou par contact (mains, surfaces). Elle enflamme les petites bronches (les bronchioles), ce qui provoque une gêne respiratoire chez le très jeune enfant.</p>
+
+<h2>Les symptômes</h2>
+<p>La bronchiolite commence souvent par un simple rhume, puis évolue en 2-3 jours vers :</p>
+<ul>
+  <li><strong>Toux</strong> souvent sèche puis grasse.</li>
+  <li><strong>Respiration sifflante</strong>, parfois audible à distance.</li>
+  <li><strong>Difficulté à respirer</strong> : nourrisson qui respire vite, qui tire sur ses côtes à chaque inspiration.</li>
+  <li><strong>Difficulté à s'alimenter</strong> : il boit moins, s'arrête souvent pour respirer pendant la tétée ou le biberon.</li>
+  <li><strong>Fièvre modérée</strong> en général (moins de 39 °C).</li>
+</ul>
+
+<h2>Les 5 signes qui doivent amener aux urgences</h2>
+<div class="warning"><p><b>Allez aux urgences ou appelez le 15 sans attendre si vous observez :</b></p></div>
+<ol>
+  <li><strong>Difficulté respiratoire importante</strong> : le nourrisson creuse ses côtes, son thorax ou son cou à chaque respiration ("tirage").</li>
+  <li><strong>Teint gris, pâleur anormale, bleuissement des lèvres ou autour de la bouche</strong>.</li>
+  <li><strong>Respiration anormalement rapide</strong> (plus de 60/minute chez le nourrisson) ou au contraire <strong>pauses respiratoires</strong>.</li>
+  <li><strong>Impossibilité de boire ou de s'alimenter</strong>, ou vomissements répétés.</li>
+  <li><strong>Somnolence anormale</strong> ou au contraire agitation intense.</li>
+</ol>
+<p>Ces signes sont d'autant plus graves que l'enfant est petit (moins de 3 mois) ou prématuré.</p>
+
+<h2>Que faire à la maison pour une forme légère</h2>
+<ul>
+  <li><strong>Désobstruction nasale</strong> : nettoyage régulier du nez au sérum physiologique, particulièrement avant les repas et avant le coucher. C'est la mesure la plus utile.</li>
+  <li><strong>Hydratation</strong> : proposer des tétées ou des biberons plus fréquents et plus petits.</li>
+  <li><strong>Position</strong> : légèrement surélevée dans le lit.</li>
+  <li><strong>Ambiance</strong> : chambre pas trop chauffée (19 °C), aérée plusieurs fois par jour, pas de tabac.</li>
+  <li><strong>Antibiotiques</strong> : inutiles (c'est un virus). Les sirops contre la toux sont déconseillés chez le nourrisson.</li>
+</ul>
+
+<h2>Les traitements préventifs récents</h2>
+<p>Depuis la saison 2023-2024, un traitement préventif par anticorps monoclonal — <strong>Beyfortus (nirsévimab)</strong> — est proposé à tous les nourrissons entrant dans leur premier hiver. Une seule injection protège toute la saison. L'efficacité est élevée (>70% de réduction des hospitalisations pour bronchiolite).</p>
+<p>Un <strong>vaccin maternel</strong> (Abrysvo) est aussi disponible pour les femmes enceintes à partir du 7e mois de grossesse : il transfère des anticorps protecteurs au bébé.</p>
+<p>Demandez à votre médecin ou votre pédiatre lequel est adapté à votre situation.</p>
+
+<h2>Prévention au quotidien</h2>
+<ul>
+  <li>Se laver les mains avant de manipuler le bébé.</li>
+  <li>Éviter le contact avec des personnes enrhumées, en particulier les jeunes enfants qui sont très contagieux.</li>
+  <li>Ne pas fumer dans son entourage (le tabagisme passif aggrave les bronchiolites).</li>
+  <li>Allaiter si possible : le lait maternel apporte des défenses immunitaires.</li>
+  <li>Éviter les lieux très fréquentés (centres commerciaux, transports) pendant le pic épidémique.</li>
+</ul>
+`,
+  faq: [
+    { q: "La bronchiolite est-elle contagieuse ?", r: "Oui, très. Le virus se transmet par les gouttelettes et par contact. Les adultes et grands enfants peuvent être porteurs avec peu de symptômes (simple rhume) tout en contaminant les nourrissons." },
+    { q: "Mon bébé a eu une bronchiolite : peut-il en avoir une seconde cette saison ?", r: "Oui, c'est possible. L'immunité acquise n'est pas totale, surtout chez les très jeunes enfants. Les gestes de prévention restent utiles." },
+    { q: "Le Beyfortus est-il recommandé pour tous les nourrissons ?", r: "La Haute Autorité de Santé le recommande pour tous les nourrissons nés après le 1er février de l'année en cours, entrant dans leur premier hiver. Les prématurés et nourrissons à risque sont prioritaires. Discutez-en avec votre pédiatre." },
+  ],
+  related: [
+    { url: "/epidemies/grippe-cette-semaine/", titre: "Grippe cette semaine", resume: "Bulletin hebdo" },
+    { url: "/rappels-bebe-enfant/", titre: "Rappels bébé & enfant", resume: "Pilier général" },
+    { url: "/guides/activer-notifications-rappels/", titre: "Activer les notifications", resume: "Guide app" },
+  ],
+  author: AUTHOR,
+};
+
+const guide22 = {
+  slugPage: "/epidemies/pollen-allergie/",
+  title: "Pollen et allergie : carte en direct des niveaux de risque",
+  h1: "Pollen et allergie : les niveaux de risque",
+  h1Highlight: "allergie",
+  description: "Carte des pollens en France : graminées, bouleau, ambroisie, cyprès, olivier. Comment réduire l'exposition, traitements de fond et traitements de crise.",
+  eyebrow: "Épidémies",
+  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Épidémies", url: SITE + "/epidemies/" }, { name: "Pollen & allergie", url: SITE + "/epidemies/pollen-allergie/" }],
+  lead: "Environ 30 % de la population française est allergique à au moins un pollen. Le Réseau National de Surveillance Aérobiologique (RNSA) publie en direct la carte des risques par département et par pollen. Voici comment anticiper et agir.",
+  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Pollen et allergie",
+  datePublished: NOW, dateModified: NOW,
+  contentHtml: `
+<h2>Les principaux pollens allergisants en France</h2>
+<ul>
+  <li><strong>Cyprès et cèdre</strong> (janvier à mars) : surtout dans le sud-est et le pourtour méditerranéen.</li>
+  <li><strong>Bouleau</strong> (mars à mai) : moitié nord de la France, très allergisant.</li>
+  <li><strong>Graminées</strong> (mai à juillet) : partout en France, allergie la plus répandue.</li>
+  <li><strong>Olivier</strong> (avril à juin) : pourtour méditerranéen.</li>
+  <li><strong>Ambroisie</strong> (août à octobre) : Rhône-Alpes-Auvergne principalement, mais en extension géographique.</li>
+</ul>
+
+<h2>Consulter la carte en direct</h2>
+<p>Le <a href="https://www.pollens.fr/" target="_blank" rel="noopener">Réseau National de Surveillance Aérobiologique (RNSA)</a> publie la carte France des risques polliniques. Pour chaque département et chaque pollen, le risque est noté de 0 (nul) à 5 (très élevé). La carte est mise à jour hebdomadairement, et quotidiennement en période de pic.</p>
+
+<h2>Les symptômes d'allergie pollinique</h2>
+<ul>
+  <li>Éternuements en salves.</li>
+  <li>Nez qui coule (rhinorrhée) claire, abondante.</li>
+  <li>Nez bouché.</li>
+  <li>Démangeaisons du nez, de la gorge, des yeux, du palais.</li>
+  <li>Yeux rouges, qui pleurent (conjonctivite allergique).</li>
+  <li>Fatigue générale.</li>
+  <li>Toux sèche, parfois gêne respiratoire ou crise d'asthme chez les sujets prédisposés.</li>
+</ul>
+
+<h2>Réduire son exposition</h2>
+<ul>
+  <li><strong>Fermer les fenêtres</strong> aux heures de pic (milieu de journée pour les graminées, matin pour le bouleau).</li>
+  <li><strong>Aérer tôt le matin ou en soirée</strong> par temps sec, après la pluie.</li>
+  <li><strong>Se rincer les cheveux</strong> et se changer en rentrant du dehors.</li>
+  <li><strong>Lunettes de soleil</strong> à l'extérieur : protègent les yeux des pollens.</li>
+  <li><strong>Éviter le linge à sécher dehors</strong> en période de pic.</li>
+  <li><strong>Éviter les activités intenses en plein air</strong> en pic pollinique.</li>
+  <li><strong>Voiture</strong> : fenêtres fermées, climatisation avec filtre pollen (à faire remplacer régulièrement).</li>
+</ul>
+
+<h2>Les traitements</h2>
+<p>Trois niveaux de prise en charge, à discuter avec votre médecin ou allergologue :</p>
+<ul>
+  <li><strong>Traitements de crise</strong> : antihistaminiques oraux (cétirizine, loratadine, desloratadine), collyres antiallergiques, sprays nasaux (corticoïdes locaux, antihistaminiques, chromoglicate). Disponibles en pharmacie (certains sans ordonnance).</li>
+  <li><strong>Traitements de fond</strong> : pris régulièrement pendant la saison pour les allergies récurrentes modérées à sévères.</li>
+  <li><strong>Désensibilisation (immunothérapie allergénique)</strong> : traitement sur 3 à 5 ans qui vise à faire tolérer l'allergène. Efficace sur pollens de graminées, bouleau, acariens. Prescription allergologue.</li>
+</ul>
+
+<h2>Signes qui doivent amener à consulter rapidement</h2>
+<ul>
+  <li>Crise d'asthme (gêne respiratoire sifflante, essoufflement au repos).</li>
+  <li>Œdème du visage, gonflement des lèvres ou de la langue.</li>
+  <li>Difficulté à avaler ou à respirer.</li>
+  <li>Fièvre associée aux symptômes allergiques (signe d'une surinfection).</li>
+</ul>
+`,
+  faq: [
+    { q: "Mes allergies ont empiré ces dernières années, est-ce normal ?", r: "Oui, c'est un constat général. Plusieurs facteurs : extension géographique des espèces pollinisantes (ambroisie, cyprès), rallongement de la saison pollinique (changement climatique), pollution atmosphérique qui rend les pollens plus allergisants. Environ 30 % de la population française est désormais touchée." },
+    { q: "Dois-je faire une désensibilisation ?", r: "Elle est à envisager si vos allergies sont récurrentes, sévères, altèrent votre qualité de vie ou si vous avez tendance à développer un asthme. La désensibilisation est efficace surtout sur les pollens de graminées, de bouleau et les acariens, et sur une personne jeune." },
+    { q: "Les antihistaminiques en vente libre sont-ils efficaces ?", r: "Oui pour la majorité des allergies modérées. Les antihistaminiques de 2e génération (cétirizine, loratadine) sont peu sédatifs et bien tolérés. Pour les formes plus sévères, consultez un médecin : des corticoïdes nasaux ou une prise en charge allergologique peuvent être nécessaires." },
+  ],
+  related: [
+    { url: "/epidemies/grippe-cette-semaine/", titre: "Grippe cette semaine", resume: "Bulletin hebdo" },
+    { url: "/epidemies/bronchiolite-nourrisson/", titre: "Bronchiolite du nourrisson", resume: "Signes à surveiller" },
+    { url: "/guides/activer-notifications-rappels/", titre: "Activer les notifications", resume: "Guide app" },
+  ],
+  author: AUTHOR,
+};
+
+// ============================================================================
+// GUIDES MÉDICAMENTS (3 pages)
+// ============================================================================
+
+const guide23 = {
+  slugPage: "/alertes-medicaments/rappel-doliprane/",
+  title: "Rappel Doliprane : lots concernés et marche à suivre",
+  h1: "Rappel Doliprane : lots concernés",
+  h1Highlight: "Doliprane",
+  description: "Doliprane (paracétamol) : rappels de lots récents, raisons des rappels, que faire si vous avez une boîte concernée, alternatives en cas de rupture.",
+  eyebrow: "Alertes médicaments",
+  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Alertes médicaments", url: SITE + "/alertes-medicaments/" }, { name: "Rappel Doliprane", url: SITE + "/alertes-medicaments/rappel-doliprane/" }],
+  lead: "Le Doliprane (paracétamol, laboratoire Opella Healthcare) est le médicament le plus consommé en France. Ponctuellement, l'ANSM ordonne le rappel de certains lots pour défaut de conformité (étiquetage, dosage, pipette). Voici où vérifier et que faire si votre boîte est concernée.",
+  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Rappel Doliprane",
+  datePublished: NOW, dateModified: NOW,
+  contentHtml: `
+<div class="callout"><p><b>Consulter les rappels actifs</b> : la liste à jour des lots rappelés est sur <a href="https://ansm.sante.fr/" target="_blank" rel="noopener">ansm.sante.fr</a> et sur notre page <a href="/alertes-medicaments/">Alertes médicaments</a>. L'application Veille Citoyenne envoie une notification en temps réel.</p></div>
+
+<h2>Les formes de Doliprane concernées historiquement</h2>
+<ul>
+  <li><strong>Doliprane 500 mg et 1000 mg comprimés</strong> pour adulte : rappels très occasionnels, généralement pour défauts d'étiquetage ou de blister.</li>
+  <li><strong>Doliprane sachets</strong> : rappels rares.</li>
+  <li><strong>Doliprane sirop pour enfant (2,4 %, 100 mg/ml)</strong> : rappels plus fréquents, souvent pour un défaut de la pipette ou un problème d'étiquetage de dosage. Important à surveiller car le dosage pédiatrique est critique.</li>
+  <li><strong>Doliprane suppositoires</strong> : rappels possibles pour conformité.</li>
+</ul>
+
+<h2>Comment vérifier si votre boîte est concernée</h2>
+<ol>
+  <li>Prenez votre boîte de Doliprane.</li>
+  <li>Repérez le <strong>numéro de lot</strong> (gravé sur la boîte ou le sachet, souvent à côté de la date de péremption).</li>
+  <li>Comparez avec la liste des lots rappelés sur <a href="https://ansm.sante.fr/" target="_blank" rel="noopener">ansm.sante.fr</a> ou en scannant le code-barres via l'application Veille Citoyenne.</li>
+  <li>Si votre lot n'est pas dans la liste, vous n'êtes pas concerné, même si la forme (sirop, comprimés) l'est.</li>
+</ol>
+
+<h2>Que faire si votre lot est concerné</h2>
+<ol>
+  <li><strong>Arrêtez immédiatement l'utilisation</strong>.</li>
+  <li><strong>Rapportez la boîte en pharmacie</strong>, qui vous proposera un échange ou un remboursement et renverra le lot au laboratoire.</li>
+  <li><strong>En attendant</strong> : si votre enfant est en traitement, demandez conseil au pharmacien pour une solution de remplacement immédiate (autre forme de paracétamol, autre marque).</li>
+</ol>
+
+<h2>Si votre enfant a déjà consommé le produit rappelé</h2>
+<p>Dans la majorité des rappels Doliprane, la raison concerne un défaut d'emballage ou d'étiquetage et non une dangerosité immédiate du principe actif. Si vous avez donné le produit à votre enfant sans conséquence visible, surveillez simplement les 24-48 heures. En cas de doute :</p>
+<ul>
+  <li>Contactez votre médecin ou pharmacien.</li>
+  <li>Appelez le <strong>Centre antipoison régional</strong> (01 40 05 48 48 pour Paris, ou autres numéros régionaux).</li>
+  <li>En cas de symptômes anormaux, consultez les urgences.</li>
+</ul>
+
+<h2>Cas spécifique du Doliprane sirop (pipette)</h2>
+<p>Plusieurs rappels récents ont concerné la pipette de dosage du Doliprane sirop pour enfant, dont les graduations pouvaient s'effacer avec le temps ou présenter un défaut de lisibilité. Le dosage pédiatrique étant critique (lié au poids de l'enfant), un défaut de pipette doit toujours être pris au sérieux.</p>
+<p><strong>Conseil</strong> : vérifiez la lisibilité de votre pipette à chaque utilisation. En cas de doute, demandez une nouvelle pipette à votre pharmacien.</p>
+
+<h2>En cas de rupture</h2>
+<p>Le paracétamol a connu des tensions d'approvisionnement ces dernières années, particulièrement sur les formes pédiatriques en hiver. Les alternatives en cas d'indisponibilité :</p>
+<ul>
+  <li><strong>Autres marques de paracétamol</strong> : Dafalgan, Efferalgan, Paracétamol générique (Mylan, Biogaran, Teva, Sandoz…). Même principe actif.</li>
+  <li><strong>Autres formes</strong> : si le sirop est en rupture, demander les sachets ou suppositoires.</li>
+  <li><strong>Autres antipyrétiques</strong> : ibuprofène sous conditions (enfant de plus de 3 mois, avis médical). <strong>Jamais d'aspirine chez l'enfant</strong> (risque de syndrome de Reye).</li>
+</ul>
+`,
+  faq: [
+    { q: "J'ai donné du Doliprane rappelé à mon enfant, dois-je m'inquiéter ?", r: "Dans la majorité des rappels, la raison est un défaut d'emballage ou d'étiquetage et non une toxicité du principe actif. Si votre enfant va bien, surveillez simplement 24-48 heures. En cas de doute ou de symptômes inhabituels, consultez un médecin ou appelez le Centre antipoison." },
+    { q: "Dafalgan et Doliprane, quelle différence ?", r: "Aucune sur le principe actif : les deux sont du paracétamol à la même dose. La différence est la marque et la forme pharmaceutique (sachets, comprimés, sirop). Vous pouvez remplacer l'un par l'autre sans problème à dosage équivalent." },
+    { q: "Puis-je donner du paracétamol générique au lieu du Doliprane ?", r: "Oui, à dosage équivalent. Les génériques contiennent la même quantité de paracétamol, avec les mêmes contrôles qualité. Le prix est en général inférieur et le remboursement identique." },
+  ],
+  related: [
+    { url: "/alertes-medicaments/", titre: "Pilier médicaments", resume: "Alertes ANSM" },
+    { url: "/alertes-medicaments/alerte-personnalisee/", titre: "Alerte rupture personnalisée", resume: "Guide app" },
+    { url: "/alertes-medicaments/penurie-amoxicilline/", titre: "Pénurie amoxicilline", resume: "Point situation" },
+  ],
+  author: AUTHOR,
+};
+
+const guide24 = {
+  slugPage: "/alertes-medicaments/penurie-amoxicilline/",
+  title: "Pénurie d'amoxicilline : où en est-on, quelles alternatives",
+  h1: "Pénurie d'amoxicilline : point de situation",
+  h1Highlight: "amoxicilline",
+  description: "Pénurie d'amoxicilline en France : chronologie, causes, point de situation actuel, alternatives recommandées par l'ANSM, priorité donnée aux formes pédiatriques.",
+  eyebrow: "Alertes médicaments",
+  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Alertes médicaments", url: SITE + "/alertes-medicaments/" }, { name: "Pénurie amoxicilline", url: SITE + "/alertes-medicaments/penurie-amoxicilline/" }],
+  lead: "Depuis l'hiver 2022, l'amoxicilline — l'antibiotique le plus prescrit en France, notamment en pédiatrie — connaît des tensions d'approvisionnement récurrentes chaque hiver. Voici l'état de la situation et ce que recommande l'ANSM.",
+  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Pénurie amoxicilline",
+  datePublished: NOW, dateModified: NOW,
+  contentHtml: `
+<div class="callout"><p><b>Page à mise à jour régulière</b> — La situation évolue chaque semaine. Consultez la page officielle de l'ANSM "Tensions sur l'amoxicilline" pour le point à jour : <a href="https://ansm.sante.fr/" target="_blank" rel="noopener">ansm.sante.fr</a>.</p></div>
+
+<h2>Pourquoi cette pénurie</h2>
+<p>La pénurie d'amoxicilline a plusieurs causes combinées :</p>
+<ul>
+  <li><strong>Forte demande hivernale</strong> liée aux infections respiratoires, otites, angines bactériennes de l'enfant.</li>
+  <li><strong>Concentration mondiale de la production</strong> : l'essentiel du principe actif amoxicilline est produit dans quelques usines, notamment en Chine et en Inde, créant une dépendance logistique.</li>
+  <li><strong>Incidents industriels</strong> : fermetures ponctuelles d'usines (maintenance, incidents qualité) qui désorganisent la chaîne mondiale.</li>
+  <li><strong>Marché français peu rentable</strong> pour les laboratoires, qui orientent leur production vers d'autres pays.</li>
+  <li><strong>Épidémies plus intenses</strong> de bronchiolite, grippe, scarlatine ces derniers hivers.</li>
+</ul>
+
+<h2>Les mesures mises en place par l'ANSM</h2>
+<ul>
+  <li><strong>Priorisation des formes pédiatriques</strong> (poudre pour suspension buvable) : réservées aux enfants, non substituables par les comprimés chez l'adulte.</li>
+  <li><strong>Importation de médicaments étrangers</strong> : l'ANSM autorise la vente temporaire de boîtes d'amoxicilline destinées à l'origine à d'autres marchés européens, avec une notice en français ajoutée.</li>
+  <li><strong>Encadrement de la prescription</strong> : rappel aux médecins du bon usage, pour limiter les prescriptions non nécessaires (infections virales ne nécessitant pas d'antibiotique).</li>
+  <li><strong>Suivi en continu</strong> des stocks par les grossistes et pharmacies, avec une page de situation publique.</li>
+</ul>
+
+<h2>Les alternatives en cas d'indisponibilité</h2>
+<p>Discutez systématiquement avec votre médecin ou votre pharmacien. Les alternatives possibles selon l'indication :</p>
+<ul>
+  <li><strong>Infections ORL simples de l'enfant</strong> : céfuroxime axétil ou amoxicilline importée (notice étrangère).</li>
+  <li><strong>Angine à streptocoque</strong> : cefpodoxime ou alternative selon antibiogramme.</li>
+  <li><strong>Pneumopathie communautaire</strong> : macrolides (clarithromycine, azithromycine) selon le contexte.</li>
+  <li><strong>Amoxicilline + acide clavulanique (Augmentin)</strong> : parfois disponible quand l'amoxicilline seule ne l'est pas.</li>
+</ul>
+<p>L'ANSM publie des <strong>fiches de substitution par indication</strong>, consultables par les prescripteurs.</p>
+
+<h2>Que faire si votre enfant a besoin d'amoxicilline et que la pharmacie n'en a pas</h2>
+<ol>
+  <li><strong>Demandez au pharmacien de rechercher via son logiciel</strong> les pharmacies voisines qui ont du stock.</li>
+  <li><strong>Demandez si une forme importée</strong> est disponible (boîtes avec notice en français ajoutée).</li>
+  <li><strong>Contactez votre médecin</strong> pour éventuellement adapter la prescription vers une alternative.</li>
+  <li><strong>En cas d'urgence sanitaire</strong> (infection évolutive), ne restez pas sans traitement : contactez le 15 ou SOS Médecins.</li>
+</ol>
+
+<h2>Prévenir à long terme</h2>
+<p>Les ruptures récurrentes d'amoxicilline ont motivé un plan national :</p>
+<ul>
+  <li><strong>Réindustrialisation partielle</strong> : relocalisation en France d'une partie de la production d'antibiotiques génériques via le plan "Médicaments d'intérêt thérapeutique majeur".</li>
+  <li><strong>Obligation de stock</strong> pour les laboratoires : les MITM doivent maintenir un stock de sécurité de plusieurs mois.</li>
+  <li><strong>Bon usage des antibiotiques</strong> : campagnes grand public pour rappeler que les antibiotiques ne servent pas pour les infections virales.</li>
+</ul>
+`,
+  faq: [
+    { q: "Pourquoi encore une pénurie après celle de l'hiver 2022-2023 ?", r: "Les causes structurelles (concentration mondiale de la production, dépendance à quelques usines) ne se résolvent pas en un an. Des mesures sont en cours (relocalisation, stocks de sécurité) mais prendront plusieurs années à produire leurs effets." },
+    { q: "L'amoxicilline importée est-elle aussi efficace ?", r: "Oui. C'est le même principe actif, produit par les mêmes laboratoires, destiné à l'origine à d'autres marchés européens. Seule la notice est adaptée en français. Efficacité et sécurité identiques." },
+    { q: "Dois-je garder un stock d'amoxicilline au cas où ?", r: "Non. L'amoxicilline est un antibiotique qui ne s'utilise que sur prescription médicale et pour une indication précise. Un stock personnel favoriserait un mauvais usage (auto-médication, résistances bactériennes). Ne conservez jamais d'antibiotique entamé." },
+  ],
+  related: [
+    { url: "/alertes-medicaments/", titre: "Pilier médicaments", resume: "Alertes ANSM" },
+    { url: "/alertes-medicaments/alerte-personnalisee/", titre: "Alerte rupture personnalisée", resume: "Guide app" },
+    { url: "/alertes-medicaments/rappel-doliprane/", titre: "Rappel Doliprane", resume: "Lots concernés" },
+  ],
+  author: AUTHOR,
+};
+
+const guide25 = {
+  slugPage: "/alertes-medicaments/rupture-ozempic/",
+  title: "Rupture Ozempic (sémaglutide) : où en est-on, alternatives",
+  h1: "Rupture Ozempic : point de situation",
+  h1Highlight: "Ozempic",
+  description: "Ozempic (sémaglutide) : causes de la rupture persistante depuis 2023, priorité aux patients diabétiques, alternatives thérapeutiques, actions des autorités.",
+  eyebrow: "Alertes médicaments",
+  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Alertes médicaments", url: SITE + "/alertes-medicaments/" }, { name: "Rupture Ozempic", url: SITE + "/alertes-medicaments/rupture-ozempic/" }],
+  lead: "L'Ozempic (sémaglutide) est un médicament injectable du laboratoire Novo Nordisk, initialement indiqué pour le diabète de type 2. Il connaît depuis 2023 une rupture d'approvisionnement persistante liée à une explosion de la demande, notamment pour un usage hors indication en perte de poids.",
+  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Rupture Ozempic",
+  datePublished: NOW, dateModified: NOW,
+  contentHtml: `
+<h2>Les causes de la rupture</h2>
+<ul>
+  <li><strong>Demande massive</strong> : le sémaglutide a été popularisé pour son effet sur la perte de poids, provoquant une explosion de prescriptions hors indication en Europe et en Amérique du Nord.</li>
+  <li><strong>Capacité industrielle limitée</strong> : Novo Nordisk dispose d'un nombre restreint d'usines produisant le sémaglutide. Les investissements en nouvelles unités de production prennent plusieurs années.</li>
+  <li><strong>Priorité européenne</strong> : l'EMA (Agence européenne du médicament) a demandé la priorisation du médicament pour les patients diabétiques, mais la demande continue de dépasser l'offre.</li>
+</ul>
+
+<h2>Les mesures en France</h2>
+<p>L'ANSM a pris plusieurs décisions :</p>
+<ul>
+  <li><strong>Priorité absolue aux patients diabétiques</strong> en initiation ou en renouvellement de traitement.</li>
+  <li><strong>Restriction des prescriptions hors indication</strong> (perte de poids sans diabète). L'Assurance Maladie ne rembourse l'Ozempic que pour l'indication diabète.</li>
+  <li><strong>Sensibilisation des pharmacies</strong> : les patients non-diabétiques ne doivent pas être servis en priorité au détriment des patients diabétiques.</li>
+  <li><strong>Suivi hebdomadaire de la situation</strong>, publié sur ansm.sante.fr.</li>
+</ul>
+
+<h2>Les alternatives thérapeutiques</h2>
+<p>Pour un patient diabétique, à discuter avec votre médecin :</p>
+<ul>
+  <li><strong>Autres analogues du GLP-1</strong> : Trulicity (dulaglutide), Victoza (liraglutide), Rybelsus (sémaglutide oral, même molécule mais forme différente). Disponibilités variables.</li>
+  <li><strong>Autres classes thérapeutiques</strong> : inhibiteurs du SGLT2 (empagliflozine, dapagliflozine), metformine en premier choix, insulines selon le stade.</li>
+  <li><strong>Mounjaro (tirzépatide)</strong> : analogue GLP-1/GIP du laboratoire Lilly, approuvé en Europe. Disponibilité en cours de déploiement.</li>
+</ul>
+<p>L'adaptation du traitement doit être discutée avec votre diabétologue ou médecin traitant. Un changement de molécule peut nécessiter un ajustement du suivi glycémique dans les semaines qui suivent.</p>
+
+<h2>Ce qu'il faut savoir sur l'usage hors indication</h2>
+<p>L'utilisation du sémaglutide pour la perte de poids chez un patient non-diabétique est encadrée en France. Le Wegovy (sémaglutide à dose spécifique pour la perte de poids) est désormais disponible, mais avec des restrictions :</p>
+<ul>
+  <li>Prescription par un médecin.</li>
+  <li>Indication officielle : obésité (IMC ≥ 30) ou surpoids (IMC ≥ 27) avec au moins une comorbidité, en complément d'une diététique et d'une activité physique.</li>
+  <li>Non remboursé par l'Assurance Maladie en 2026 (coût à la charge du patient : plusieurs centaines d'euros par mois).</li>
+</ul>
+
+<h2>Ne pas utiliser certains "substituts" en vente en ligne</h2>
+<div class="warning"><p><b>Attention aux contrefaçons</b>. L'ANSM a signalé plusieurs cas d'Ozempic contrefait vendu en ligne. Les faux stylos peuvent contenir de l'insuline (risque d'hypoglycémie grave), une substance inefficace, ou pire. N'achetez jamais de l'Ozempic ailleurs qu'en pharmacie française autorisée.</p></div>
+
+<h2>Perspectives</h2>
+<p>Novo Nordisk a annoncé des investissements massifs pour tripler sa capacité de production d'ici 2027. Les tensions devraient progressivement se résorber, mais la demande continue d'augmenter en parallèle. La situation ne devrait pas se normaliser avant plusieurs années.</p>
+`,
+  faq: [
+    { q: "Je suis diabétique sous Ozempic, puis-je encore l'obtenir ?", r: "Oui, mais avec des difficultés d'approvisionnement ponctuelles. Les patients diabétiques sont prioritaires. Si votre pharmacie n'en a pas, demandez-lui de consulter les stocks régionaux, ou envisagez une alternative thérapeutique avec votre médecin." },
+    { q: "Puis-je prendre de l'Ozempic pour maigrir ?", r: "L'Ozempic est indiqué pour le diabète de type 2, pas pour la perte de poids. Pour cette indication, c'est le Wegovy (même molécule, dosage différent) qui est autorisé, sur prescription, en cas d'obésité ou surpoids avec comorbidité, avec un coût non remboursé." },
+    { q: "Pourquoi ne pas acheter de l'Ozempic en ligne moins cher ?", r: "Risque élevé de contrefaçon. Des faux stylos ont été signalés par l'ANSM contenant d'autres substances dangereuses. Achetez uniquement en pharmacie française autorisée sur présentation d'une ordonnance." },
+  ],
+  related: [
+    { url: "/alertes-medicaments/", titre: "Pilier médicaments", resume: "Alertes ANSM" },
+    { url: "/alertes-medicaments/alerte-personnalisee/", titre: "Alerte rupture personnalisée", resume: "Guide app" },
+    { url: "/alertes-medicaments/penurie-amoxicilline/", titre: "Pénurie amoxicilline", resume: "Point situation" },
+  ],
+  author: AUTHOR,
+};
+
 // === Main ===
-const guides = [guide1, guide2, guide3, guide4, guide5, guide6, guide7, guide8];
+const guides = [guide1, guide2, guide3, guide4, guide5, guide6, guide7, guide8, guide9, guide10, guide11, guide12, guide13, guide14, guide15, guide16, guide17, guide18, guide19, guide20, guide21, guide22, guide23, guide24, guide25];
 let total = 0;
 for (const g of guides) {
   const outDir = REPO_ROOT + g.slugPage.replace(/^\//, "");
