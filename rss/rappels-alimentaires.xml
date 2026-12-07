@@ -6,8 +6,18 @@
   <atom:link href="https://veillecitoyenne.fr/rss/rappels-alimentaires.xml" rel="self" type="application/rss+xml"/>
   <description>Rappels officiels de rappels alimentaires en France, agrégés depuis RappelConso. Mise à jour en continu.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Mon, 07 Dec 2026 17:04:51 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 17:39:53 GMT</lastBuildDate>
   <generator>Veille Citoyenne</generator>
+  <item>
+    <title>Pavés de saumon herbes &amp; epices 220g — Aussitôt bon</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24313/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0085/</guid>
+    <pubDate>Mon, 07 Dec 2026 17:17:55 GMT</pubDate>
+    <dc:date>2026-12-07T17:17:55+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Listeria monocytogenes (agent responsable de la listériose). Lot : 4146-26328 (DLC 10/12/2026); 4146-26330 (DLC 12/12/2026). Vendu chez : Grand frais / fresh / mon marché.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/eb0bf44e-148e-40c9-9a08-44a3200e8fdf.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Coque moyenne pêche viviante — /</title>
     <link>https://rappel.conso.gouv.fr/fiche-rappel/24309/interne</link>
@@ -497,16 +507,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Clostridium botulinum (agent responsable du botulisme)|autres contaminants biologiques. Lot : tous les lots (DDM 16/07/2029). Vendu chez : Cf listing des points de vente ci joint.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/200f268e-bc5a-4bbc-9750-e933d74d6736.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Mélange salade la croquante — Daco bello</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24229/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0004/</guid>
-    <pubDate>Wed, 02 Dec 2026 10:32:39 GMT</pubDate>
-    <dc:date>2026-12-02T10:32:39+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Dépassement des limites autorisées de pesticides. Lot : 16317014 (DDM 11/07/2027). Vendu chez : Carrefour, intermarché, leclerc, système u.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/5e1913bc-ccaa-4152-a104-fc0a9084615a.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
