@@ -6,97 +6,507 @@
   <atom:link href="https://veillecitoyenne.fr/rss/rappels-alimentaires.xml" rel="self" type="application/rss+xml"/>
   <description>Rappels officiels de rappels alimentaires en France, agrégés depuis RappelConso. Mise à jour en continu.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Mon, 07 Dec 2026 15:34:12 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 17:04:51 GMT</lastBuildDate>
   <generator>Veille Citoyenne</generator>
   <item>
-    <title>Buche fraiche nature — Le cabrichou</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24184/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/24184/</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:date>2026-11-26T00:00:00+01:00</dc:date>
+    <title>Coque moyenne pêche viviante — /</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24309/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0081/</guid>
+    <pubDate>Mon, 07 Dec 2026 16:01:27 GMT</pubDate>
+    <dc:date>2026-12-07T16:01:27+00:00T00:00:00+01:00</dc:date>
     <category>Rappels alimentaires</category>
-    <description>Rappel Salmonella spp. Lot : 24432 (DDM 17/11/2026). Vendu chez : Brasserie le courlis paris, cafe bonap&apos; paris.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/2b9eb853-8fea-48de-bce1-a9cf52ce8f35.jpg" type="image/jpeg" length="0"/>
+    <description>Rappel Escherichia coli. Lot : f6335116 (DLC 09/12/2026). Vendu chez : Metro.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/f65f598d-2e72-46e8-895e-d414d5fff99c.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Pavé fermière ail des ours au lait cru — Distralis - bergers du haut béarn</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24191/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/24191/</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:date>2026-11-26T00:00:00+01:00</dc:date>
+    <title>Coques 3kg — Auchan le poissonnier</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24297/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0070/</guid>
+    <pubDate>Mon, 07 Dec 2026 14:38:38 GMT</pubDate>
+    <dc:date>2026-12-07T14:38:38+00:00T00:00:00+01:00</dc:date>
     <category>Rappels alimentaires</category>
-    <description>Rappel Listeria monocytogenes. Lot : 217 (DDM 08/12/2026). Vendu chez : Leclerc montval sur loir.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/92937a69-cf86-4895-bde1-ed3b0b3cb56d.jpg" type="image/jpeg" length="0"/>
+    <description>Rappel Escherichia coli. Lot : n°lot 27/11/2026. Vendu chez : Voir liste des magasins concernés en pièce jointe.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/507d734e-760d-459b-8ddc-02057f3b5da1.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Emmental râpé top budget 200g — Top budget</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24159/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/24159/</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:date>2026-11-24T00:00:00+01:00</dc:date>
+    <title>Foie gras de canard entier mi-cuit - pot en verre 180g — Eco +</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24304/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0076/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:44:30 GMT</pubDate>
+    <dc:date>2026-12-07T11:44:30+00:00T00:00:00+01:00</dc:date>
     <category>Rappels alimentaires</category>
-    <description>Rappel Inertes. Lot : Commençant par 11 323 (DDM 29/01/2027). Vendu chez : Intermarche.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/cfb232a1-2ec9-40b6-ac1c-eaf853b405b3.jpg" type="image/jpeg" length="0"/>
+    <description>Rappel Autres contaminants biologiques. Lot : emb243288 (DLC 28/04/2026); emb243288 (DLC 05/05/2026). Vendu chez : Leclerc chateaubriant exclusivement.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/85add877-d8c0-4781-a38e-1be0136ca10e.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Fromage de brebis au piment d&apos;espelette</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24153/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/24153/</guid>
-    <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:date>2026-11-24T00:00:00+01:00</dc:date>
+    <title>Gummies muscimol en vrac</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24302/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0075/</guid>
+    <pubDate>Mon, 07 Dec 2026 09:31:33 GMT</pubDate>
+    <dc:date>2026-12-07T09:31:33+00:00T00:00:00+01:00</dc:date>
     <category>Rappels alimentaires</category>
-    <description>Rappel Listeria monocytogenes. Lot : Vendu 23/10/2026 au 19/11/2026 (DDM 16/07/2027). Vendu chez : Halles de kerharo (leclerc).</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/454d4408-6f0b-4b5c-81ef-097f73a3437c.jpg" type="image/jpeg" length="0"/>
+    <description>Rappel Autre risque. Lot : tous les lots. Vendu chez : High society.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/c5faa811-732e-4177-83e0-d2be4dd81622.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Reblochon de savoie — Edouard conus</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24123/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/24123/</guid>
-    <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:date>2026-11-19T00:00:00+01:00</dc:date>
+    <title>Croustillant framboise chocolat blanc 6p — Le patissier normand</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24289/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0062/</guid>
+    <pubDate>Mon, 07 Dec 2026 08:40:26 GMT</pubDate>
+    <dc:date>2026-12-07T08:40:26+00:00T00:00:00+01:00</dc:date>
     <category>Rappels alimentaires</category>
-    <description>Rappel Salmonella spp. Lot : 47201026 (DLC 01/01/2027). Vendu chez : Carrefour margencel et carrefour market seyssel.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/1fd1a088-7f40-438f-8918-4deed0768004.jpg" type="image/jpeg" length="0"/>
+    <description>Rappel Listeria monocytogenes (agent responsable de la listériose). Lot : 33526 (DLC 01/12/2026). Vendu chez : Enseigne u.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/abd6fd2c-54ed-4ade-b84c-e5fc85f1d9f9.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Crottin frais nature sans sel x 6 — Le cabrichou</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24108/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/24108/</guid>
-    <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:date>2026-11-19T00:00:00+01:00</dc:date>
+    <title>Conserve — Le fumoir de la guib&apos;</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24291/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0064/</guid>
+    <pubDate>Mon, 07 Dec 2026 07:52:09 GMT</pubDate>
+    <dc:date>2026-12-07T07:52:09+00:00T00:00:00+01:00</dc:date>
     <category>Rappels alimentaires</category>
-    <description>Rappel Salmonella spp. Lot : 24432 (DDM 17/11/2026). Vendu chez : Biocoop bas canal à pantin, le retour a la terre rive gauche à paris….</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/5c4a13ba-2b93-422c-8ff5-bdf57191eb1e.jpg" type="image/jpeg" length="0"/>
+    <description>Rappel Défaut de fabrication, défaut d&apos;étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement. Lot : 1 16 04 25 / 1 29 04 25 / 1 23 05 25 / 2 29 08 25 / 1 04 09 25 (DLC 16/04/2028). Vendu chez : Magasins et marchés.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/8265f157-ee9f-4d8a-a0d3-463c0919a678.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Reblochon de savoie au lait cru</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24111/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/24111/</guid>
-    <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:date>2026-11-19T00:00:00+01:00</dc:date>
+    <title>Conserve — Le fumoir de la guib&apos;</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24292/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0065/</guid>
+    <pubDate>Mon, 07 Dec 2026 07:51:13 GMT</pubDate>
+    <dc:date>2026-12-07T07:51:13+00:00T00:00:00+01:00</dc:date>
     <category>Rappels alimentaires</category>
-    <description>Rappel Salmonella spp. Lot : 2309 (23/11/2026); 1609 (16/11/2026); 1709 (17/11/2026);…. Vendu chez : Gaec la louisa, cremerie du treige, tripard, gaec les airelles, sarl….</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/bc9ff0e7-0b0b-4c55-94e6-76588b6157c8.jpg" type="image/jpeg" length="0"/>
+    <description>Rappel Défaut de fabrication, défaut d&apos;étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement. Lot : 1 19 03 26 / 2 19 03 26 (DLC 19/03/2029). Vendu chez : Marchés.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/82efbdcf-ccd9-40b1-b87b-cbe617afed6d.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Fromage blanc — Paysan breton</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24109/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/24109/</guid>
-    <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:date>2026-11-18T00:00:00+01:00</dc:date>
+    <title>Conserve — Le fumoir de la guib&apos;</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24290/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0063/</guid>
+    <pubDate>Mon, 07 Dec 2026 07:50:38 GMT</pubDate>
+    <dc:date>2026-12-07T07:50:38+00:00T00:00:00+01:00</dc:date>
     <category>Rappels alimentaires</category>
-    <description>Rappel Autres contaminants chimiques. Lot : Voir liste des produits en pièce jointe (DLC 01/12/2026). Vendu chez : Lcm 62 billy, lcm 33 cestas.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/52524040-e1ce-4c42-ba57-aa54c7a209ef.jpg" type="image/jpeg" length="0"/>
+    <description>Rappel Défaut de fabrication, défaut d&apos;étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement. Lot : 1 27 03 25 / 1 29 04 25 / 1 23 05 25 / 1 29 08 25 / 1 25 11 25 / 2 25 11 25 (DLC 27/03/2028). Vendu chez : Magasins et marchés.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/2abb8133-a6a4-4e41-8655-87f49976c466.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
-    <title>Fromage blanc — Belle france</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24097/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/24097/</guid>
-    <pubDate>Mon, 16 Nov 2026 00:00:00 GMT</pubDate>
-    <dc:date>2026-11-16T00:00:00+01:00</dc:date>
+    <title>Viandes et abats de bœuf ( hampes, onglets, langues, bavettes, filets) au rayon boucherie</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24300/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0073/</guid>
+    <pubDate>Fri, 04 Dec 2026 22:13:53 GMT</pubDate>
+    <dc:date>2026-12-04T22:13:53+00:00T00:00:00+01:00</dc:date>
     <category>Rappels alimentaires</category>
-    <description>Rappel Autres contaminants chimiques. Lot : Voir liste des produits en pièce jointe (DLC 01/12/2026). Vendu chez : Diapar, codifrance, segurel&amp;fils.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/cd90d060-8b62-443f-a993-030949cf9d17.jpg" type="image/jpeg" length="0"/>
+    <description>Rappel Autres contaminants chimiques. Lot : r4204437  64500257  r4205174  r4205120  r4205118 (DLC 05/12/2026). Vendu chez : Rayon boucherie e.leclerc.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/14669948-f04c-4959-bd6f-a8013154a64c.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Tripes de boeuf — La ferme de la faubonnière</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24296/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0069/</guid>
+    <pubDate>Fri, 04 Dec 2026 17:37:35 GMT</pubDate>
+    <dc:date>2026-12-04T17:37:35+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Voir document joint.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/8aceb5a5-28c5-4175-ba61-648153a8988f.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Légumes d&apos;été poêlés et tomates cerises — La fleur aux becs</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24258/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0031/</guid>
+    <pubDate>Fri, 04 Dec 2026 14:27:20 GMT</pubDate>
+    <dc:date>2026-12-04T14:27:20+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Défaut de fabrication, défaut d&apos;étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement. Lot : 3599 (DDM 08/10/2028). Vendu chez : La fleur aux becs.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/33a463fe-72bb-440f-b496-1417144492a1.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Poêlée de légumes d&apos;été — La fleur aux becs</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24257/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0030/</guid>
+    <pubDate>Fri, 04 Dec 2026 14:26:51 GMT</pubDate>
+    <dc:date>2026-12-04T14:26:51+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Défaut de fabrication, défaut d&apos;étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement. Lot : 3599 (DDM 08/10/2028). Vendu chez : La fleur aux becs.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/1fa7c53b-9707-4903-8a16-253e1801e5d3.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Coulis de tomates aux légumes d&apos;été — La fleur aux becs</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24259/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0032/</guid>
+    <pubDate>Fri, 04 Dec 2026 14:26:16 GMT</pubDate>
+    <dc:date>2026-12-04T14:26:16+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Défaut de fabrication, défaut d&apos;étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement. Lot : 3599 (DDM 08/10/2028). Vendu chez : La fleur aux becs.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/3109bcd3-a210-4036-bda2-f9863c84e88d.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Tomates cerises nature — La fleur aux becs</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24260/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0033/</guid>
+    <pubDate>Fri, 04 Dec 2026 14:25:40 GMT</pubDate>
+    <dc:date>2026-12-04T14:25:40+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Défaut de fabrication, défaut d&apos;étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement. Lot : 3599 (DDM 08/10/2028). Vendu chez : La fleur aux becs.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/b6c0ce07-0363-4d06-87a0-5a112e74e3db.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Tête de veau — Délices de sologne</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24286/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0059/</guid>
+    <pubDate>Fri, 04 Dec 2026 12:36:52 GMT</pubDate>
+    <dc:date>2026-12-04T12:36:52+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Covifruit - olivet, epicerie entre nous et blois -, art et gourmandise - salbris, ferme du lieu neuf - romorantin, ferme des poulardieres - thoury, station eni - chomont, epicerie st marie - sully/loire, epicerie chez jen - muides/loire.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/5d1c00bc-004e-44c5-8c45-704cc15f9e71.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Cépes de sologne et tartinade de cépes — Délices de sologne</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24287/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0060/</guid>
+    <pubDate>Fri, 04 Dec 2026 12:35:25 GMT</pubDate>
+    <dc:date>2026-12-04T12:35:25+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Covifruit - olivet, epicerie entre nous et blois -, art et gourmandise - salbris, ferme du lieu neuf - romorantin, ferme des poulardieres - thoury, station eni - chomont, epicerie st marie - sully/loire, epicerie chez jen - muides/loire.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/d118da99-6b47-40af-ba60-da4573f67a56.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Rillettes d&apos;esturgeon — Délices de sologne</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24288/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0061/</guid>
+    <pubDate>Fri, 04 Dec 2026 12:34:23 GMT</pubDate>
+    <dc:date>2026-12-04T12:34:23+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Covifruit - olivet, epicerie entre nous et blois -, art et gourmandise - salbris, ferme du lieu neuf - romorantin, ferme des poulardieres - thoury, station eni - chomont, epicerie st marie - sully/loire, epicerie chez jen - muides/loire.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/8b724485-9729-4096-aa4e-a8814bd10216.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Poulet aux écrevisses — Délices de sologne</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24284/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0057/</guid>
+    <pubDate>Fri, 04 Dec 2026 12:33:13 GMT</pubDate>
+    <dc:date>2026-12-04T12:33:13+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Covifruit - olivet, epicerie entre nous et blois -, art et gourmandise - salbris, ferme du lieu neuf - romorantin, ferme des poulardieres - thoury, station eni - chomont, epicerie st marie - sully/loire, epicerie chez jen - muides/loire.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/2bf2c933-ace0-4036-b4b4-0f4955fa5864.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Plats cuisinés à base de gibier delices de sologne — Délices de sologne</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24282/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0055/</guid>
+    <pubDate>Fri, 04 Dec 2026 12:09:24 GMT</pubDate>
+    <dc:date>2026-12-04T12:09:24+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Covifruit - olivet, epicerie entre nous et blois -, art et gourmandise - salbris, ferme du lieu neuf - romorantin, ferme des poulardieres - thoury, station eni - chamont, epicerie st marie - sully/loire, epicerie chez jenn - muides/loire.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/2e59ee22-9c95-43e5-836f-6c29c1679a91.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Rillettes délices de sologne — Délices de sologne</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24281/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0054/</guid>
+    <pubDate>Fri, 04 Dec 2026 11:33:31 GMT</pubDate>
+    <dc:date>2026-12-04T11:33:31+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Covifruit - olivet, epicerie entre nous et blois - blois, art et gourmandise - salbris, ferme du lieu neuf - romorantin, ferme des poulardieres - thoury, station eni - chomont sur tharonne, epicerie st marie - sully/loire, epicerie chez jen - muides/loire.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/c594c9e6-badd-4e6b-a399-95d153549f9f.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Terrines délices de sologne — Délices de sologne</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24277/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0050/</guid>
+    <pubDate>Fri, 04 Dec 2026 11:16:05 GMT</pubDate>
+    <dc:date>2026-12-04T11:16:05+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Covifruit - olivet, epicerie entre nous et blois - blois, art et gourmandise - salbris, ferme du lieu neuf - romorantin, ferme des poulardieres - thoury, station eni - chomont sur tharonne, epicerie st marie - sully/loire, epicerie chez jen - muides/loire.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/4abd61f1-aa14-40e0-b785-1d138d58d1c8.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Bonbons — Gummies</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24268/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0041/</guid>
+    <pubDate>Fri, 04 Dec 2026 11:13:01 GMT</pubDate>
+    <dc:date>2026-12-04T11:13:01+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Additifs et arômes non autorisés. Lot : voir liste des produits en pièce jointe. Vendu chez : Gmg production.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/eb0f831a-5478-48bf-a5d4-38202dafee80.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Saucisses lentilles — Earl frederic jaffre</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24253/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0026/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:11:15 GMT</pubDate>
+    <dc:date>2026-12-04T10:11:15+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Dépassement de seuils de sécurité. Lot : 3440 (DDM 04/04/2026). Vendu chez : La ferme st gervais, opres des paysans blois.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/4e2f162c-0d0d-4ea5-a2b4-c65e874562dc.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Chili con carne — Earl frederic jaffre</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24252/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0025/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:10:55 GMT</pubDate>
+    <dc:date>2026-12-04T10:10:55+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Dépassement de seuils de sécurité. Lot : . Vendu chez : La ferme st gervais, opres des paysans blois.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/844200e5-81d5-4fc1-9f56-c94ab52b7b70.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Rillette de boeuf — Earl frederic jaffre</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24251/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0024/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:10:28 GMT</pubDate>
+    <dc:date>2026-12-04T10:10:28+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Dépassement de seuils de sécurité. Lot : 3611 (DDM 20/11/2028). Vendu chez : La ferme st gervais, opres des paysans blois.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/cc05060e-eeb4-4ac7-9548-9e7403c107fd.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Terrines de volaille — La ferme d&apos;aurélie</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24248/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0021/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:10:06 GMT</pubDate>
+    <dc:date>2026-12-04T10:10:06+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Au p&apos;tit roubsi, au chalet des délices, scea la ferme du lieu neuf, intermarché lamotte beuvron, l&apos;atelier du loup, arts et gourmandises,, la cave se rebiffe, le local, terroir et sologne, cocimarket, la maison des étangs, le hameau de céline, dmz,.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/13055bf2-e4f5-4503-8058-8085c14230d0.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Graisse de canard — La ferme de la faubonnière</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24272/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0045/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:09:36 GMT</pubDate>
+    <dc:date>2026-12-04T10:09:36+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Voir document joint.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/a7b9a66f-1857-4009-9487-d8d775cc84ec.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Foie gras de canard — La ferme de la faubonnière</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24269/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0042/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:09:03 GMT</pubDate>
+    <dc:date>2026-12-04T10:09:03+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Voir document joint.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/885bf642-90a9-4688-ba09-076dba28cdc2.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Rillons de canard — La ferme de la faubonnière</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24267/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0040/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:08:39 GMT</pubDate>
+    <dc:date>2026-12-04T10:08:39+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Voir document joint.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/ce8c3775-e2e9-4d85-af7e-3f957f7d91d5.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Plats cuisinés ferme de la faubonnière — La ferme de la faubonnière</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24266/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0039/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:08:20 GMT</pubDate>
+    <dc:date>2026-12-04T10:08:20+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Voir document joint.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/177eb90c-22c2-4a4c-8818-b6b705b8d1c4.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Conserves à base de confit de canard — La ferme de la faubonnière</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24264/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0037/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:07:54 GMT</pubDate>
+    <dc:date>2026-12-04T10:07:54+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Voir document joint.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/89ad826f-1fd3-402a-8f0b-41650d54ae4a.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Terrines de volailles — La ferme de la faubonnière</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24262/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0035/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:07:17 GMT</pubDate>
+    <dc:date>2026-12-04T10:07:17+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Voir document joint.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/188209cd-6e24-4080-8eaf-9724147e3a68.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Rillettes de volailles — La ferme de la faubonnière</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24261/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0034/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:06:50 GMT</pubDate>
+    <dc:date>2026-12-04T10:06:50+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Voir document joint.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/3e251745-64c3-46f4-ad40-8fc6baa11f49.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Salade équilibre aux lentilles vertes et tofu — Carte nature</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24276/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0049/</guid>
+    <pubDate>Fri, 04 Dec 2026 08:32:37 GMT</pubDate>
+    <dc:date>2026-12-04T08:32:37+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Listeria monocytogenes (agent responsable de la listériose). Lot : k316b (DLC 10/12/2026). Vendu chez : Vitafrais, relais vert, boutique léa nature.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/d75a44bf-8c73-4e03-91f4-8e37c288ab78.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Crevettes roses cuites 40/60</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24274/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0047/</guid>
+    <pubDate>Fri, 04 Dec 2026 08:08:08 GMT</pubDate>
+    <dc:date>2026-12-04T08:08:08+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Listeria monocytogenes (agent responsable de la listériose). Lot : vendues entre le 25/11 et le 29/11 (DLC 27/11/2026). Vendu chez : Carrrefour hyper champs sur marne uniquement.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/96eaa2b7-00ea-4205-8bfe-0f51f020f89d.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Buchette cendre — Framages bach</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24255/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0028/</guid>
+    <pubDate>Thu, 03 Dec 2026 18:26:19 GMT</pubDate>
+    <dc:date>2026-12-03T18:26:19+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Listeria monocytogenes (agent responsable de la listériose). Lot : . Vendu chez : Leclerc.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/ecdecf93-b0fc-4379-906b-db0912fa0cf5.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Rillette de volailles — Gaec le boel</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24256/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0029/</guid>
+    <pubDate>Thu, 03 Dec 2026 12:14:21 GMT</pubDate>
+    <dc:date>2026-12-03T12:14:21+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Boutique a la ferme.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/c875d719-9894-48da-846c-74820394d356.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Roulade pistache fe — Leclerc dainville</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24235/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0010/</guid>
+    <pubDate>Thu, 03 Dec 2026 09:30:53 GMT</pubDate>
+    <dc:date>2026-12-03T09:30:53+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Aflatoxines. Lot : 299 à 331 inclus (DLC 26/10/2026). Vendu chez : E. leclerc dainville.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/bf4957c2-48a8-4122-8df9-87c191c0ecfc.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Rillettes de volaille — La ferme d&apos;aurélie</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24249/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0022/</guid>
+    <pubDate>Thu, 03 Dec 2026 09:04:58 GMT</pubDate>
+    <dc:date>2026-12-03T09:04:58+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Au p&apos;tit roubsi, au chalet des délices, scea la ferme du lieu neuf, intermarché lamotte beuvron, l&apos;atelier du loup, arts et gourmandises,, la cave se rebiffe, le local, terroir et sologne, cocimarket, la maison des étangs, le hameau de céline, dmz,.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/2e87212a-4dde-4a06-a497-9f68e95f61ce.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Peluche renard swiigo - 20 cm — The concept factory</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24254/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0027/</guid>
+    <pubDate>Thu, 03 Dec 2026 09:01:07 GMT</pubDate>
+    <dc:date>2026-12-03T09:01:07+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Étouffement. Lot : y-c-2026-21. Vendu chez : Scenter.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/21c01462-82ac-46f7-96df-44a41ab8768c.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Fabrication boeuf wagyu — Christophe hay collection privé</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24239/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0013/</guid>
+    <pubDate>Thu, 03 Dec 2026 08:58:57 GMT</pubDate>
+    <dc:date>2026-12-03T08:58:57+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Autres contaminants biologiques. Lot : tous les lots (DLC 01/06/2023). Vendu chez : Le kiosque christophe hay blois et orléans.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/55897bad-0202-4cbc-8331-778ef1b30cc0.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Terrines et rillettes de limousine — La ferme d&apos;aurélie</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24250/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0023/</guid>
+    <pubDate>Thu, 03 Dec 2026 08:24:13 GMT</pubDate>
+    <dc:date>2026-12-03T08:24:13+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Au p&apos;tit roubsi, au chalet des délices, scea la ferme du lieu neuf, intermarché lamotte beuvron, l&apos;atelier du loup, arts et gourmandises,, la cave se rebiffe, le local, terroir et sologne, cocimarket, la maison des étangs, le hameau de céline, dmz,.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/e0f63b2c-7488-411c-8d8d-64e51fcdd5ed.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Plats cuisinés de volaille — La ferme d&apos;aurélie</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24242/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0015/</guid>
+    <pubDate>Thu, 03 Dec 2026 08:20:06 GMT</pubDate>
+    <dc:date>2026-12-03T08:20:06+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Au p&apos;tit roubsi, au chalet des délices, scea la ferme du lieu neuf, intermarché lamotte beuvron, l&apos;atelier du loup, arts et gourmandises,, la cave se rebiffe, le local, terroir et sologne, cocimarket, la maison des étangs, le hameau de céline, dmz,.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/809a3d77-2f8e-4ee4-acc5-c45851ee233c.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Plats cuisinés de boeuf — La ferme d&apos;aurélie</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24243/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0016/</guid>
+    <pubDate>Thu, 03 Dec 2026 08:18:51 GMT</pubDate>
+    <dc:date>2026-12-03T08:18:51+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Au p&apos;tit roubsi, au chalet des délices, scea la ferme du lieu neuf, intermarché lamotte beuvron, l&apos;atelier du loup, arts et gourmandises,, la cave se rebiffe, le local, terroir et sologne, cocimarket, la maison des étangs, le hameau de céline, dmz,.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/fdbb89a6-48dc-4e92-9e01-cc95b07b247f.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Jambon cuit — Gaec des bio pres</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24246/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0019/</guid>
+    <pubDate>Thu, 03 Dec 2026 07:46:30 GMT</pubDate>
+    <dc:date>2026-12-03T07:46:30+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Listeria monocytogenes (agent responsable de la listériose). Lot : 4202 (DLC 03/12/2026). Vendu chez : La ferme des volonteux à beaumont-lès-valence et nos champs à eymeux.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/6c6bc465-67f5-463e-a69a-1d5463b5c898.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Le croustillou reblochon lardon — Le palet de provence</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24240/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0014/</guid>
+    <pubDate>Wed, 02 Dec 2026 19:06:45 GMT</pubDate>
+    <dc:date>2026-12-02T19:06:45+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Substances allergisantes non déclarées. Lot : 15092026 (DLC 29/12/2026). Vendu chez : Super u sisteron, super u veynes, intermarché tallard, carrefour briançon, chalet aux tourtons la saulce, o coffee § food st crepin.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/618f4c69-0796-47db-835a-ed970ea35ff6.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Filet de saumon — Vendu par supermarches match jarny</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24244/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0017/</guid>
+    <pubDate>Wed, 02 Dec 2026 17:27:39 GMT</pubDate>
+    <dc:date>2026-12-02T17:27:39+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Anomalie d&apos;étiquetage. Lot : 0526322060 (DLC 29/12/2026). Vendu chez : Supremarche match jarny.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/6a982c05-d903-4210-9cf5-d8fee59524d5.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Tartinables, lentilles et pois chiches cuisinés — La ferme de charlin</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24247/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0020/</guid>
+    <pubDate>Wed, 02 Dec 2026 16:30:09 GMT</pubDate>
+    <dc:date>2026-12-02T16:30:09+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme)|autres contaminants biologiques. Lot : tous les lots (DDM 19/11/2028); tous les lots (DDM 16/07/2029); tous les lots (DDM 10/09/2028). Vendu chez : Cf listing des points de vente ci joint.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/cc749a64-f806-4059-b36f-449286642c1b.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Tartinables, lentilles et pois chiches cuisinés — La ferme de charlin</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24236/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0011/</guid>
+    <pubDate>Wed, 02 Dec 2026 14:18:05 GMT</pubDate>
+    <dc:date>2026-12-02T14:18:05+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme)|autres contaminants biologiques. Lot : tous les lots (DDM 16/07/2029). Vendu chez : Cf listing des points de vente ci joint.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/200f268e-bc5a-4bbc-9750-e933d74d6736.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Mélange salade la croquante — Daco bello</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24229/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0004/</guid>
+    <pubDate>Wed, 02 Dec 2026 10:32:39 GMT</pubDate>
+    <dc:date>2026-12-02T10:32:39+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Dépassement des limites autorisées de pesticides. Lot : 16317014 (DDM 11/07/2027). Vendu chez : Carrefour, intermarché, leclerc, système u.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/5e1913bc-ccaa-4152-a104-fc0a9084615a.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
