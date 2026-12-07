@@ -577,8 +577,96 @@ const guide7 = {
   author: AUTHOR,
 };
 
+// ============================================================================
+// GUIDE 8 — Pilier arnaques financières et liste noire AMF
+// ============================================================================
+const guide8 = {
+  slugPage: "/arnaques-finances/",
+  title: "Arnaques financières et liste noire AMF : guide et vérification",
+  h1: "Arnaques financières : liste noire AMF et conduite à tenir",
+  h1Highlight: "AMF",
+  description: "Liste noire AMF, types d'arnaques financières les plus courantes (crypto, forex, faux livret, usurpation), comment vérifier un acteur avant de placer son argent.",
+  eyebrow: "Dossier arnaques",
+  breadcrumb: [
+    { name: "Accueil", url: SITE + "/" },
+    { name: "Arnaques & entreprises", url: SITE + "/arnaques-finances/" },
+  ],
+  lead: "L'Autorité des marchés financiers (AMF) et l'Autorité de contrôle prudentiel et de résolution (ACPR) publient en continu la liste des acteurs non autorisés qui proposent des placements, crédits ou services financiers en France. Vérifier un nom sur ces listes avant de verser un euro est le réflexe le plus efficace pour éviter l'arnaque financière.",
+  heroImageUrl: SITE + "/og-image.png",
+  heroImageAlt: "Veille Citoyenne — Liste noire AMF et arnaques financières",
+  datePublished: NOW,
+  dateModified: NOW,
+  contentHtml: `
+<h2>Les trois listes officielles à connaître</h2>
+<p>Trois listes publiques, mises à jour chaque mois, permettent de vérifier qu'un acteur financier est autorisé à exercer en France :</p>
+<ul>
+  <li><strong>Liste noire AMF</strong> — acteurs non autorisés proposant des placements de type Forex, cryptoactifs, biens divers (vins, diamants, métaux rares) ou usurpant l'identité de sociétés financières autorisées. Publiée sur <a href="https://www.amf-france.org/" target="_blank" rel="noopener">amf-france.org</a>.</li>
+  <li><strong>Liste noire ACPR</strong> — acteurs non autorisés proposant des crédits, de l'assurance ou des services bancaires. Publiée sur <a href="https://acpr.banque-france.fr/" target="_blank" rel="noopener">acpr.banque-france.fr</a>.</li>
+  <li><strong>Registre REGAFI</strong> (ACPR) et <strong>GECO</strong> (AMF) — les listes positives, où doit figurer tout acteur légalement autorisé. Un acteur <em>absent</em> de ces registres ne peut pas légalement proposer ses services en France.</li>
+</ul>
+<div class="callout"><p><b>Principe simple</b> : si un nom est sur une liste noire, c'est une arnaque avérée. S'il n'est ni sur une liste noire, ni sur un registre officiel, c'est au minimum une alerte sérieuse. Ne versez pas d'argent sans réponse claire à cette question.</p></div>
+
+<h2>Les 6 types d'arnaques financières les plus signalés</h2>
+
+<h3>1. Faux livrets d'épargne</h3>
+<p>Un site ou un démarcheur propose un livret ou un compte à terme avec un rendement anormalement élevé (3 %, 5 %, 8 % garantis, parfois plus). Des fonds sont versés sur un compte bancaire, parfois à l'étranger. L'argent est ensuite irrécupérable. Les faux livrets représentent des pertes cumulées de plusieurs centaines de millions d'euros par an en France.</p>
+
+<h3>2. Faux conseiller bancaire</h3>
+<p>Un escroc se fait passer pour un conseiller de votre banque (souvent par téléphone, après un SMS ou un email alarmant). Il vous demande de valider une opération ou de transférer vos économies vers un compte "sécurisé". Les sommes perdues peuvent dépasser 100 000 € par victime.</p>
+
+<h3>3. Arnaques aux cryptoactifs</h3>
+<p>Plateformes de trading crypto non autorisées, faux conseillers prometteurs de gains mirobolants, pig-butchering (relation amoureuse en ligne qui pousse à investir en crypto). L'AMF a ajouté en 2026 plusieurs dizaines de nouvelles plateformes crypto sur sa liste noire.</p>
+
+<h3>4. Arnaques au trading Forex et CFD</h3>
+<p>Plateformes de trading sur devises ou produits dérivés, non autorisées, qui bloquent le retrait des fonds. Très souvent démarchées par téléphone à partir de fichiers d'épargnants achetés.</p>
+
+<h3>5. Usurpation d'identité d'acteurs financiers</h3>
+<p>Un site reproduit à l'identique l'apparence d'une banque ou d'une société de gestion connue, avec le logo et le nom. Même l'URL peut ressembler (une lettre de différence). Les sommes versées partent vers des comptes contrôlés par les escrocs. L'AMF publie régulièrement des alertes nominatives sur ces cas.</p>
+
+<h3>6. Arnaques aux biens divers</h3>
+<p>Investissement dans des produits non financiers présentés comme très rentables : vins grands crus, diamants, métaux rares, panneaux solaires avec rendement garanti, cheptel bovin, EHPAD, parkings. Ces placements atypiques sont soumis à autorisation AMF depuis 2014.</p>
+
+<h2>Comment vérifier un acteur avant de verser de l'argent</h2>
+<ol>
+  <li>Allez sur <strong><a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">le portail AMF des listes noires et mises en garde</a></strong>.</li>
+  <li>Entrez le nom exact de la société ou du site qui vous démarche. Vérifiez aussi les variantes orthographiques.</li>
+  <li>Consultez en parallèle <strong><a href="https://acpr.banque-france.fr/" target="_blank" rel="noopener">la liste noire ACPR</a></strong> pour les crédits et assurances.</li>
+  <li>Si rien n'apparaît sur les listes noires, cherchez l'acteur sur <strong>REGAFI</strong> (ACPR) et <strong>GECO</strong> (AMF) : il doit <em>obligatoirement</em> y figurer pour être autorisé à commercialiser en France.</li>
+  <li>Si l'acteur n'est ni sur une liste noire, ni sur un registre positif, considérez-le comme <strong>non autorisé</strong>. L'absence d'inscription est en soi une alerte rouge.</li>
+</ol>
+
+<h2>Que faire si vous avez déjà versé de l'argent</h2>
+<p>Agissez vite. Dans l'ordre :</p>
+<ul>
+  <li><strong>Contactez votre banque immédiatement</strong> pour tenter de bloquer le virement (si moins de 24 h) ou de contester une opération par carte.</li>
+  <li><strong>Déposez plainte</strong> en gendarmerie ou commissariat, ou en ligne via <a href="https://www.pre-plainte-en-ligne.gouv.fr" target="_blank" rel="noopener">pre-plainte-en-ligne.gouv.fr</a>.</li>
+  <li><strong>Signalez à l'AMF</strong> via son service <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/epargne-info-service" target="_blank" rel="noopener">Épargne Info Service</a> au 01 53 45 62 00.</li>
+  <li><strong>Signalez l'arnaque</strong> sur <a href="https://signal.conso.gouv.fr" target="_blank" rel="noopener">signal.conso.gouv.fr</a> et <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">internet-signalement.gouv.fr</a> pour que le site soit référencé.</li>
+  <li><strong>N'acceptez aucun appel ou mail</strong> d'un soi-disant "récupérateur de fonds" : c'est une seconde arnaque qui cible les victimes des premières.</li>
+</ul>
+
+<div class="warning"><p><b>Deuxième arnaque fréquente après la première</b> : les faux cabinets de recouvrement qui démarchent les victimes en promettant de récupérer les fonds moyennant une avance de frais. Ils figurent eux-mêmes régulièrement sur la liste noire AMF. Aucun professionnel sérieux ne demande d'avance pour une tentative de récupération.</p></div>
+
+<h2>Comment être prévenu des nouvelles mises à jour de la liste noire</h2>
+<p>L'AMF publie une actualisation mensuelle. L'application <strong>Veille Citoyenne</strong> ajoute cette source à son flux d'alertes financières et envoie une notification dès qu'une nouvelle société est inscrite. L'application permet aussi de vérifier instantanément un nom dans la liste noire, sans ouvrir plusieurs onglets.</p>
+<p>Le domaine <strong>Arnaques financières</strong> de l'application combine la liste noire AMF, la liste noire ACPR, et les alertes consommateurs DGCCRF liées à des arnaques (faux sites marchands, SMS frauduleux, arnaques CPF).</p>
+`,
+  faq: [
+    { q: "À quelle fréquence la liste noire AMF est-elle mise à jour ?", r: "L'AMF publie une actualisation mensuelle. Les ajouts peuvent cependant intervenir à tout moment en cas de signalement grave. La version en ligne sur amf-france.org est la plus récente." },
+    { q: "Un acteur peut-il quitter la liste noire ?", r: "Oui, dans certains cas. Un site fermé définitivement peut être retiré de la liste. Un acteur régularisé peut aussi quitter la liste. Pour l'épargnant, cela ne change rien : un acteur qui a été sur la liste noire ne doit jamais inspirer confiance." },
+    { q: "La liste noire AMF concerne-t-elle les cryptomonnaies ?", r: "Oui. Depuis 2020, l'AMF publie une section dédiée aux plateformes d'échange, de staking, de lending ou de trading de cryptoactifs non autorisées. Cette section s'enrichit à chaque mise à jour." },
+    { q: "Je soupçonne une arnaque, à qui signaler ?", r: "Signalez à l'AMF (Épargne Info Service : 01 53 45 62 00), à l'ACPR, et sur signal.conso.gouv.fr. Pour un démarchage par SMS ou email, signalez aussi au 33700 (démarchage téléphonique abusif) et sur internet-signalement.gouv.fr." },
+  ],
+  related: [
+    { url: "/rappels-alimentaires/produit-rappele-consomme-que-faire/", titre: "J'ai mangé un produit rappelé", resume: "Guide pratique" },
+    { url: "/guides/scanner-code-barres/", titre: "Scanner un produit", resume: "Vérifier un rappel" },
+    { url: "/guides/yuka-vs-veille-citoyenne/", titre: "Yuka vs Veille Citoyenne", resume: "Comparatif" },
+  ],
+  author: AUTHOR,
+};
+
 // === Main ===
-const guides = [guide1, guide2, guide3, guide4, guide5, guide6, guide7];
+const guides = [guide1, guide2, guide3, guide4, guide5, guide6, guide7, guide8];
 let total = 0;
 for (const g of guides) {
   const outDir = REPO_ROOT + g.slugPage.replace(/^\//, "");

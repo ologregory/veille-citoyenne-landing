@@ -21,6 +21,7 @@ const GUIDES_STATIQUES = [
   { url: "/rappels-automobiles/airbags-takata/", lastmod: "2026-12-07", changefreq: "weekly", priority: "0.9" },
   { url: "/dossiers/buitoni-2022/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.7" },
   { url: "/dossiers/kinder-2022/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.7" },
+  { url: "/arnaques-finances/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.9" },
 ];
 
 const SITE = "https://veillecitoyenne.fr";
