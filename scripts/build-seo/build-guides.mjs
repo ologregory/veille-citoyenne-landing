@@ -349,8 +349,236 @@ const guide4 = {
   author: AUTHOR,
 };
 
+// ============================================================================
+// GUIDE 5 (sensible — à relire) — Airbags Takata : véhicules concernés, stop drive
+// ============================================================================
+const guide5 = {
+  slugPage: "/rappels-automobiles/airbags-takata/",
+  title: "Airbags Takata : véhicules concernés et marche à suivre (stop drive)",
+  h1: "Airbags Takata : véhicules concernés et stop drive",
+  h1Highlight: "stop drive",
+  description: "Airbags Takata : les véhicules concernés par les rappels, la procédure stop drive, comment vérifier si votre voiture est touchée avec le VIN.",
+  eyebrow: "Dossier automobile",
+  breadcrumb: [
+    { name: "Accueil", url: SITE + "/" },
+    { name: "Rappels automobiles", url: SITE + "/rappels-automobiles/" },
+    { name: "Airbags Takata", url: SITE + "/rappels-automobiles/airbags-takata/" },
+  ],
+  lead: "Les airbags produits par l'équipementier japonais Takata font l'objet du plus grand rappel automobile de l'histoire. Depuis 2024, plusieurs constructeurs ont émis des ordres de \"stop drive\" en France, imposant l'immobilisation immédiate des véhicules concernés jusqu'au remplacement de l'airbag. Voici l'état des lieux.",
+  heroImageUrl: SITE + "/og-image.png",
+  heroImageAlt: "Veille Citoyenne — Airbags Takata, stop drive",
+  datePublished: NOW,
+  dateModified: NOW,
+  contentHtml: `
+<div class="warning"><p><b>Brouillon à relire</b> — Cette page a été rédigée à partir de sources publiques (ecologie.gouv.fr, Que Choisir, LeTribunaldunet) mais les chiffres et modèles précis peuvent évoluer. À confronter avec les dernières communications constructeurs avant mise en ligne définitive.</p></div>
+
+<h2>D'où vient le problème</h2>
+<p>Les airbags Takata équipés d'un gonfleur au nitrate d'ammonium peuvent, en vieillissant et sous l'effet de la chaleur et de l'humidité, projeter des fragments métalliques lors du déploiement. Plusieurs décès et blessures graves ont été recensés depuis les années 2000. Takata a fait faillite en 2017 et le rappel mondial de ses airbags est devenu le plus important de l'histoire automobile, avec environ 100 millions de véhicules concernés dans le monde.</p>
+<p>En France, les derniers développements notables sont les ordres de <strong>stop drive</strong> émis en 2024-2026, obligeant les propriétaires à immobiliser immédiatement leur véhicule jusqu'au remplacement de la pièce.</p>
+
+<h2>Qu'est-ce qu'un stop drive</h2>
+<p>Un stop drive (ou "ne pas rouler") est un ordre renforcé par rapport à un rappel classique. Il impose au propriétaire de <strong>ne plus utiliser le véhicule</strong> tant que la réparation n'a pas été effectuée. Le constructeur prend alors en charge :</p>
+<ul>
+  <li>Le <strong>remorquage</strong> du véhicule jusqu'au garage.</li>
+  <li>La <strong>pièce</strong> et la main-d'œuvre, gratuitement.</li>
+  <li>Dans certains cas, un <strong>véhicule de remplacement</strong> ou un dédommagement.</li>
+</ul>
+<p>Rouler malgré un stop drive engage la responsabilité du conducteur en cas d'accident, et peut poser des problèmes d'assurance.</p>
+
+<h2>Marques et modèles concernés en France (sous réserve)</h2>
+<p>Plusieurs constructeurs ont été touchés par des vagues de rappels Takata successives. Les marques les plus présentes dans les campagnes françaises récentes :</p>
+<ul>
+  <li><strong>Citroën</strong> (Stellantis) : C3 et DS3 produites sur certaines périodes, en particulier les séries antérieures à 2019.</li>
+  <li><strong>Peugeot</strong> et <strong>DS</strong> : plusieurs modèles sous Stellantis.</li>
+  <li><strong>BMW</strong> : plusieurs séries des années 2000-2010.</li>
+  <li><strong>Honda</strong> : massivement concerné historiquement, dont la Civic et la CR-V.</li>
+  <li><strong>Toyota</strong> et <strong>Nissan</strong> : certains modèles.</li>
+  <li><strong>Mercedes-Benz</strong> : plusieurs séries.</li>
+</ul>
+<div class="callout"><p><b>Confirmation obligatoire par VIN</b> : la seule manière fiable de savoir si votre véhicule est concerné est de vérifier avec son numéro VIN (Vehicle Identification Number) sur le site officiel du constructeur, ou via le <a href="https://rappel.conso.gouv.fr/" target="_blank" rel="noopener">site RappelConso</a>. La présence de la marque dans une liste ne suffit pas, car les rappels portent sur des séries précises.</p></div>
+
+<h2>Comment vérifier si votre voiture est concernée</h2>
+<ol>
+  <li>Trouvez le <strong>numéro VIN</strong> de votre véhicule : il se trouve sur la carte grise (champ E), sur le bas du pare-brise côté passager, ou sur la portière conducteur. C'est un code de 17 caractères.</li>
+  <li>Allez sur le site officiel de votre constructeur, à la section "rappels" ou "airbag Takata" selon la marque. Chaque constructeur a publié un outil de vérification par VIN.</li>
+  <li>Entrez le VIN. Le résultat vous dit si votre véhicule est concerné, par quel type de rappel (classique ou stop drive) et comment prendre rendez-vous.</li>
+  <li>Alternative : vous pouvez aussi vérifier sur <a href="https://rappel.conso.gouv.fr/" target="_blank" rel="noopener">rappel.conso.gouv.fr</a> en cherchant votre marque et modèle, ce qui vous renverra vers le dispositif du constructeur.</li>
+</ol>
+
+<h2>Marche à suivre si votre voiture est concernée</h2>
+
+<h3>Rappel classique</h3>
+<p>Vous pouvez continuer à utiliser le véhicule mais devez prendre rendez-vous auprès du réseau du constructeur dans un délai raisonnable (généralement sous 6 à 12 mois). La réparation est gratuite.</p>
+
+<h3>Stop drive</h3>
+<ul>
+  <li><strong>Arrêtez immédiatement l'utilisation</strong> du véhicule. Ne roulez même pas pour aller au garage.</li>
+  <li>Contactez votre concessionnaire ou la plateforme client du constructeur pour organiser le remorquage.</li>
+  <li>Demandez s'il y a un véhicule de prêt possible. La plupart des constructeurs proposent une solution durant l'immobilisation.</li>
+  <li>Conservez les preuves (email de confirmation du stop drive, ordre de remorquage) en cas de besoin pour votre assurance.</li>
+</ul>
+
+<h2>Et si vous avez acheté un véhicule d'occasion</h2>
+<p>Les rappels Takata s'appliquent au véhicule, pas au propriétaire. Si votre véhicule d'occasion n'a jamais subi la réparation, vous êtes concerné. La prise en charge reste gratuite, même si vous êtes le deuxième ou troisième propriétaire.</p>
+<p>Avant d'acheter une voiture d'occasion sur un modèle potentiellement concerné, demandez au vendeur si le rappel Takata a été effectué et exigez une preuve écrite (facture du garage, confirmation constructeur). C'est un point de négociation important.</p>
+
+<h2>Où en est-on en 2026</h2>
+<p>De nouveaux rappels et extensions de stop drive ont été publiés début 2026. Plusieurs centaines de milliers de véhicules supplémentaires ont été concernés, portant les totaux français à plusieurs millions de véhicules en cumul. Les délais de réparation restent tendus dans certaines régions en raison de la disponibilité des pièces.</p>
+<p>Le <strong>ministère de la Transition écologique</strong> a mis en place une page de suivi dédiée sur <a href="https://www.ecologie.gouv.fr/rappel-airbag-takata" target="_blank" rel="noopener">ecologie.gouv.fr</a>, qui recense l'ensemble des campagnes constructeurs et les procédures stop drive actives.</p>
+`,
+  faq: [
+    { q: "Comment savoir si ma voiture est concernée par un rappel Takata ?", r: "La seule méthode fiable est de vérifier avec le VIN de votre véhicule sur le site officiel de votre constructeur, ou via rappel.conso.gouv.fr. La marque et le modèle ne suffisent pas : seules certaines séries et années sont concernées." },
+    { q: "Combien coûte le remplacement de l'airbag Takata ?", r: "Rien pour le propriétaire. Le constructeur prend intégralement en charge la pièce, la main-d'œuvre et, en cas de stop drive, le remorquage du véhicule." },
+    { q: "Puis-je continuer à rouler si mon véhicule est en stop drive ?", r: "Non. Un stop drive signifie \"ne plus utiliser le véhicule\". Rouler engage votre responsabilité civile et pénale en cas d'accident, et votre assureur pourrait réduire sa prise en charge. Contactez le constructeur pour organiser le remorquage gratuit." },
+    { q: "Et pour une voiture achetée d'occasion ?", r: "Le rappel s'applique au véhicule. Vous êtes concerné même si vous n'êtes pas le premier propriétaire, et la réparation reste gratuite. Avant d'acheter, demandez une preuve écrite que le rappel a été effectué." },
+  ],
+  related: [
+    { url: "/rappels-automobiles/", titre: "Tous les rappels automobiles", resume: "Pilier" },
+    { url: "/rappels-automobiles/renault/", titre: "Rappels Renault", resume: "À venir" },
+    { url: "/rappels-automobiles/peugeot/", titre: "Rappels Peugeot", resume: "À venir" },
+  ],
+  author: AUTHOR,
+};
+
+// ============================================================================
+// GUIDE 6 (sensible — à relire) — Affaire Buitoni 2022
+// ============================================================================
+const guide6 = {
+  slugPage: "/dossiers/buitoni-2022/",
+  title: "Affaire Buitoni 2022 : rappel pizzas Fraîch'Up, E. coli, ce qu'il faut savoir",
+  h1: "Affaire Buitoni : le rappel des pizzas Fraîch'Up de 2022",
+  h1Highlight: "Buitoni",
+  description: "Retour sur l'affaire des pizzas Buitoni Fraîch'Up contaminées à l'E. coli en 2022 : chronologie, bilan sanitaire, enquête, conséquences pour la marque.",
+  eyebrow: "Dossier historique",
+  breadcrumb: [
+    { name: "Accueil", url: SITE + "/" },
+    { name: "Dossiers", url: SITE + "/dossiers/" },
+    { name: "Affaire Buitoni 2022", url: SITE + "/dossiers/buitoni-2022/" },
+  ],
+  lead: "Au printemps 2022, la France connaît l'une des pires affaires sanitaires alimentaires de la décennie. Des pizzas Buitoni Fraîch'Up contaminées à l'Escherichia coli entraînent le rappel massif d'une gamme, de nombreux cas d'infections graves chez des enfants, et plusieurs décès. L'usine de Caudry est fermée. Voici ce qu'on sait.",
+  heroImageUrl: SITE + "/og-image.png",
+  heroImageAlt: "Veille Citoyenne — Affaire Buitoni 2022",
+  datePublished: NOW,
+  dateModified: NOW,
+  contentHtml: `
+<div class="warning"><p><b>Brouillon à relire</b> — Les faits, chiffres et évolutions judiciaires de cette affaire sont sensibles. À confronter aux dernières publications de Santé Publique France et de la DGCCRF avant publication définitive, en particulier le bilan sanitaire actualisé et l'état de l'instruction pénale.</p></div>
+
+<h2>Chronologie des faits</h2>
+<p>Dès le début 2022, Santé Publique France observe une recrudescence inhabituelle d'infections à <strong>Escherichia coli entérohémorragique (STEC)</strong> chez des enfants, pouvant conduire à un syndrome hémolytique et urémique (SHU) — une complication grave touchant les reins et pouvant être mortelle.</p>
+<p>Les investigations épidémiologiques remontent, courant mars 2022, à une origine commune : la consommation de pizzas surgelées de la gamme <strong>Fraîch'Up</strong> de la marque Buitoni, filiale du groupe Nestlé.</p>
+<p>Le <strong>18 mars 2022</strong>, Buitoni annonce le rappel immédiat et le retrait des pizzas Fraîch'Up. Les rappels s'étendent ensuite progressivement à l'ensemble de la gamme produite à l'usine de Caudry (Nord). Fin mars, la marque demande aux consommateurs de ne pas consommer <strong>aucune</strong> pizza Fraîch'Up, quelle que soit sa date.</p>
+<p>Le <strong>30 mars 2022</strong>, une information judiciaire est ouverte à Paris pour "homicides involontaires", "blessures involontaires", "mise en danger de la vie d'autrui" et "tromperie".</p>
+
+<h2>Le bilan sanitaire</h2>
+<p>Les derniers bilans publiés par Santé Publique France recensent une soixantaine de cas de syndrome hémolytique et urémique (SHU) associés aux pizzas Fraîch'Up, principalement chez des enfants de moins de 10 ans. Au moins deux enfants sont décédés en conséquence directe de leur infection. D'autres gardent des séquelles rénales lourdes.</p>
+<div class="warning"><p><b>Pour les familles concernées</b> : l'association des familles de victimes peut orienter vers un accompagnement juridique et psychologique. Le nom et les contacts de l'association doivent être vérifiés avant publication.</p></div>
+
+<h2>L'enquête sur l'usine de Caudry</h2>
+<p>L'enquête administrative et les contrôles DGCCRF sur l'usine Buitoni de Caudry (Nord) révèlent des défaillances majeures d'hygiène :</p>
+<ul>
+  <li>Présence de rongeurs dans les locaux de production.</li>
+  <li>Problèmes de nettoyage et de maintenance des équipements.</li>
+  <li>Défauts dans le suivi des procédures HACCP.</li>
+</ul>
+<p>Buitoni, filiale de Nestlé, suspend la production sur le site en mars 2022. L'usine est fermée définitivement courant 2022 et démantelée. Les pizzas Fraîch'Up ne sont plus commercialisées. Les autres gammes Buitoni (pâtes, sauces, gnocchis) continuent d'être vendues, produites dans d'autres usines.</p>
+
+<h2>L'instruction judiciaire</h2>
+<p>Une information judiciaire pour homicides involontaires et tromperie est en cours. Plusieurs dirigeants du site ont été mis en examen. Les familles de victimes sont parties civiles, représentées par une association dédiée. L'instruction suit son cours au moment de la rédaction de cette page, et aucune décision définitive n'a encore été rendue.</p>
+
+<h2>Les leçons pour les consommateurs</h2>
+<p>L'affaire Buitoni est un cas d'école qui a modifié la vigilance des autorités françaises sur les contrôles en production. Pour les consommateurs, elle rappelle plusieurs principes :</p>
+<ul>
+  <li><strong>Les rappels massifs sont l'exception, pas la règle</strong>. Mais quand ils tombent, ils demandent une réaction rapide.</li>
+  <li><strong>Les enfants sont particulièrement vulnérables</strong> aux contaminations alimentaires. Les rappels concernant des produits pour enfants méritent une attention immédiate.</li>
+  <li><strong>Les symptômes de SHU</strong> (diarrhée sanglante, fatigue intense, pâleur, diminution des urines) doivent amener à consulter aux urgences sans attendre.</li>
+  <li><strong>La traçabilité par lot</strong> est la seule information fiable. Un rappel ne concerne pas automatiquement toute une gamme ou toute une marque : il faut vérifier les lots précis.</li>
+</ul>
+
+<h2>Où en est la marque Buitoni aujourd'hui</h2>
+<p>La marque Buitoni, toujours propriété de Nestlé, continue à commercialiser des produits (pâtes, sauces, gnocchis) en France. Les pizzas ont été retirées de l'offre. Chaque nouveau rappel RappelConso concernant Buitoni est visible sur notre <a href="/rappels-alimentaires/buitoni/">page dédiée Buitoni</a>.</p>
+`,
+  faq: [
+    { q: "Combien d'enfants ont été touchés par les pizzas Fraîch'Up ?", r: "Les derniers bilans officiels de Santé Publique France recensent une soixantaine de cas de syndrome hémolytique et urémique (SHU) liés à la consommation de ces pizzas, principalement chez des enfants. Au moins deux enfants sont décédés." },
+    { q: "Les pizzas Buitoni sont-elles encore en vente ?", r: "Non. La gamme Fraîch'Up a été définitivement retirée et n'est plus produite. La marque Buitoni (Nestlé) continue de commercialiser d'autres produits (pâtes, gnocchis, sauces) qui ne sont pas liés à cette affaire." },
+    { q: "Où en est l'instruction judiciaire ?", r: "Une information judiciaire pour homicides involontaires et tromperie est en cours depuis mars 2022. Plusieurs responsables ont été mis en examen. Les familles de victimes sont parties civiles. Aucune décision définitive n'a encore été rendue." },
+    { q: "Comment reconnaître un syndrome hémolytique et urémique (SHU) ?", r: "Les symptômes apparaissent généralement après une diarrhée (parfois sanglante). On observe une grande fatigue, une pâleur, une diminution des urines, parfois des œdèmes. Ces symptômes, surtout chez un enfant, demandent une consultation en urgence." },
+  ],
+  related: [
+    { url: "/rappels-alimentaires/buitoni/", titre: "Rappels Buitoni aujourd'hui", resume: "Liste à jour en temps réel" },
+    { url: "/dossiers/kinder-2022/", titre: "Affaire Kinder 2022", resume: "Salmonelle chocolats" },
+    { url: "/rappels-alimentaires/produit-rappele-consomme-que-faire/", titre: "J'ai mangé un produit rappelé", resume: "Marche à suivre" },
+    { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Pilier général" },
+  ],
+  author: AUTHOR,
+};
+
+// ============================================================================
+// GUIDE 7 (sensible — à relire) — Affaire Kinder 2022
+// ============================================================================
+const guide7 = {
+  slugPage: "/dossiers/kinder-2022/",
+  title: "Affaire Kinder 2022 : rappel chocolats Pâques, salmonelle Arlon",
+  h1: "Affaire Kinder : le rappel des chocolats Pâques 2022",
+  h1Highlight: "Kinder",
+  description: "Retour sur le rappel massif des chocolats Kinder du printemps 2022, dû à une salmonellose remontée à l'usine Ferrero d'Arlon : chronologie, cas recensés, suites.",
+  eyebrow: "Dossier historique",
+  breadcrumb: [
+    { name: "Accueil", url: SITE + "/" },
+    { name: "Dossiers", url: SITE + "/dossiers/" },
+    { name: "Affaire Kinder 2022", url: SITE + "/dossiers/kinder-2022/" },
+  ],
+  lead: "Au printemps 2022, à quelques jours de Pâques, une contamination à la salmonelle remontée à l'usine Ferrero d'Arlon (Belgique) déclenche l'un des plus gros rappels de produits de confiserie jamais organisés en Europe. Des millions de chocolats Kinder sont retirés des rayons. Retour sur l'affaire.",
+  heroImageUrl: SITE + "/og-image.png",
+  heroImageAlt: "Veille Citoyenne — Affaire Kinder 2022",
+  datePublished: NOW,
+  dateModified: NOW,
+  contentHtml: `
+<div class="warning"><p><b>Brouillon à relire</b> — Les chiffres de cas et pays concernés viennent des bulletins de Santé Publique France et de l'ECDC. À confronter aux dernières publications avant mise en ligne, en particulier pour les données chiffrées exactes.</p></div>
+
+<h2>Comment l'affaire a éclaté</h2>
+<p>Fin 2021 et début 2022, les autorités sanitaires britanniques puis européennes identifient une recrudescence inhabituelle de salmonelloses à <strong>Salmonella Typhimurium monophasique</strong>. Les investigations épidémiologiques, coordonnées par l'ECDC (European Centre for Disease Prevention and Control) et Santé Publique France, remontent à la consommation de chocolats Kinder.</p>
+<p>La source est isolée en mars 2022 : l'<strong>usine Ferrero d'Arlon</strong>, en Belgique, où sont fabriqués des Kinder Surprise, Schoko-Bons, Mini Eggs et Happy Moments pour toute l'Europe. Les contaminations auraient leur origine dans des réservoirs de beurre de lait livrés à l'usine en décembre 2021.</p>
+
+<h2>Le rappel et la fermeture d'Arlon</h2>
+<p>Ferrero annonce en plusieurs vagues le rappel des produits concernés, d'abord circonscrit à quelques références, puis étendu à l'ensemble des chocolats Kinder produits à Arlon. Compte tenu de la période (Pâques 2022, pic de ventes), l'opération est massive : <strong>plusieurs millions de produits</strong> sont retirés des rayons en France et dans une quinzaine de pays européens.</p>
+<p>L'Agence fédérale belge pour la sécurité de la chaîne alimentaire (AFSCA) ordonne la <strong>fermeture temporaire de l'usine d'Arlon</strong>. Des audits sanitaires sont menés. La production reprend quelques mois plus tard, après mise en conformité.</p>
+
+<h2>Le bilan sanitaire</h2>
+<p>Au total, l'ECDC a recensé plusieurs centaines de cas de salmonellose associés aux chocolats Kinder dans plus de 15 pays européens, dont de nombreux cas chez des enfants. En France, plusieurs dizaines de cas ont été confirmés par Santé Publique France. À la différence de l'affaire Buitoni, <strong>aucun décès n'a été recensé</strong> en lien direct avec cette contamination, mais plusieurs enfants ont été hospitalisés.</p>
+<p>La salmonellose provoque généralement des symptômes digestifs (diarrhée, fièvre, douleurs abdominales) qui durent 4 à 7 jours. Chez les nourrissons, les personnes âgées ou les immunodéprimés, les complications peuvent être plus graves (déshydratation sévère, forme invasive).</p>
+
+<h2>Les suites pour Ferrero</h2>
+<p>Ferrero a annoncé le renforcement des contrôles sur ses sites et des procédures de nettoyage. Le groupe a reconnu des défaillances dans le suivi des contaminations initiales fin 2021. Des actions en justice ont été engagées par des associations de consommateurs et des familles dans plusieurs pays européens.</p>
+<p>La marque Kinder n'a pas été impactée durablement sur le plan commercial, mais l'affaire reste citée comme exemple de défaillance de traçabilité : les contaminations étaient déjà identifiées en interne plusieurs semaines avant le déclenchement officiel du rappel.</p>
+
+<h2>Ce que ça change pour les consommateurs</h2>
+<p>L'affaire Kinder 2022 a conduit plusieurs autorités européennes à renforcer leur coordination sur les contaminations transfrontalières. Pour les consommateurs, elle rappelle que :</p>
+<ul>
+  <li>Les rappels <strong>préventifs</strong> peuvent concerner d'immenses volumes, sans qu'il soit toujours possible d'identifier quels lots précis sont effectivement contaminés. En cas de doute, mieux vaut jeter que risquer.</li>
+  <li>La traçabilité des <strong>matières premières</strong> (ici, le beurre de lait) est aussi importante que celle du produit fini.</li>
+  <li>Les <strong>associations de consommateurs</strong> (UFC-Que Choisir, foodwatch) peuvent orienter vers des actions collectives en cas de dommage.</li>
+</ul>
+
+<h2>Et Kinder aujourd'hui</h2>
+<p>Les produits Kinder sont toujours en vente en Europe. La production d'Arlon a repris après mise en conformité. Les rappels actuels sur la marque Kinder sont visibles en temps réel sur notre <a href="/rappels-alimentaires/kinder/">page dédiée Kinder et Ferrero</a>.</p>
+`,
+  faq: [
+    { q: "L'affaire Kinder 2022 a-t-elle fait des morts ?", r: "Non. À la différence d'autres crises sanitaires, aucun décès n'a été associé à cette contamination à la salmonelle. Plusieurs enfants ont cependant été hospitalisés dans plusieurs pays européens, et des centaines de cas de salmonellose ont été recensés." },
+    { q: "Peut-on encore consommer les chocolats Kinder aujourd'hui ?", r: "Oui. Les lots concernés en 2022 ont été intégralement retirés et détruits. L'usine d'Arlon a repris sa production après mise en conformité. Les produits Kinder actuellement en rayon ne sont pas liés à cette affaire." },
+    { q: "Comment Ferrero a-t-il expliqué les retards dans le rappel ?", r: "Le groupe a reconnu avoir détecté des contaminations dès décembre 2021 dans le beurre de lait utilisé à Arlon, mais sans estimer alors qu'elles pouvaient contaminer le produit fini. La traçabilité interne de ces incidents est au cœur des critiques et des procédures judiciaires engagées." },
+    { q: "Comment reconnaître une salmonellose ?", r: "Les symptômes apparaissent 6 à 72 heures après l'ingestion : diarrhée, fièvre, douleurs abdominales, nausées, parfois vomissements. Chez un adulte en bonne santé, elle guérit spontanément en quelques jours avec une bonne hydratation. Chez un enfant, une personne âgée ou immunodéprimée, consultez un médecin." },
+  ],
+  related: [
+    { url: "/rappels-alimentaires/kinder/", titre: "Rappels Kinder aujourd'hui", resume: "Liste à jour en temps réel" },
+    { url: "/dossiers/buitoni-2022/", titre: "Affaire Buitoni 2022", resume: "Pizzas Fraîch'Up E. coli" },
+    { url: "/rappels-alimentaires/produit-rappele-consomme-que-faire/", titre: "J'ai mangé un produit rappelé", resume: "Marche à suivre" },
+    { url: "/rappels-bebe-enfant/", titre: "Rappels bébé & enfant", resume: "Produits enfant" },
+  ],
+  author: AUTHOR,
+};
+
 // === Main ===
-const guides = [guide1, guide2, guide3, guide4];
+const guides = [guide1, guide2, guide3, guide4, guide5, guide6, guide7];
 let total = 0;
 for (const g of guides) {
   const outDir = REPO_ROOT + g.slugPage.replace(/^\//, "");
