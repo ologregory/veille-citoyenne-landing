@@ -195,10 +195,13 @@ writeFileSync(REPO_ROOT + "sitemap-seo.xml", sitemapXml);
 info(`\n✓ sitemap-seo.xml (${sitemapXml.length} octets, ${sitemapEntries.length} URLs)`);
 
 // IndexNow : ping avec toutes les URLs régénérées (clé publique à poser à la racine en <key>.txt)
-// La clé est publique par design IndexNow : le fichier <key>.txt est servi publiquement à la racine du site.
+// Désactivé par défaut tant que seo-silo n'est pas mergé sur main : la clé .txt doit être
+// accessible sur veillecitoyenne.fr pour qu'IndexNow vérifie la propriété du site. Sinon HTTP 403.
+// Pour activer : passer INDEXNOW_ENABLED=1 en variable d'env du workflow (après merge seo-silo → main).
 const INDEXNOW_KEY_FALLBACK = "d2957fb1bc4f10e7617d56a961914d77";
 const indexNowKey = process.env.INDEXNOW_KEY || INDEXNOW_KEY_FALLBACK;
-if (indexNowKey && indexNowKey.length >= 8) {
+const indexNowEnabled = process.env.INDEXNOW_ENABLED === "1";
+if (indexNowEnabled && indexNowKey && indexNowKey.length >= 8) {
   const urls = results.map((r) => r.urlPage);
   await pingIndexNow({
     host: "veillecitoyenne.fr",
@@ -208,7 +211,7 @@ if (indexNowKey && indexNowKey.length >= 8) {
     log: info,
   });
 } else {
-  info("\n(IndexNow non appelé : INDEXNOW_KEY non défini)");
+  info("\n(IndexNow désactivé : passer INDEXNOW_ENABLED=1 après merge seo-silo → main)");
 }
 
 info(`\n[${new Date().toISOString()}] Pipeline terminé — ${results.length} silos générés`);
