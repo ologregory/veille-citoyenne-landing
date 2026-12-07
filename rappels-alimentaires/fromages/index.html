@@ -13,76 +13,49 @@ gtag('consent', 'default', {
   'wait_for_update': 500
 });
 </script>
-<!-- Tarteaucitron (CNIL-compliant CMP) + Google Tag Manager -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/tarteaucitronjs/1.34.0/tarteaucitron.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/tarteaucitronjs/1.34.0/tarteaucitron.services.min.js"></script>
 <script>
-tarteaucitron.init({
-  "privacyUrl": "/confidentialite.html",
-  "bodyPosition": "bottom",
-  "hashtag": "#tarteaucitron",
-  "cookieName": "tarteaucitron",
-  "orientation": "middle",
-  "groupServices": false,
-  "showDetailsOnClick": true,
-  "serviceDefaultState": "wait",
-  "showAlertSmall": false,
-  "cookieslist": false,
-  "closePopup": false,
-  "showIcon": true,
-  "iconPosition": "BottomRight",
-  "adblocker": false,
-  "DenyAllCta": true,
-  "AcceptAllCta": true,
-  "highPrivacy": true,
-  "handleBrowserDNTRequest": false,
-  "removeCredit": false,
-  "moreInfoLink": true,
-  "useExternalCss": false,
-  "useExternalJs": false,
-  "readmoreLink": "",
-  "mandatory": true,
-  "mandatoryCta": true
-});
+tarteaucitron.init({"privacyUrl":"/confidentialite.html","bodyPosition":"bottom","hashtag":"#tarteaucitron","cookieName":"tarteaucitron","orientation":"middle","groupServices":false,"showDetailsOnClick":true,"serviceDefaultState":"wait","showAlertSmall":false,"cookieslist":false,"closePopup":false,"showIcon":true,"iconPosition":"BottomRight","adblocker":false,"DenyAllCta":true,"AcceptAllCta":true,"highPrivacy":true,"handleBrowserDNTRequest":false,"removeCredit":false,"moreInfoLink":true,"useExternalCss":false,"useExternalJs":false,"readmoreLink":"","mandatory":true,"mandatoryCta":true});
 tarteaucitron.user.googletagmanagerId = 'GTM-WLG9ST8N';
 (tarteaucitron.job = tarteaucitron.job || []).push('googletagmanager');
-
-// Google Consent Mode v2 : met a jour le consentement en fonction de la decision Tarteaucitron
 document.addEventListener('googletagmanager_added', function() {
-  gtag('consent', 'update', {
-    'ad_storage': 'granted',
-    'ad_user_data': 'granted',
-    'ad_personalization': 'granted',
-    'analytics_storage': 'granted'
-  });
+  gtag('consent', 'update', {'ad_storage':'granted','ad_user_data':'granted','ad_personalization':'granted','analytics_storage':'granted'});
 });
 document.addEventListener('googletagmanager_removed', function() {
-  gtag('consent', 'update', {
-    'ad_storage': 'denied',
-    'ad_user_data': 'denied',
-    'ad_personalization': 'denied',
-    'analytics_storage': 'denied'
-  });
+  gtag('consent', 'update', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied'});
 });
 </script>
-<!-- End Tarteaucitron -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rappels de fromages : liste à jour (décembre 2026)</title>
 <link rel="canonical" href="https://veillecitoyenne.fr/rappels-alimentaires/fromages/">
-<meta name="description" content="Les rappels de fromages en cours en France : marques, lots et motifs, d'après RappelConso. Mis à jour chaque jour.">
-<!-- PAGE TEST : noindex tant que la liste n'est pas alimentee par les donnees reelles -->
-<meta name="robots" content="noindex, nofollow">
-<meta property="og:type" content="website">
+<meta name="description" content="9 rappels de fromages en cours en France. Marques, lots et motifs, d&#x27;après RappelConso. Mis à jour chaque jour.">
+<meta name="author" content="Rédaction Veille Citoyenne">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
 <meta property="og:site_name" content="Veille Citoyenne">
 <meta property="og:title" content="Rappels de fromages : liste à jour (décembre 2026)">
-<meta property="og:description" content="Les rappels de fromages en cours en France : marques, lots et motifs, d'après RappelConso. Mis à jour chaque jour.">
+<meta property="og:description" content="9 rappels de fromages en cours en France. Marques, lots et motifs, d&#x27;après RappelConso. Mis à jour chaque jour.">
 <meta property="og:url" content="https://veillecitoyenne.fr/rappels-alimentaires/fromages/">
-<meta property="og:image" content="https://veillecitoyenne.fr/og-image.png">
+<meta property="og:image" content="https://veillecitoyenne.fr/rappels-alimentaires/fromages/hero.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Veille Citoyenne — Rappels de fromages, 9 rappels en cours">
 <meta property="og:locale" content="fr_FR">
+<meta property="article:published_time" content="2026-11-26T08:00:00+01:00">
+<meta property="article:modified_time" content="2026-11-26T08:00:00+01:00">
+<meta property="article:author" content="Rédaction Veille Citoyenne">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rappels de fromages : liste à jour (décembre 2026)">
+<meta name="twitter:description" content="9 rappels de fromages en cours en France. Marques, lots et motifs, d&#x27;après RappelConso. Mis à jour chaque jour.">
+<meta name="twitter:image" content="https://veillecitoyenne.fr/rappels-alimentaires/fromages/hero.png">
+<link rel="alternate" type="application/rss+xml" title="Rappels alimentaires — Veille Citoyenne" href="https://veillecitoyenne.fr/rss/rappels-alimentaires.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="/logo.png">
+<link rel="apple-touch-icon" href="/logo.png">
 <style>
   :root{--ink:#13132A;--bg:#F5F6FA;--paper:#FFFFFF;--paper-2:#ECEEF4;--primary:#4F55E9;--primary-soft:#ECEDFD;--line:#E2E5EE;--muted:#76737F;--display:"Poppins",-apple-system,sans-serif;--sans:"Inter",-apple-system,sans-serif;}
   *{margin:0;padding:0;box-sizing:border-box}
@@ -92,89 +65,42 @@ document.addEventListener('googletagmanager_removed', function() {
   ::selection{background:var(--primary);color:#fff}
   .wrap{max-width:860px;margin:0 auto;padding:0 26px}
   h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-0.03em;line-height:1.08}
-
-  /* NAV (identique landing) */
   nav{position:sticky;top:0;z-index:60;background:rgba(245,246,250,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
   .nav-inner{max-width:1080px;margin:0 auto;padding:15px 28px;display:flex;align-items:center;justify-content:space-between}
   .brand{display:flex;align-items:center;gap:11px;font-weight:700;font-size:1.15rem;font-family:var(--display);letter-spacing:-.02em}
   .mark{width:32px;height:32px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:13px;position:relative;font-weight:700}
-  .mark::after{content:"";position:absolute;width:7px;height:7px;background:var(--primary);border-radius:50%;top:-1px;right:-1px;animation:blink 2.4s ease-in-out infinite}
-  @keyframes blink{0%,100%{opacity:1}50%{opacity:.4}}
   .nav-links{display:flex;align-items:center;gap:28px;font-size:.92rem}
   .nav-links a:not(.nav-cta){color:var(--muted);font-weight:500}
   .nav-links a:not(.nav-cta):hover{color:var(--ink)}
   .nav-cta{font-weight:600;border-bottom:1.5px solid var(--primary);padding-bottom:2px;color:var(--ink)}
   @media(max-width:820px){.nav-links a:not(.nav-cta){display:none}}
-
-  /* HERO de page */
   .page-hero{padding:80px 0 50px}
-  .crumb{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;color:var(--muted);margin-bottom:26px;font-weight:500}
+  .crumb{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;color:var(--muted);margin-bottom:26px;font-weight:500;flex-wrap:wrap}
   .crumb a:hover{color:var(--primary)}
   .crumb .arr{color:var(--primary)}
   .eyebrow{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--primary);font-weight:700;margin-bottom:16px}
   .page-hero h1{font-size:clamp(2.2rem,6vw,3.6rem);font-weight:700;letter-spacing:-.03em}
   .page-hero h1 .vio{color:var(--primary)}
   .page-hero .lead{font-size:1.18rem;color:var(--muted);max-width:54ch;margin-top:22px;line-height:1.6}
-
-  /* CONTENU article */
+  .fresh-chip{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:#ECF9EE;color:#1A6B30;border:1px solid #BEEBC7;border-radius:999px;padding:7px 14px;font-size:.84rem;font-weight:600}
+  .fresh-chip::before{content:"";width:8px;height:8px;border-radius:50%;background:#2CB54A;box-shadow:0 0 0 0 rgba(44,181,74,.6);animation:pulse 2s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(44,181,74,.6)}70%{box-shadow:0 0 0 10px rgba(44,181,74,0)}100%{box-shadow:0 0 0 0 rgba(44,181,74,0)}}
+  .rss-link{display:inline-flex;align-items:center;gap:6px;margin-left:10px;color:#F48C06;font-size:.82rem;font-weight:600;vertical-align:middle}
   .content{padding:20px 0 90px}
   .content .block{padding:30px 0;border-top:1px solid var(--line)}
   .content .block:first-child{border-top:none}
   .content h2{font-size:1.5rem;margin-bottom:14px;letter-spacing:-.02em}
   .content p{font-size:1.08rem;color:#3a3947;line-height:1.7;margin-bottom:16px}
   .content p:last-child{margin-bottom:0}
-  .content .lead-p{font-size:1.18rem;color:var(--ink)}
-  .pull{background:var(--paper);border:1.5px solid var(--primary);border-radius:0 16px 16px 16px;padding:28px 30px;margin:10px 0;box-shadow:0 14px 40px rgba(79,85,233,.1)}
-  .pull p{font-family:var(--display);font-weight:600;font-size:1.25rem;color:var(--ink);line-height:1.4;margin:0;letter-spacing:-.01em}
   .signature{display:flex;align-items:center;gap:14px;margin-top:34px;padding-top:26px;border-top:1px solid var(--line)}
   .sig-av{width:48px;height:48px;border-radius:50%;background:var(--primary);color:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;font-size:1.1rem}
   .sig-meta b{display:block;font-family:var(--display);font-weight:600;font-size:1rem}
   .sig-meta span{font-size:.88rem;color:var(--muted)}
-
-  /* CTA bas de page */
   .endcta{background:var(--paper);border:1px solid var(--line);border-radius:0 16px 16px 16px;padding:40px;text-align:center;margin-top:30px}
   .endcta h3{font-size:1.5rem;margin-bottom:10px;letter-spacing:-.02em}
   .endcta p{color:var(--muted);margin-bottom:24px}
-  .btn-ink{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--bg);font-family:var(--sans);font-size:.95rem;font-weight:600;padding:14px 28px;border-radius:999px;transition:transform .25s,background .25s}
+  .btn-ink{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--bg);font-family:var(--sans);font-size:.95rem;font-weight:600;padding:14px 28px;border-radius:999px;transition:transform .25s,background .25s;border:none;cursor:pointer}
   .btn-ink:hover{transform:translateY(-3px);background:var(--primary)}
-
-  /* CTA bas de page (identique landing) */
-  .cta-block{text-align:center;padding:80px 0 30px}
-  .cta-block h2{font-size:clamp(2rem,5vw,3.4rem);font-weight:700;margin-bottom:22px;letter-spacing:-.03em;line-height:1.1}
-  .cta-block h2 em{color:var(--primary);font-style:italic}
-  .cta-block p{color:var(--muted);font-size:1.1rem;margin-bottom:38px}
-  .store-badges{display:flex;gap:13px;flex-wrap:wrap;justify-content:center}
-  .store-badge{display:inline-flex;align-items:center;gap:11px;background:var(--ink);color:#fff;padding:11px 20px;border-radius:14px;text-decoration:none;transition:transform .25s cubic-bezier(.16,1,.3,1),background .25s}
-  .store-badge:hover{transform:translateY(-3px);background:var(--primary)}
-  .store-badge svg{width:22px;height:22px;flex-shrink:0;fill:#fff}
-  .store-badge .sb-top{display:block;font-size:.6rem;font-weight:500;opacity:.85;line-height:1;letter-spacing:.02em}
-  .store-badge .sb-big{display:block;font-size:1.02rem;font-weight:600;line-height:1.25;font-family:var(--display)}
-  /* Google Play official badge (guidelines: hauteur libre, zone de protection, pas de deformation) */
-  .gplay-badge{display:inline-flex;align-items:center;height:60px;padding:0;transition:transform .25s cubic-bezier(.16,1,.3,1)}
-  .gplay-badge:hover{transform:translateY(-3px)}
-  .gplay-badge img{height:100%;width:auto;display:block}
-  @media(max-width:820px){.gplay-badge{height:56px}}
-  /* NOTICE INSTALL iOS */
-  .ios-overlay{position:fixed;inset:0;background:rgba(15,17,54,.55);backdrop-filter:blur(3px);display:none;align-items:center;justify-content:center;z-index:1000;padding:20px}
-  .ios-overlay.open{display:flex}
-  .ios-modal{background:#fff;border-radius:20px;max-width:440px;width:100%;padding:28px 26px;box-shadow:0 24px 60px rgba(15,17,54,.28);position:relative;max-height:90vh;overflow-y:auto;text-align:left}
-  .ios-modal h3{font-family:var(--display);font-size:1.32rem;font-weight:700;color:var(--ink);margin:0 0 6px}
-  .ios-modal p.ios-sub{color:var(--muted);font-size:.95rem;line-height:1.6;margin:0 0 20px}
-  .ios-steps{list-style:none;margin:0 0 18px;padding:0;display:flex;flex-direction:column;gap:14px}
-  .ios-steps li{display:flex;gap:13px;align-items:flex-start}
-  .ios-steps .ios-num{flex-shrink:0;width:26px;height:26px;border-radius:50%;background:var(--primary);color:#fff;font-size:.82rem;font-weight:700;display:flex;align-items:center;justify-content:center;font-family:var(--display)}
-  .ios-steps .ios-txt{font-size:.95rem;color:var(--ink);line-height:1.55}
-  .ios-note{background:var(--primary-soft);border-radius:12px;padding:12px 14px;font-size:.86rem;color:var(--ink);line-height:1.55;margin-bottom:18px}
-  .ios-open{display:block;width:100%;text-align:center;background:var(--primary);color:#fff;border:none;border-radius:12px;padding:13px;font-size:.98rem;font-weight:600;cursor:pointer;font-family:var(--display);text-decoration:none;margin-bottom:10px;box-sizing:border-box}
-  .ios-open:hover{background:var(--ink)}
-  .ios-close{width:100%;background:var(--ink);color:#fff;border:none;border-radius:12px;padding:13px;font-size:.98rem;font-weight:600;cursor:pointer;font-family:var(--display)}
-  .ios-close:hover{background:var(--primary)}
-  .ios-x{position:absolute;top:16px;right:16px;width:34px;height:34px;border-radius:10px;border:none;background:#F1F2F8;color:var(--ink);font-size:1.2rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
-  .cta-chips{display:flex;gap:10px 24px;justify-content:center;flex-wrap:wrap;margin-top:42px;font-size:.82rem;color:var(--muted);letter-spacing:.04em}
-  .cta-chips span{display:inline-flex;align-items:center;gap:8px}
-  .cta-chips span::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--primary)}
-
-  /* FOOTER (identique landing) */
   footer{background:var(--primary);color:#fff;padding:72px 0 40px}
   .foot-wrap{max-width:1080px;margin:0 auto;padding:0 28px}
   .foot-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:36px;margin-bottom:54px}
@@ -184,27 +110,13 @@ document.addEventListener('googletagmanager_removed', function() {
   .foot-col a{display:block;color:rgba(255,255,255,.8);font-size:.92rem;padding:6px 0;transition:padding-left .25s,color .25s}
   .foot-col a:hover{color:#fff;padding-left:5px}
   .foot-bottom{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:26px;border-top:1px solid rgba(255,255,255,.25);font-size:.78rem;color:rgba(255,255,255,.7);letter-spacing:.03em}
-  @media(max-width:760px){
-    section,.content{padding-left:0;padding-right:0}
-    .foot-top{grid-template-columns:1fr;gap:30px;margin-bottom:40px;text-align:center}
-    .foot-tag{margin:0 auto;text-align:center}
-    .foot-col a{text-align:center}
-    .foot-bottom{flex-direction:column;gap:8px;text-align:center}
-    .endcta{padding:32px 24px}
-    .cta-block{padding:60px 0 20px}
-    .store-badges{flex-direction:column;width:100%;gap:10px}
-    .store-badge{width:100%;justify-content:center}
-  }
-
-  /* PAGE LISTE (silo SEO) */
-  .updated{display:inline-block;margin-top:18px;font-size:.86rem;color:var(--muted);font-weight:500}
-  .test-banner{background:#FFF4D6;border-bottom:1px solid #F0D98A;color:#5a4500;font-size:.88rem;text-align:center;padding:10px 16px;font-weight:600}
+  @media(max-width:760px){section,.content{padding-left:0;padding-right:0}.foot-top{grid-template-columns:1fr;gap:30px;margin-bottom:40px;text-align:center}.foot-tag{margin:0 auto;text-align:center}.foot-col a{text-align:center}.foot-bottom{flex-direction:column;gap:8px;text-align:center}.endcta{padding:32px 24px}}
   .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:6px 0 4px}
   .stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
   .stat b{display:block;font-family:var(--display);font-size:1.5rem;letter-spacing:-.02em}
   .stat span{font-size:.84rem;color:var(--muted)}
   .alerts{list-style:none;display:flex;flex-direction:column;gap:12px}
-  .alert{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:flex;gap:16px;align-items:flex-start}
+  .alert{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:18px 20px;display:flex;gap:16px;align-items:flex-start;scroll-margin-top:90px}
   .alert .txt{flex:1;min-width:0}
   .alert .marque{font-family:var(--display);font-weight:700;color:#3D3FCC;font-size:.98rem;margin-bottom:4px}
   .alert .risk{display:flex;align-items:center;gap:8px;margin:8px 0;font-size:.95rem;color:#1B2B5E}
@@ -212,8 +124,6 @@ document.addEventListener('googletagmanager_removed', function() {
   .alert .ph{flex:0 0 96px;width:96px;height:96px;object-fit:contain;background:#fff;border:2px solid #E4E6F0;border-radius:14px}
   .alert h3{font-size:1.08rem;letter-spacing:-.01em;line-height:1.3;margin-bottom:6px}
   .alert .meta{font-size:.86rem;color:var(--muted);margin-bottom:3px;overflow-wrap:anywhere}
-  .alert .motif{font-size:.96rem;color:#3a3947;line-height:1.55;margin:0}
-  .tag{display:inline-block;background:var(--primary-soft);color:var(--primary);font-size:.74rem;font-weight:700;border-radius:999px;padding:3px 10px;margin-right:6px;letter-spacing:.02em}
   .alert a.more{display:inline-block;margin-top:10px;font-size:.9rem;font-weight:600;color:var(--primary)}
   .source{font-size:.92rem;color:var(--muted)}
   .source a{color:var(--primary);font-weight:600}
@@ -221,22 +131,23 @@ document.addEventListener('googletagmanager_removed', function() {
   .faq summary{font-family:var(--display);font-weight:600;font-size:1.02rem;cursor:pointer}
   .faq details p{font-size:1rem;margin-top:12px}
   .related{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
-  .related span,.related a{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:13px 16px;font-size:.95rem;font-weight:500}
-  .related small{display:block;color:var(--muted);font-weight:400;font-size:.78rem}
+  .related a{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:13px 16px;font-size:.95rem;font-weight:500;transition:transform .2s,border-color .2s}
+  .related a:hover{border-color:var(--primary);transform:translateY(-2px)}
+  .related small{display:block;color:var(--muted);font-weight:400;font-size:.78rem;margin-top:3px}
   @media(max-width:600px){.stats{grid-template-columns:1fr}.related{grid-template-columns:1fr}}
 </style>
-<link rel="icon" type="image/png" href="/logo.png">
-<link rel="apple-touch-icon" href="/logo.png">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
-{"@type":"ListItem","position":1,"name":"Accueil","item":"https://veillecitoyenne.fr/"},
-{"@type":"ListItem","position":2,"name":"Rappels alimentaires","item":"https://veillecitoyenne.fr/rappels-alimentaires/"},
-{"@type":"ListItem","position":3,"name":"Fromages","item":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/"}]}
-</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://veillecitoyenne.fr/"},{"@type":"ListItem","position":2,"name":"Rappels alimentaires","item":"https://veillecitoyenne.fr/rappels-alimentaires/"},{"@type":"ListItem","position":3,"name":"Rappels de fromages","item":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Rappels de fromages : liste à jour (décembre 2026)","description":"9 rappels de fromages en cours en France. Marques, lots et motifs, d'après RappelConso. Mis à jour chaque jour.","url":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/","inLanguage":"fr-FR","datePublished":"2026-11-26T08:00:00+01:00","dateModified":"2026-11-26T08:00:00+01:00","isPartOf":{"@type":"WebSite","name":"Veille Citoyenne","url":"https://veillecitoyenne.fr/"},"author":{"@type":"Person","name":"Rédaction Veille Citoyenne","url":"https://veillecitoyenne.fr/qui-sommes-nous.html"},"publisher":{"@type":"Organization","name":"Veille Citoyenne","url":"https://veillecitoyenne.fr/"},"image":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/hero.png","mainEntity":{"@type":"ItemList","numberOfItems":9,"itemListElement":[{"@type":"ListItem","position":1,"url":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/#rappel-24184","name":"Buche fraiche nature"},{"@type":"ListItem","position":2,"url":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/#rappel-24191","name":"Pavé fermière ail des ours au lait cru"},{"@type":"ListItem","position":3,"url":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/#rappel-24159","name":"Emmental râpé top budget 200g"},{"@type":"ListItem","position":4,"url":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/#rappel-24153","name":"Fromage de brebis au piment d'espelette"},{"@type":"ListItem","position":5,"url":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/#rappel-24123","name":"Reblochon de savoie"},{"@type":"ListItem","position":6,"url":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/#rappel-24108","name":"Crottin frais nature sans sel x 6"},{"@type":"ListItem","position":7,"url":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/#rappel-24111","name":"Reblochon de savoie au lait cru"},{"@type":"ListItem","position":8,"url":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/#rappel-24109","name":"Fromage blanc"},{"@type":"ListItem","position":9,"url":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/#rappel-24097","name":"Fromage blanc"}]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"J'ai acheté un fromage rappelé, que faire ?","acceptedAnswer":{"@type":"Answer","text":"Ne le consommez pas. Rapportez-le au magasin où vous l'avez acheté pour être remboursé, ou jetez-le. Si vous en avez déjà mangé et que vous ne vous sentez pas bien, consultez un médecin en lui signalant cette consommation."}},{"@type":"Question","name":"Pourquoi les fromages au lait cru sont-ils souvent rappelés ?","acceptedAnswer":{"@type":"Answer","text":"Le lait cru n'est pas chauffé avant la fabrication. Les bactéries éventuellement présentes dans le lait ne sont donc pas éliminées, ce qui explique des contrôles plus fréquents et des rappels par précaution."}},{"@type":"Question","name":"Comment être prévenu sans consulter cette page ?","acceptedAnswer":{"@type":"Answer","text":"L'application Veille Citoyenne surveille les rappels à votre place et vous envoie une notification pour les catégories que vous avez choisies."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProductRecall","identifier":"24184","name":"Buche fraiche nature","recallingOrganization":{"@type":"GovernmentOrganization","name":"DGCCRF (RappelConso)","url":"https://rappel.conso.gouv.fr/"},"productAffected":{"@type":"Product","name":"Buche fraiche nature","brand":{"@type":"Brand","name":"Le cabrichou"},"image":"https://rappel.conso.gouv.fr/image/2b9eb853-8fea-48de-bce1-a9cf52ce8f35.jpg"},"hazard":"Salmonella spp","recallDate":"2026-11-26","mainEntityOfPage":"https://rappel.conso.gouv.fr/fiche-rappel/24184/interne","url":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/#rappel-24184"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProductRecall","identifier":"24191","name":"Pavé fermière ail des ours au lait cru","recallingOrganization":{"@type":"GovernmentOrganization","name":"DGCCRF (RappelConso)","url":"https://rappel.conso.gouv.fr/"},"productAffected":{"@type":"Product","name":"Pavé fermière ail des ours au lait cru","brand":{"@type":"Brand","name":"Distralis - bergers du haut béarn"},"image":"https://rappel.conso.gouv.fr/image/92937a69-cf86-4895-bde1-ed3b0b3cb56d.jpg"},"hazard":"Listeria monocytogenes","recallDate":"2026-11-26","mainEntityOfPage":"https://rappel.conso.gouv.fr/fiche-rappel/24191/interne","url":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/#rappel-24191"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProductRecall","identifier":"24159","name":"Emmental râpé top budget 200g","recallingOrganization":{"@type":"GovernmentOrganization","name":"DGCCRF (RappelConso)","url":"https://rappel.conso.gouv.fr/"},"productAffected":{"@type":"Product","name":"Emmental râpé top budget 200g","brand":{"@type":"Brand","name":"Top budget"},"image":"https://rappel.conso.gouv.fr/image/cfb232a1-2ec9-40b6-ac1c-eaf853b405b3.jpg"},"hazard":"Inertes","recallDate":"2026-11-24","mainEntityOfPage":"https://rappel.conso.gouv.fr/fiche-rappel/24159/interne","url":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/#rappel-24159"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProductRecall","identifier":"24153","name":"Fromage de brebis au piment d'espelette","recallingOrganization":{"@type":"GovernmentOrganization","name":"DGCCRF (RappelConso)","url":"https://rappel.conso.gouv.fr/"},"productAffected":{"@type":"Product","name":"Fromage de brebis au piment d'espelette","image":"https://rappel.conso.gouv.fr/image/454d4408-6f0b-4b5c-81ef-097f73a3437c.jpg"},"hazard":"Listeria monocytogenes","recallDate":"2026-11-24","mainEntityOfPage":"https://rappel.conso.gouv.fr/fiche-rappel/24153/interne","url":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/#rappel-24153"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProductRecall","identifier":"24123","name":"Reblochon de savoie","recallingOrganization":{"@type":"GovernmentOrganization","name":"DGCCRF (RappelConso)","url":"https://rappel.conso.gouv.fr/"},"productAffected":{"@type":"Product","name":"Reblochon de savoie","brand":{"@type":"Brand","name":"Edouard conus"},"image":"https://rappel.conso.gouv.fr/image/1fd1a088-7f40-438f-8918-4deed0768004.jpg"},"hazard":"Salmonella spp","recallDate":"2026-11-19","mainEntityOfPage":"https://rappel.conso.gouv.fr/fiche-rappel/24123/interne","url":"https://veillecitoyenne.fr/rappels-alimentaires/fromages/#rappel-24123"}</script>
 </head>
 <body>
-
-<div class="test-banner">Page test : rappels réels, mais figés au 26/11/2026. La liste n'est pas encore mise à jour automatiquement.</div>
+<!-- GTM (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WLG9ST8N" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <nav>
   <div class="nav-inner">
@@ -251,23 +162,22 @@ document.addEventListener('googletagmanager_removed', function() {
 </nav>
 
 <header class="page-hero wrap">
-  <div class="crumb"><a href="/">Accueil</a> <span class="arr">&rsaquo;</span> <span>Rappels alimentaires</span> <span class="arr">&rsaquo;</span> <span>Fromages</span></div>
+  <div class="crumb">
+    <a href="/">Accueil</a> <span class="arr">&rsaquo;</span>
+    <a href="/rappels-alimentaires/">Rappels alimentaires</a> <span class="arr">&rsaquo;</span>
+    <span>Rappels de fromages</span>
+  </div>
   <div class="eyebrow">Rappels alimentaires</div>
   <h1>Rappels de <span class="vio">fromages</span></h1>
-  <p class="lead">Cette page recense les rappels de fromages en cours en France, d'après les avis officiels publiés sur RappelConso.</p>
-  <span class="updated">Données du 26/11/2026</span>
+  <p class="lead">Cette page recense les rappels de fromages en cours en France, d&#x27;après les avis officiels publiés sur RappelConso. Les fromages au lait cru et à pâte molle sont les plus souvent concernés, en général pour une suspicion de Listeria, de salmonelle ou d&#x27;E. coli. Chaque fiche indique la marque, les lots, les dates et les magasins concernés.</p>
+  <div class="fresh-chip">Dernier rappel ajouté il y a 2 semaine<a class="rss-link" href="https://veillecitoyenne.fr/rss/rappels-alimentaires.xml" title="S'abonner au flux RSS">RSS</a></div>
 </header>
 
 <main class="content wrap">
   <div class="block">
-    <p>Les fromages au lait cru et à pâte molle sont les plus souvent concernés, en général pour une suspicion de Listeria, de salmonelle ou d'E. coli. Chaque fiche indique la marque, les lots, les dates et les magasins concernés.</p>
-    <p>Vous avez un produit de la liste chez vous ? Ne le consommez pas et rapportez-le en magasin pour vous faire rembourser.</p>
-  </div>
-
-  <div class="block">
     <div class="stats">
-      <div class="stat"><b>9</b><span>rappels du 16/11/2026 au 26/11/2026</span></div>
-      <div class="stat"><b>6</b><span>pour un risque bactérien grave</span></div>
+      <div class="stat"><b>9</b><span>rappels en cours</span></div>
+      <div class="stat"><b>6</b><span>pour un risque grave</span></div>
       <div class="stat"><b>26/11/2026</b><span>dernier rappel publié</span></div>
     </div>
   </div>
@@ -275,79 +185,79 @@ document.addEventListener('googletagmanager_removed', function() {
   <div class="block" id="liste">
     <h2>Derniers fromages rappelés</h2>
     <ul class="alerts">
-      <li class="alert">
+      <li class="alert" id="rappel-24184">
         <div class="txt">
           <h3>Buche fraiche nature</h3>
           <div class="marque">Le cabrichou</div>
-          <div class="meta">Lot 24432 (DDM 17/11/2026)</div>
+          <div class="meta">Lot 24432 (DDM 17/11/2026)</div>
           <div class="risk"><span class="pill">Risque</span><b>Salmonella spp</b></div>
           <div class="meta">Vendu chez : Brasserie le courlis paris, cafe bonap&#x27; paris</div>
           <div class="meta">Publié le 26/11/2026</div>
-          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24184/interne" target="_blank" rel="noopener">Voir la fiche officielle &rsaquo;</a>
+          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24184/interne" target="_blank" rel="noopener" data-gtm="fiche_officielle_click">Voir la fiche officielle &rsaquo;</a>
         </div>
         <img class="ph" src="https://rappel.conso.gouv.fr/image/2b9eb853-8fea-48de-bce1-a9cf52ce8f35.jpg" alt="Photo officielle : Buche fraiche nature" loading="lazy" width="96" height="96">
       </li>
-      <li class="alert">
+      <li class="alert" id="rappel-24191">
         <div class="txt">
           <h3>Pavé fermière ail des ours au lait cru</h3>
-          <div class="marque">Distralis - bergers du haut  béarn</div>
-          <div class="meta">Lot 217 (DDM 08/12/2026)</div>
+          <div class="marque">Distralis - bergers du haut béarn</div>
+          <div class="meta">Lot 217 (DDM 08/12/2026)</div>
           <div class="risk"><span class="pill">Risque</span><b>Listeria monocytogenes</b></div>
           <div class="meta">Vendu chez : Leclerc montval sur loir</div>
           <div class="meta">Publié le 26/11/2026</div>
-          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24191/interne" target="_blank" rel="noopener">Voir la fiche officielle &rsaquo;</a>
+          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24191/interne" target="_blank" rel="noopener" data-gtm="fiche_officielle_click">Voir la fiche officielle &rsaquo;</a>
         </div>
         <img class="ph" src="https://rappel.conso.gouv.fr/image/92937a69-cf86-4895-bde1-ed3b0b3cb56d.jpg" alt="Photo officielle : Pavé fermière ail des ours au lait cru" loading="lazy" width="96" height="96">
       </li>
-      <li class="alert">
+      <li class="alert" id="rappel-24159">
         <div class="txt">
           <h3>Emmental râpé top budget 200g</h3>
           <div class="marque">Top budget</div>
-          <div class="meta">Code lot commençant par 11 323 (DDM 29/01/2027)</div>
+          <div class="meta">Lot Commençant par 11 323 (DDM 29/01/2027)</div>
           <div class="risk"><span class="pill">Risque</span><b>Inertes</b></div>
           <div class="meta">Vendu chez : Intermarche</div>
           <div class="meta">Publié le 24/11/2026</div>
-          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24159/interne" target="_blank" rel="noopener">Voir la fiche officielle &rsaquo;</a>
+          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24159/interne" target="_blank" rel="noopener" data-gtm="fiche_officielle_click">Voir la fiche officielle &rsaquo;</a>
         </div>
         <img class="ph" src="https://rappel.conso.gouv.fr/image/cfb232a1-2ec9-40b6-ac1c-eaf853b405b3.jpg" alt="Photo officielle : Emmental râpé top budget 200g" loading="lazy" width="96" height="96">
       </li>
-      <li class="alert">
+      <li class="alert" id="rappel-24153">
         <div class="txt">
           <h3>Fromage de brebis au piment d&#x27;espelette</h3>
           
-          <div class="meta">Lot vendu 23/10/2026 au 19/11/2026 (DDM 16/07/2027)</div>
+          <div class="meta">Lot Vendu 23/10/2026 au 19/11/2026 (DDM 16/07/2027)</div>
           <div class="risk"><span class="pill">Risque</span><b>Listeria monocytogenes</b></div>
           <div class="meta">Vendu chez : Halles de kerharo (leclerc)</div>
           <div class="meta">Publié le 24/11/2026</div>
-          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24153/interne" target="_blank" rel="noopener">Voir la fiche officielle &rsaquo;</a>
+          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24153/interne" target="_blank" rel="noopener" data-gtm="fiche_officielle_click">Voir la fiche officielle &rsaquo;</a>
         </div>
         <img class="ph" src="https://rappel.conso.gouv.fr/image/454d4408-6f0b-4b5c-81ef-097f73a3437c.jpg" alt="Photo officielle : Fromage de brebis au piment d&#x27;espelette" loading="lazy" width="96" height="96">
       </li>
-      <li class="alert">
+      <li class="alert" id="rappel-24123">
         <div class="txt">
           <h3>Reblochon de savoie</h3>
           <div class="marque">Edouard conus</div>
-          <div class="meta">Lot 47201026 (DLC 01/01/2027)</div>
+          <div class="meta">Lot 47201026 (DLC 01/01/2027)</div>
           <div class="risk"><span class="pill">Risque</span><b>Salmonella spp</b></div>
           <div class="meta">Vendu chez : Carrefour margencel et carrefour market seyssel</div>
           <div class="meta">Publié le 19/11/2026</div>
-          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24123/interne" target="_blank" rel="noopener">Voir la fiche officielle &rsaquo;</a>
+          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24123/interne" target="_blank" rel="noopener" data-gtm="fiche_officielle_click">Voir la fiche officielle &rsaquo;</a>
         </div>
         <img class="ph" src="https://rappel.conso.gouv.fr/image/1fd1a088-7f40-438f-8918-4deed0768004.jpg" alt="Photo officielle : Reblochon de savoie" loading="lazy" width="96" height="96">
       </li>
-      <li class="alert">
+      <li class="alert" id="rappel-24108">
         <div class="txt">
           <h3>Crottin frais nature sans sel x 6</h3>
           <div class="marque">Le cabrichou</div>
-          <div class="meta">Lot 24432 (DDM 17/11/2026)</div>
+          <div class="meta">Lot 24432 (DDM 17/11/2026)</div>
           <div class="risk"><span class="pill">Risque</span><b>Salmonella spp</b></div>
           <div class="meta">Vendu chez : Biocoop bas canal à pantin, le retour a la terre rive gauche à paris…</div>
           <div class="meta">Publié le 19/11/2026</div>
-          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24108/interne" target="_blank" rel="noopener">Voir la fiche officielle &rsaquo;</a>
+          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24108/interne" target="_blank" rel="noopener" data-gtm="fiche_officielle_click">Voir la fiche officielle &rsaquo;</a>
         </div>
         <img class="ph" src="https://rappel.conso.gouv.fr/image/5c4a13ba-2b93-422c-8ff5-bdf57191eb1e.jpg" alt="Photo officielle : Crottin frais nature sans sel x 6" loading="lazy" width="96" height="96">
       </li>
-      <li class="alert">
+      <li class="alert" id="rappel-24111">
         <div class="txt">
           <h3>Reblochon de savoie au lait cru</h3>
           
@@ -355,31 +265,31 @@ document.addEventListener('googletagmanager_removed', function() {
           <div class="risk"><span class="pill">Risque</span><b>Salmonella spp</b></div>
           <div class="meta">Vendu chez : Gaec la louisa, cremerie du treige, tripard, gaec les airelles, sarl…</div>
           <div class="meta">Publié le 19/11/2026</div>
-          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24111/interne" target="_blank" rel="noopener">Voir la fiche officielle &rsaquo;</a>
+          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24111/interne" target="_blank" rel="noopener" data-gtm="fiche_officielle_click">Voir la fiche officielle &rsaquo;</a>
         </div>
         <img class="ph" src="https://rappel.conso.gouv.fr/image/bc9ff0e7-0b0b-4c55-94e6-76588b6157c8.jpg" alt="Photo officielle : Reblochon de savoie au lait cru" loading="lazy" width="96" height="96">
       </li>
-      <li class="alert">
+      <li class="alert" id="rappel-24109">
         <div class="txt">
           <h3>Fromage blanc</h3>
           <div class="marque">Paysan breton</div>
-          <div class="meta">Lot voir liste des produits en pièce jointe (DLC 01/12/2026)</div>
+          <div class="meta">Lot Voir liste des produits en pièce jointe (DLC 01/12/2026)</div>
           <div class="risk"><span class="pill">Risque</span><b>Autres contaminants chimiques</b></div>
           <div class="meta">Vendu chez : Lcm 62 billy, lcm 33 cestas</div>
           <div class="meta">Publié le 18/11/2026</div>
-          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24109/interne" target="_blank" rel="noopener">Voir la fiche officielle &rsaquo;</a>
+          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24109/interne" target="_blank" rel="noopener" data-gtm="fiche_officielle_click">Voir la fiche officielle &rsaquo;</a>
         </div>
         <img class="ph" src="https://rappel.conso.gouv.fr/image/52524040-e1ce-4c42-ba57-aa54c7a209ef.jpg" alt="Photo officielle : Fromage blanc" loading="lazy" width="96" height="96">
       </li>
-      <li class="alert">
+      <li class="alert" id="rappel-24097">
         <div class="txt">
           <h3>Fromage blanc</h3>
           <div class="marque">Belle france</div>
-          <div class="meta">Lot voir liste des produits en pièce jointe (DLC 01/12/2026)</div>
+          <div class="meta">Lot Voir liste des produits en pièce jointe (DLC 01/12/2026)</div>
           <div class="risk"><span class="pill">Risque</span><b>Autres contaminants chimiques</b></div>
           <div class="meta">Vendu chez : Diapar, codifrance, segurel&amp;fils</div>
           <div class="meta">Publié le 16/11/2026</div>
-          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24097/interne" target="_blank" rel="noopener">Voir la fiche officielle &rsaquo;</a>
+          <a class="more" href="https://rappel.conso.gouv.fr/fiche-rappel/24097/interne" target="_blank" rel="noopener" data-gtm="fiche_officielle_click">Voir la fiche officielle &rsaquo;</a>
         </div>
         <img class="ph" src="https://rappel.conso.gouv.fr/image/cd90d060-8b62-443f-a993-030949cf9d17.jpg" alt="Photo officielle : Fromage blanc" loading="lazy" width="96" height="96">
       </li>
@@ -390,37 +300,30 @@ document.addEventListener('googletagmanager_removed', function() {
     <div class="endcta">
       <h3>Soyez prévenu dès le prochain rappel</h3>
       <p>L'application vous alerte quand un produit que vous achetez est rappelé, et vérifie un produit en scannant son code-barres.</p>
-      <a class="btn-ink" href="/#telecharger">Télécharger l'application</a>
+      <a class="btn-ink" href="/#telecharger" onclick="dataLayer.push({event:'cta_download_click',page:location.pathname,position:'endcta'})">Télécharger l'application</a>
     </div>
   </div>
 
   <div class="block">
     <p class="source">Source : <a href="https://rappel.conso.gouv.fr/" target="_blank" rel="noopener">RappelConso</a>, le site officiel des rappels de produits. Veille Citoyenne reprend ces avis sans les modifier.</p>
+    <div class="signature">
+      <div class="sig-av">V</div>
+      <div class="sig-meta">
+        <b><a href="https://veillecitoyenne.fr/qui-sommes-nous.html">Rédaction Veille Citoyenne</a></b>
+        <span>Mis à jour le 26/11/2026 · publié le 26/11/2026</span>
+      </div>
+    </div>
   </div>
 
   <div class="block faq">
     <h2>Questions fréquentes</h2>
-    <details>
-      <summary>J'ai acheté un fromage rappelé, que faire ?</summary>
-      <p>Ne le consommez pas. Rapportez-le au magasin où vous l'avez acheté pour être remboursé, ou jetez-le. Si vous en avez déjà mangé et que vous ne vous sentez pas bien, consultez un médecin en lui signalant cette consommation.</p>
-    </details>
-    <details>
-      <summary>Pourquoi les fromages au lait cru sont-ils souvent rappelés ?</summary>
-      <p>Le lait cru n'est pas chauffé avant la fabrication. Les bactéries éventuellement présentes dans le lait ne sont donc pas éliminées, ce qui explique des contrôles plus fréquents et des rappels par précaution.</p>
-    </details>
-    <details>
-      <summary>Comment être prévenu sans consulter cette page ?</summary>
-      <p>L'application Veille Citoyenne surveille les rappels à votre place et vous envoie une notification pour les catégories que vous avez choisies.</p>
-    </details>
+    <details><summary>J&#x27;ai acheté un fromage rappelé, que faire ?</summary><p>Ne le consommez pas. Rapportez-le au magasin où vous l&#x27;avez acheté pour être remboursé, ou jetez-le. Si vous en avez déjà mangé et que vous ne vous sentez pas bien, consultez un médecin en lui signalant cette consommation.</p></details><details><summary>Pourquoi les fromages au lait cru sont-ils souvent rappelés ?</summary><p>Le lait cru n&#x27;est pas chauffé avant la fabrication. Les bactéries éventuellement présentes dans le lait ne sont donc pas éliminées, ce qui explique des contrôles plus fréquents et des rappels par précaution.</p></details><details><summary>Comment être prévenu sans consulter cette page ?</summary><p>L&#x27;application Veille Citoyenne surveille les rappels à votre place et vous envoie une notification pour les catégories que vous avez choisies.</p></details>
   </div>
 
   <div class="block">
     <h2>À voir aussi</h2>
     <div class="related">
-      <span>Rappels de produits alimentaires<small>page à venir</small></span>
-      <span>Rappels de lait et produits laitiers<small>page à venir</small></span>
-      <span>Rappels de viande et charcuterie<small>page à venir</small></span>
-      <span>Listeria : aliments à risque et rappels en cours<small>page à venir</small></span>
+      <a href="/rappels-alimentaires/">Tous les rappels alimentaires<small>La liste complète à jour</small></a><a href="/rappels-alimentaires/listeria/">Listeria : aliments à risque<small>Guide et rappels en cours</small></a><a href="/rappels-alimentaires/viande-charcuterie/">Rappels de viande et charcuterie<small>Dernières alertes</small></a><a href="/rappels-alimentaires/produit-rappele-consomme-que-faire/">J&#x27;ai mangé un produit rappelé<small>Que faire étape par étape</small></a>
     </div>
   </div>
 </main>
@@ -443,5 +346,23 @@ document.addEventListener('googletagmanager_removed', function() {
   </div>
 </footer>
 
+<script>
+  // GTM event : lecture d'une fiche officielle
+  document.querySelectorAll('[data-gtm="fiche_officielle_click"]').forEach(function(a){
+    a.addEventListener('click', function(){
+      dataLayer.push({event:'fiche_officielle_click', fiche:this.closest('.alert')?.id, page:location.pathname});
+    });
+  });
+  // GTM event : scroll 75%
+  var sent75 = false;
+  window.addEventListener('scroll', function(){
+    if (sent75) return;
+    var h = document.documentElement;
+    if ((h.scrollTop + window.innerHeight) / h.scrollHeight >= 0.75) {
+      sent75 = true;
+      dataLayer.push({event:'scroll_depth_75', page:location.pathname});
+    }
+  }, { passive: true });
+</script>
 </body>
 </html>
