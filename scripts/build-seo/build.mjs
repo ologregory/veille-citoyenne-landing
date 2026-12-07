@@ -95,7 +95,15 @@ async function buildSilo(silo, allAlertes) {
     siloLabel: siloHeroLabel,
     photoDataUrl: null,
   };
-  const { png } = await renderHero(heroData);
+  // Retry sans photo si Satori plante sur le format (Offset is outside the bounds of the DataView,
+  // JPG progressif ou autre format exotique que resvg ne gère pas)
+  let png;
+  try {
+    png = (await renderHero(heroData)).png;
+  } catch (e) {
+    info(`  ⚠ hero avec photo a échoué (${e.message.slice(0, 80)}), retry sans photo`);
+    png = (await renderHero({ ...heroData, photoDataUrl: null })).png;
+  }
 
   // HTML de la page liste V3
   const html = renderPageListe({
