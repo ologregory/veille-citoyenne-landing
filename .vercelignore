@@ -1,0 +1,5 @@
+# Dossiers de pipeline SEO : pas servis par Vercel
+scripts/
+.github/
+*.log
+node_modules/

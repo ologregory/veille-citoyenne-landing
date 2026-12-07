@@ -1,0 +1,159 @@
+// Pipeline SEO silo — tourne dans GitHub Action toutes les 2h
+// Lit RappelConso V2 en live, filtre par silo, génère page HTML + hero PNG + RSS, pose les fichiers dans le repo
+
+import { writeFileSync, mkdirSync, existsSync, readFileSync, statSync } from "fs";
+import { dirname } from "path";
+import { fetchAlertes } from "./lib/rappelconso.mjs";
+import { fetchPhotoAsDataUrl } from "./lib/photos.mjs";
+import { pingIndexNow } from "./lib/indexnow.mjs";
+import { renderHero } from "./templates/hero.mjs";
+import { renderPageListe } from "./templates/page-liste.mjs";
+import { renderRss } from "./templates/rss.mjs";
+import SILOS from "./config.mjs";
+
+const SITE = "https://veillecitoyenne.fr";
+const REPO_ROOT = new URL("../../", import.meta.url).pathname;
+const VERBOSE = process.env.VERBOSE === "1";
+const log = VERBOSE ? (m) => console.log(m) : () => {};
+const info = (m) => console.log(m);
+
+// Dates datePublished : stable — jour de création de la page. Détection via Git : si le fichier n'existe pas, on prend aujourd'hui.
+function datePublishedFor(filePath) {
+  const abs = REPO_ROOT + filePath.replace(/^\//, "");
+  if (existsSync(abs)) {
+    try {
+      // Cherche la balise article:published_time du fichier existant pour la préserver
+      const html = readFileSync(abs, "utf-8");
+      const m = html.match(/article:published_time"\s+content="([^"]+)"/);
+      if (m) return m[1];
+    } catch {}
+  }
+  return new Date().toISOString().replace(/\.\d{3}Z$/, "+00:00");
+}
+
+async function buildSilo(silo, allAlertes) {
+  const { key, slug, titreSujet } = silo;
+  const alertes = allAlertes.filter(silo.filtre);
+  info(`\n→ Silo "${key}" (${slug}) : ${alertes.length} rappels trouvés`);
+
+  const urlPage = SITE + slug;
+  const heroPath = slug + "hero.png";
+  const heroImageUrl = SITE + heroPath;
+  const rssSlug = "/rss/rappels-alimentaires.xml"; // 1 RSS silo alimentaire pour l'instant, les enseignes et fromages y pointent aussi
+  const rssUrl = SITE + rssSlug;
+
+  // Dates : published = date du fichier s'il existe, modified = dernière alerte ou now
+  const htmlPath = REPO_ROOT + slug.replace(/^\//, "") + "index.html";
+  const indexRel = slug.replace(/^\//, "") + "index.html";
+  const datePublished = datePublishedFor(indexRel);
+  const latestAlerteDate = alertes[0]?.date_publication;
+  const nowIso = new Date().toISOString().replace(/\.\d{3}Z$/, "+00:00");
+  const latestAlerteIso = latestAlerteDate ? `${latestAlerteDate}T08:00:00+01:00` : nowIso;
+  const dateModified = latestAlerteIso > datePublished ? latestAlerteIso : datePublished;
+
+  // Hero : prend la première alerte (la plus récente) avec photo ; sinon placeholder
+  let photoDataUrl = null;
+  let heroSource = null;
+  if (alertes.length > 0) {
+    heroSource = alertes[0];
+    if (heroSource.photos?.[0]) {
+      photoDataUrl = await fetchPhotoAsDataUrl(heroSource.photos[0], { log });
+    }
+  }
+  const siloHeroLabel = silo.isEnseigne
+    ? `Rappels alimentaires · ${silo.enseigne}`
+    : silo.isPilier
+    ? silo.silo.parentLabel
+    : `${silo.silo.parentLabel} · ${titreSujet}`;
+  const heroData = heroSource ? {
+    produit: heroSource.produit || "Rappel produit",
+    marque: heroSource.marque,
+    risque: heroSource.risques || "Risque signalé",
+    lot: (heroSource.lot || "").split(" ")[0],
+    dateFr: heroSource.date_publication ? new Date(heroSource.date_publication).toLocaleDateString("fr-FR") : "",
+    siloLabel: siloHeroLabel,
+    photoDataUrl,
+  } : {
+    produit: titreSujet,
+    marque: "",
+    risque: "Aucun rappel en cours",
+    lot: "",
+    dateFr: new Date().toLocaleDateString("fr-FR"),
+    siloLabel: siloHeroLabel,
+    photoDataUrl: null,
+  };
+  const { png } = await renderHero(heroData);
+
+  // HTML de la page liste V3
+  const html = renderPageListe({
+    silo: silo.silo,
+    sujet: silo.sujet,
+    titreSujet,
+    intro: silo.intro,
+    alertes,
+    heroImageUrl,
+    heroImageAlt: silo.heroImageAlt,
+    urlPage,
+    datePublished,
+    dateModified,
+    rssUrl,
+    faq: silo.faq,
+    related: silo.related,
+  });
+
+  // Écriture
+  const outDir = REPO_ROOT + slug.replace(/^\//, "");
+  mkdirSync(outDir, { recursive: true });
+  writeFileSync(outDir + "index.html", html);
+  writeFileSync(outDir + "hero.png", png);
+  info(`  ✓ ${slug}index.html (${html.length} octets) + hero.png (${png.length} octets)`);
+
+  return { urlPage, slug, alertes: alertes.length, latestDate: latestAlerteDate };
+}
+
+async function buildRssAlimentaire(allAlertes) {
+  // Flux RSS silo alimentaire : les 50 rappels alimentaires les plus récents, toutes catégories alim confondues
+  const alerteAlim = allAlertes.filter((a) => a.domaine === "alimentation" || a.domaine === "bebe");
+  const silo = { label: "Rappels alimentaires", slug: "/rappels-alimentaires/", parentLabel: "Rappels alimentaires", parentSlug: "/rappels-alimentaires/" };
+  const rssXml = renderRss({ silo, alertes: alerteAlim, rssUrl: SITE + "/rss/rappels-alimentaires.xml", siteUrl: SITE });
+  mkdirSync(REPO_ROOT + "rss", { recursive: true });
+  writeFileSync(REPO_ROOT + "rss/rappels-alimentaires.xml", rssXml);
+  info(`\n✓ rss/rappels-alimentaires.xml (${rssXml.length} octets, ${Math.min(alerteAlim.length, 50)} items)`);
+}
+
+// === Main ===
+info(`[${new Date().toISOString()}] Démarrage pipeline SEO silo`);
+const depuisISO = new Date(Date.now() - 90 * 864e5).toISOString(); // 90 derniers jours
+const allAlertes = await fetchAlertes({ depuisISO, log });
+info(`\n${allAlertes.length} rappels récupérés sur 90 jours`);
+
+const results = [];
+for (const silo of SILOS) {
+  try {
+    results.push(await buildSilo(silo, allAlertes));
+  } catch (e) {
+    console.error(`❌ Erreur silo ${silo.key} : ${e.message}`);
+    throw e;
+  }
+}
+await buildRssAlimentaire(allAlertes);
+
+// IndexNow : ping avec toutes les URLs régénérées (clé publique à poser à la racine en <key>.txt)
+// La clé est publique par design IndexNow : le fichier <key>.txt est servi publiquement à la racine du site.
+const INDEXNOW_KEY_FALLBACK = "d2957fb1bc4f10e7617d56a961914d77";
+const indexNowKey = process.env.INDEXNOW_KEY || INDEXNOW_KEY_FALLBACK;
+if (indexNowKey && indexNowKey.length >= 8) {
+  const urls = results.map((r) => r.urlPage);
+  await pingIndexNow({
+    host: "veillecitoyenne.fr",
+    key: indexNowKey,
+    keyLocation: `${SITE}/${indexNowKey}.txt`,
+    urls,
+    log: info,
+  });
+} else {
+  info("\n(IndexNow non appelé : INDEXNOW_KEY non défini)");
+}
+
+info(`\n[${new Date().toISOString()}] Pipeline terminé — ${results.length} silos générés`);
+results.forEach((r) => info(`  · ${r.slug.padEnd(42)} ${String(r.alertes).padStart(4)} rappels${r.latestDate ? " · dernier " + r.latestDate : ""}`));
