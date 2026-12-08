@@ -447,69 +447,76 @@ const guide5 = {
 // ============================================================================
 const guide6 = {
   slugPage: "/dossiers/buitoni-2022/",
-  title: "Affaire Buitoni 2022 : rappel pizzas Fraîch'Up, E. coli, ce qu'il faut savoir",
-  h1: "Affaire Buitoni : le rappel des pizzas Fraîch'Up de 2022",
+  title: "Pizzas Buitoni Fraîch'Up 2022 : les faits publiés par les autorités",
+  h1: "Pizzas Buitoni Fraîch'Up : les faits de 2022",
   h1Highlight: "Buitoni",
-  description: "Retour sur l'affaire des pizzas Buitoni Fraîch'Up contaminées à l'E. coli en 2022 : chronologie, bilan sanitaire, enquête, conséquences pour la marque.",
-  eyebrow: "Dossier historique",
+  description: "Pizzas Buitoni Fraîch'Up et infections à E. coli en 2022 : chronologie, bilan de Santé publique France et état de la procédure, avec les sources.",
+  eyebrow: "Dossier",
   breadcrumb: [
     { name: "Accueil", url: SITE + "/" },
-    { name: "Dossiers", url: SITE + "/dossiers/" },
-    { name: "Affaire Buitoni 2022", url: SITE + "/dossiers/buitoni-2022/" },
+    { name: "Pizzas Buitoni Fraîch'Up 2022", url: SITE + "/dossiers/buitoni-2022/" },
   ],
-  lead: "Au printemps 2022, la France connaît l'une des pires affaires sanitaires alimentaires de la décennie. Des pizzas Buitoni Fraîch'Up contaminées à l'Escherichia coli entraînent le rappel massif d'une gamme, de nombreux cas d'infections graves chez des enfants, et plusieurs décès. L'usine de Caudry est fermée. Voici ce qu'on sait.",
+  lead: "En 2022, des cas groupés d'infections graves à la bactérie E. coli, principalement chez des enfants, ont été reliés par les autorités sanitaires à des pizzas surgelées de la gamme Fraîch'Up de la marque Buitoni. Cette page reprend les faits publiés par les sources officielles, datés et attribués, sans rien y ajouter.",
   heroImageUrl: SITE + "/og-image.png",
-  heroImageAlt: "Veille Citoyenne — Affaire Buitoni 2022",
+  heroImageAlt: "Veille Citoyenne — Pizzas Buitoni Fraîch'Up 2022",
   datePublished: NOW,
-  dateModified: NOW,
+  dateModified: "2026-12-08T13:30:00+01:00",
   contentHtml: `
-<div class="warning"><p><b>Brouillon à relire</b> — Les faits, chiffres et évolutions judiciaires de cette affaire sont sensibles. À confronter aux dernières publications de Santé Publique France et de la DGCCRF avant publication définitive, en particulier le bilan sanitaire actualisé et l'état de l'instruction pénale.</p></div>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h2>Chronologie des faits</h2>
-<p>Dès le début 2022, Santé Publique France observe une recrudescence inhabituelle d'infections à <strong>Escherichia coli entérohémorragique (STEC)</strong> chez des enfants, pouvant conduire à un syndrome hémolytique et urémique (SHU) — une complication grave touchant les reins et pouvant être mortelle.</p>
-<p>Les investigations épidémiologiques remontent, courant mars 2022, à une origine commune : la consommation de pizzas surgelées de la gamme <strong>Fraîch'Up</strong> de la marque Buitoni, filiale du groupe Nestlé.</p>
-<p>Le <strong>18 mars 2022</strong>, Buitoni annonce le rappel immédiat et le retrait des pizzas Fraîch'Up. Les rappels s'étendent ensuite progressivement à l'ensemble de la gamme produite à l'usine de Caudry (Nord). Fin mars, la marque demande aux consommateurs de ne pas consommer <strong>aucune</strong> pizza Fraîch'Up, quelle que soit sa date.</p>
-<p>Le <strong>30 mars 2022</strong>, une information judiciaire est ouverte à Paris pour "homicides involontaires", "blessures involontaires", "mise en danger de la vie d'autrui" et "tromperie".</p>
-
-<h2>Le bilan sanitaire</h2>
-<p>Les derniers bilans publiés par Santé Publique France recensent une soixantaine de cas de syndrome hémolytique et urémique (SHU) associés aux pizzas Fraîch'Up, principalement chez des enfants de moins de 10 ans. Au moins deux enfants sont décédés en conséquence directe de leur infection. D'autres gardent des séquelles rénales lourdes.</p>
-<div class="warning"><p><b>Pour les familles concernées</b> : l'association des familles de victimes peut orienter vers un accompagnement juridique et psychologique. Le nom et les contacts de l'association doivent être vérifiés avant publication.</p></div>
-
-<h2>L'enquête sur l'usine de Caudry</h2>
-<p>L'enquête administrative et les contrôles DGCCRF sur l'usine Buitoni de Caudry (Nord) révèlent des défaillances majeures d'hygiène :</p>
+<h2>Chronologie</h2>
 <ul>
-  <li>Présence de rongeurs dans les locaux de production.</li>
-  <li>Problèmes de nettoyage et de maintenance des équipements.</li>
-  <li>Défauts dans le suivi des procédures HACCP.</li>
-</ul>
-<p>Buitoni, filiale de Nestlé, suspend la production sur le site en mars 2022. L'usine est fermée définitivement courant 2022 et démantelée. Les pizzas Fraîch'Up ne sont plus commercialisées. Les autres gammes Buitoni (pâtes, sauces, gnocchis) continuent d'être vendues, produites dans d'autres usines.</p>
-
-<h2>L'instruction judiciaire</h2>
-<p>Une information judiciaire pour homicides involontaires et tromperie est en cours. Plusieurs dirigeants du site ont été mis en examen. Les familles de victimes sont parties civiles, représentées par une association dédiée. L'instruction suit son cours au moment de la rédaction de cette page, et aucune décision définitive n'a encore été rendue.</p>
-
-<h2>Les leçons pour les consommateurs</h2>
-<p>L'affaire Buitoni est un cas d'école qui a modifié la vigilance des autorités françaises sur les contrôles en production. Pour les consommateurs, elle rappelle plusieurs principes :</p>
-<ul>
-  <li><strong>Les rappels massifs sont l'exception, pas la règle</strong>. Mais quand ils tombent, ils demandent une réaction rapide.</li>
-  <li><strong>Les enfants sont particulièrement vulnérables</strong> aux contaminations alimentaires. Les rappels concernant des produits pour enfants méritent une attention immédiate.</li>
-  <li><strong>Les symptômes de SHU</strong> (diarrhée sanglante, fatigue intense, pâleur, diminution des urines) doivent amener à consulter aux urgences sans attendre.</li>
-  <li><strong>La traçabilité par lot</strong> est la seule information fiable. Un rappel ne concerne pas automatiquement toute une gamme ou toute une marque : il faut vérifier les lots précis.</li>
+  <li><strong>10 février 2022</strong> : Santé publique France identifie un excès de signalements de syndrome hémolytique et urémique (SHU) chez des enfants. Les investigations débutent le 11 février 2022 (rapport de Santé publique France).</li>
+  <li><strong>18 mars 2022</strong> : l'entreprise procède au retrait-rappel de l'ensemble des pizzas de la gamme Fraîch'Up commercialisées depuis juin 2021. Les autorités demandent aux personnes qui en détiennent de ne pas les consommer et de les détruire (Santé publique France).</li>
+  <li><strong>22 mars 2022</strong> : depuis cette date, une enquête préliminaire est en cours au pôle santé publique du parquet de Paris (Réussir Les Marchés, 16 mai 2022).</li>
+  <li><strong>30 mars 2022</strong> : les autorités sanitaires demandent à nouveau de ne pas consommer ces pizzas et de les détruire, et invitent chaque foyer à vérifier son congélateur (communiqué commun DGCCRF, Direction générale de la santé, Santé publique France).</li>
+  <li><strong>1er avril 2022</strong> : la production de l'usine de Caudry (Nord) est à l'arrêt sur décision du préfet du Nord, après le constat par l'État d'« anomalies en matière d'hygiène des établissements et des denrées » (communiqué de la préfecture du Nord du 16 décembre 2022).</li>
+  <li><strong>Mai 2022</strong> : une information judiciaire est ouverte par le pôle santé publique du parquet de Paris (Réussir Les Marchés, 16 mai 2022).</li>
+  <li><strong>16 décembre 2022</strong> : le préfet du Nord autorise la reprise partielle de la production, pour les pizzas à pâte cuite (communiqué de la préfecture).</li>
+  <li><strong>30 mars 2023</strong> : Nestlé France présente un projet de cessation des activités de production de l'usine (Nestlé France).</li>
+  <li><strong>1er février 2024</strong> : Nestlé France indique avoir finalisé un projet de cession de l'usine de Caudry (Nestlé France).</li>
+  <li><strong>2 et 4 juillet 2024</strong> : mise en examen de deux sociétés (voir plus bas).</li>
 </ul>
 
-<h2>Où en est la marque Buitoni aujourd'hui</h2>
-<p>La marque Buitoni, toujours propriété de Nestlé, continue à commercialiser des produits (pâtes, sauces, gnocchis) en France. Les pizzas ont été retirées de l'offre. Chaque nouveau rappel RappelConso concernant Buitoni est visible sur notre <a href="/rappels-alimentaires/buitoni/">page dédiée Buitoni</a>.</p>
+<h2>Le bilan de Santé publique France</h2>
+<p>Le rapport de Santé publique France sur cette épidémie, publié le 23 février 2026 et mis à jour le 5 mars 2026, recense :</p>
+<ul>
+  <li>57 cas confirmés et 2 cas probables ;</li>
+  <li>58 cas chez des enfants, dont 50 ont présenté un SHU ;</li>
+  <li>deux décès ;</li>
+  <li>un âge médian de six ans ;</li>
+  <li>des débuts de signes entre le 18 janvier et le 5 avril 2022.</li>
+</ul>
+<p>Le même rapport indique que des prélèvements de pâte à pizza ont été positifs pour les souches épidémiques, et qu'un échantillon de farine utilisée par l'entreprise a été positif pour la souche O26:H11.</p>
+
+<h2>La procédure judiciaire</h2>
+<p>Selon Nestlé France, les juges d'instruction ont mis en examen la Société des Produits Alimentaires de Caudry (SPAC), filiale de Nestlé France, le 2 juillet, et Nestlé France le 4 juillet. Une dépêche de l'AFP du 5 juillet 2024 précise, d'après une porte-parole de Nestlé France, les chefs retenus : homicide involontaire, blessures involontaires et tromperie.</p>
+<p>Une mise en examen n'est pas une condamnation : ces sociétés sont présumées innocentes.</p>
+<p>Sur sa page consacrée à ce dossier, non datée et consultée le 08/12/2026, Nestlé France écrit que l'instruction pénale se poursuit et qu'aucun jugement n'a été rendu. Nous n'avons trouvé aucune annonce de procès ni aucune décision de justice à cette date.</p>
+
+<h2>Indemnisation</h2>
+<p>Nestlé France indique avoir conclu un accord collectif avec certaines victimes pour mettre en place un processus d'indemnisation individuelle.</p>
+
+<h2>Sources</h2>
+<ul>
+  <li>Santé publique France, <a href="https://www.santepubliquefrance.fr/syndrome-hemolytique-et-uremique-pediatrique/enquetesetudes/epidemie-dinfections-a-escherichia-coli-producteurs-de-shiga-toxines-o26h11-et-o103h2-liee-a-la" target="_blank" rel="noopener">rapport sur l'épidémie d'infections à E. coli O26:H11 et O103:H2 liée à la consommation de pizzas surgelées</a>, publié le 23 février 2026.</li>
+  <li>Santé publique France, <a href="https://www.santepubliquefrance.fr/index.php/les-actualites/investigation-de-cas-groupes-de-syndrome-hemolytique-et-uremique-shu-et-1" target="_blank" rel="noopener">point de situation au 25 avril 2022</a>.</li>
+  <li>DGCCRF, Direction générale de la santé, Santé publique France, <a href="https://www.santepubliquefrance.fr/index.php/presse/cas-graves-de-syndrome-hemolytique-et-uremique-shu-chez-lenfant-de-nouveaux-cas-signales-les" target="_blank" rel="noopener">communiqué du 30 mars 2022</a>.</li>
+  <li>Préfecture du Nord, communiqué du 16 décembre 2022 sur la reprise partielle de la production à Caudry.</li>
+  <li>Nestlé France, <a href="https://www.nestle.fr/ask-nestle/answers/pizzas-fraich-marque-buitoni" target="_blank" rel="noopener">page « Pizzas Fraîch'Up de la marque Buitoni »</a>, consultée le 08/12/2026.</li>
+  <li>Réussir Les Marchés, <a href="https://www.reussir.fr/lesmarches/e-coli-dans-les-pizzas-buitoni-la-justice-prend-laffaire-en-mains" target="_blank" rel="noopener">article du 16 mai 2022</a>.</li>
+  <li>AFP, <a href="https://www.abcbourse.com/marches/scandale-des-pizzas-contaminees-nestle-france-mis-en-examen_636265" target="_blank" rel="noopener">dépêche du 5 juillet 2024</a>.</li>
+</ul>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>. Toute personne ou société citée peut exercer son droit de réponse à la même adresse.</p>
 `,
   faq: [
-    { q: "Combien d'enfants ont été touchés par les pizzas Fraîch'Up ?", r: "Les derniers bilans officiels de Santé Publique France recensent une soixantaine de cas de syndrome hémolytique et urémique (SHU) liés à la consommation de ces pizzas, principalement chez des enfants. Au moins deux enfants sont décédés." },
-    { q: "Les pizzas Buitoni sont-elles encore en vente ?", r: "Non. La gamme Fraîch'Up a été définitivement retirée et n'est plus produite. La marque Buitoni (Nestlé) continue de commercialiser d'autres produits (pâtes, gnocchis, sauces) qui ne sont pas liés à cette affaire." },
-    { q: "Où en est l'instruction judiciaire ?", r: "Une information judiciaire pour homicides involontaires et tromperie est en cours depuis mars 2022. Plusieurs responsables ont été mis en examen. Les familles de victimes sont parties civiles. Aucune décision définitive n'a encore été rendue." },
-    { q: "Comment reconnaître un syndrome hémolytique et urémique (SHU) ?", r: "Les symptômes apparaissent généralement après une diarrhée (parfois sanglante). On observe une grande fatigue, une pâleur, une diminution des urines, parfois des œdèmes. Ces symptômes, surtout chez un enfant, demandent une consultation en urgence." },
+    { q: "Quel est le bilan de l'épidémie liée aux pizzas Fraîch'Up ?", r: "Le rapport de Santé publique France publié le 23 février 2026 recense 57 cas confirmés et 2 cas probables. Sur 58 cas chez des enfants, 50 ont présenté un syndrome hémolytique et urémique. Deux décès sont rapportés." },
+    { q: "Les pizzas Fraîch'Up sont-elles encore fabriquées ?", r: "Selon Nestlé France, la production de ce produit a été arrêtée en mars 2022." },
+    { q: "Où en est la procédure judiciaire ?", r: "Selon Nestlé France, deux sociétés ont été mises en examen les 2 et 4 juillet 2024 : la filiale qui exploitait l'usine de Caudry et Nestlé France. Elles sont présumées innocentes. Nestlé France écrit que l'instruction se poursuit et qu'aucun jugement n'a été rendu (page consultée le 08/12/2026)." },
   ],
   related: [
-    { url: "/rappels-alimentaires/buitoni/", titre: "Rappels Buitoni aujourd'hui", resume: "Liste à jour en temps réel" },
-    { url: "/dossiers/kinder-2022/", titre: "Affaire Kinder 2022", resume: "Salmonelle chocolats" },
-    { url: "/rappels-alimentaires/produit-rappele-consomme-que-faire/", titre: "J'ai mangé un produit rappelé", resume: "Marche à suivre" },
-    { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Pilier général" },
+    { url: "/rappels-alimentaires/buitoni/", titre: "Rappels Buitoni", resume: "Rappels publiés sur RappelConso" },
+    { url: "/rappels-alimentaires/", titre: "Rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
   ],
   author: AUTHOR,
 };
@@ -519,62 +526,69 @@ const guide6 = {
 // ============================================================================
 const guide7 = {
   slugPage: "/dossiers/kinder-2022/",
-  title: "Affaire Kinder 2022 : rappel chocolats Pâques, salmonelle Arlon",
-  h1: "Affaire Kinder : le rappel des chocolats Pâques 2022",
+  title: "Chocolats Kinder et salmonellose 2022 : les faits publiés par les autorités",
+  h1: "Chocolats Kinder et salmonellose : les faits de 2022",
   h1Highlight: "Kinder",
-  description: "Retour sur le rappel massif des chocolats Kinder du printemps 2022, dû à une salmonellose remontée à l'usine Ferrero d'Arlon : chronologie, cas recensés, suites.",
-  eyebrow: "Dossier historique",
+  description: "Chocolats Kinder et salmonellose en 2022 : chronologie, bilans de Santé publique France et de l'ECDC, usine d'Arlon, avec les sources.",
+  eyebrow: "Dossier",
   breadcrumb: [
     { name: "Accueil", url: SITE + "/" },
-    { name: "Dossiers", url: SITE + "/dossiers/" },
-    { name: "Affaire Kinder 2022", url: SITE + "/dossiers/kinder-2022/" },
+    { name: "Chocolats Kinder 2022", url: SITE + "/dossiers/kinder-2022/" },
   ],
-  lead: "Au printemps 2022, à quelques jours de Pâques, une contamination à la salmonelle remontée à l'usine Ferrero d'Arlon (Belgique) déclenche l'un des plus gros rappels de produits de confiserie jamais organisés en Europe. Des millions de chocolats Kinder sont retirés des rayons. Retour sur l'affaire.",
+  lead: "En 2022, une épidémie de salmonellose touchant surtout de jeunes enfants a été reliée par les autorités sanitaires à des chocolats de la marque Kinder fabriqués dans l'usine Ferrero d'Arlon, en Belgique. Cette page reprend les faits publiés par les sources officielles, datés et attribués, sans rien y ajouter.",
   heroImageUrl: SITE + "/og-image.png",
-  heroImageAlt: "Veille Citoyenne — Affaire Kinder 2022",
+  heroImageAlt: "Veille Citoyenne — Chocolats Kinder 2022",
   datePublished: NOW,
-  dateModified: NOW,
+  dateModified: "2026-12-08T13:30:00+01:00",
   contentHtml: `
-<div class="warning"><p><b>Brouillon à relire</b> — Les chiffres de cas et pays concernés viennent des bulletins de Santé Publique France et de l'ECDC. À confronter aux dernières publications avant mise en ligne, en particulier pour les données chiffrées exactes.</p></div>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h2>Comment l'affaire a éclaté</h2>
-<p>Fin 2021 et début 2022, les autorités sanitaires britanniques puis européennes identifient une recrudescence inhabituelle de salmonelloses à <strong>Salmonella Typhimurium monophasique</strong>. Les investigations épidémiologiques, coordonnées par l'ECDC (European Centre for Disease Prevention and Control) et Santé Publique France, remontent à la consommation de chocolats Kinder.</p>
-<p>La source est isolée en mars 2022 : l'<strong>usine Ferrero d'Arlon</strong>, en Belgique, où sont fabriqués des Kinder Surprise, Schoko-Bons, Mini Eggs et Happy Moments pour toute l'Europe. Les contaminations auraient leur origine dans des réservoirs de beurre de lait livrés à l'usine en décembre 2021.</p>
-
-<h2>Le rappel et la fermeture d'Arlon</h2>
-<p>Ferrero annonce en plusieurs vagues le rappel des produits concernés, d'abord circonscrit à quelques références, puis étendu à l'ensemble des chocolats Kinder produits à Arlon. Compte tenu de la période (Pâques 2022, pic de ventes), l'opération est massive : <strong>plusieurs millions de produits</strong> sont retirés des rayons en France et dans une quinzaine de pays européens.</p>
-<p>L'Agence fédérale belge pour la sécurité de la chaîne alimentaire (AFSCA) ordonne la <strong>fermeture temporaire de l'usine d'Arlon</strong>. Des audits sanitaires sont menés. La production reprend quelques mois plus tard, après mise en conformité.</p>
-
-<h2>Le bilan sanitaire</h2>
-<p>Au total, l'ECDC a recensé plusieurs centaines de cas de salmonellose associés aux chocolats Kinder dans plus de 15 pays européens, dont de nombreux cas chez des enfants. En France, plusieurs dizaines de cas ont été confirmés par Santé Publique France. À la différence de l'affaire Buitoni, <strong>aucun décès n'a été recensé</strong> en lien direct avec cette contamination, mais plusieurs enfants ont été hospitalisés.</p>
-<p>La salmonellose provoque généralement des symptômes digestifs (diarrhée, fièvre, douleurs abdominales) qui durent 4 à 7 jours. Chez les nourrissons, les personnes âgées ou les immunodéprimés, les complications peuvent être plus graves (déshydratation sévère, forme invasive).</p>
-
-<h2>Les suites pour Ferrero</h2>
-<p>Ferrero a annoncé le renforcement des contrôles sur ses sites et des procédures de nettoyage. Le groupe a reconnu des défaillances dans le suivi des contaminations initiales fin 2021. Des actions en justice ont été engagées par des associations de consommateurs et des familles dans plusieurs pays européens.</p>
-<p>La marque Kinder n'a pas été impactée durablement sur le plan commercial, mais l'affaire reste citée comme exemple de défaillance de traçabilité : les contaminations étaient déjà identifiées en interne plusieurs semaines avant le déclenchement officiel du rappel.</p>
-
-<h2>Ce que ça change pour les consommateurs</h2>
-<p>L'affaire Kinder 2022 a conduit plusieurs autorités européennes à renforcer leur coordination sur les contaminations transfrontalières. Pour les consommateurs, elle rappelle que :</p>
+<h2>Chronologie</h2>
 <ul>
-  <li>Les rappels <strong>préventifs</strong> peuvent concerner d'immenses volumes, sans qu'il soit toujours possible d'identifier quels lots précis sont effectivement contaminés. En cas de doute, mieux vaut jeter que risquer.</li>
-  <li>La traçabilité des <strong>matières premières</strong> (ici, le beurre de lait) est aussi importante que celle du produit fini.</li>
-  <li>Les <strong>associations de consommateurs</strong> (UFC-Que Choisir, foodwatch) peuvent orienter vers des actions collectives en cas de dommage.</li>
+  <li><strong>15 décembre 2021</strong> : selon l'évaluation de l'ECDC et de l'EFSA (18 mai 2022, modifiée le 8 juin 2022), l'usine, que ce document appelle « usine belge B », reçoit les résultats de premiers prélèvements positifs à la salmonelle. Le même document désigne le circuit de matière grasse laitière anhydre comme point d'origine de la contamination dans l'usine.</li>
+  <li><strong>17 février 2022</strong> : le Royaume-Uni signale un groupe de cas d'infection à <em>Salmonella</em> Typhimurium monophasique (ECDC).</li>
+  <li><strong>Début avril 2022</strong> : selon l'évaluation de l'ECDC et de l'EFSA, l'autorité belge est informée d'une partie des résultats positifs de l'usine.</li>
+  <li><strong>Début avril 2022</strong> : Ferrero rappelle en France plusieurs produits Kinder : Kinder Surprise, Kinder Surprise Maxi, Schoko-Bons et Kinder Mini Eggs. Santé publique France date ce rappel du 4 avril dans son communiqué du 8 avril, et du 5 avril dans ses points de situation.</li>
+  <li><strong>8 avril 2022</strong> : les autorités belges retirent l'autorisation de production de l'usine d'Arlon, après avoir constaté que les informations fournies par Ferrero étaient incomplètes. L'ensemble des produits Kinder issus de cette usine est rappelé (communiqué relayé par Santé publique France).</li>
+  <li><strong>8 avril 2022</strong> : Ferrero annonce la suspension de l'activité de l'usine, reconnaît des inefficacités internes ayant retardé la collecte et le partage d'informations, et présente ses excuses (communiqué de Ferrero).</li>
+  <li><strong>17 juin 2022</strong> : autorisation conditionnelle de reprise de la production (Ferrero).</li>
+  <li><strong>16 septembre 2022</strong> : Ferrero annonce que l'autorité belge de sécurité alimentaire (AFSCA) a confirmé la licence de production de l'usine.</li>
 </ul>
 
-<h2>Et Kinder aujourd'hui</h2>
-<p>Les produits Kinder sont toujours en vente en Europe. La production d'Arlon a repris après mise en conformité. Les rappels actuels sur la marque Kinder sont visibles en temps réel sur notre <a href="/rappels-alimentaires/kinder/">page dédiée Kinder et Ferrero</a>.</p>
+<h2>Le bilan en France</h2>
+<p>Au 2 juin 2022, Santé publique France recense 118 cas de salmonellose avec une souche appartenant à l'épidémie, avec un âge médian de 4 ans. Vingt-deux personnes ont été hospitalisées, toutes sorties depuis. Aucun décès n'a été rapporté.</p>
+<p>Santé publique France précise dans ce point que ses points de situation hebdomadaires sont arrêtés et que la surveillance se poursuit.</p>
+
+<h2>Le bilan international</h2>
+<p>Au 15 juillet 2022, l'ECDC recense 401 cas dans l'Union européenne, l'Espace économique européen et au Royaume-Uni. Avec les cas identifiés au Canada, en Suisse et aux États-Unis, le total est de 455 cas.</p>
+<p>Dans l'évaluation de l'ECDC et de l'EFSA du 18 mai 2022 (modifiée le 8 juin 2022), 86,3 % des infections concernent des enfants de 10 ans ou moins, 41,3 % des cas pour lesquels l'information est disponible ont été hospitalisés, et aucun décès n'est rapporté à cette date.</p>
+
+<h2>Les procédures judiciaires</h2>
+<p>En Belgique, le parquet du Luxembourg a confirmé le 11 avril 2022 l'ouverture d'une enquête (TV Lux). En France, l'ouverture d'une enquête par le parquet de Paris a été rapportée par la presse en 2022.</p>
+<p>Nous n'avons trouvé aucune décision de justice publiée dans ce dossier à la date de vérification de cette page.</p>
+
+<h2>Sources</h2>
+<ul>
+  <li>ECDC, <a href="https://www.ecdc.europa.eu/en/news-events/15-july-update-monophasic-salmonella-typhimurium-outbreak-linked-chocolate-products" target="_blank" rel="noopener">mise à jour du 15 juillet 2022</a>.</li>
+  <li>ECDC et EFSA, <a href="https://www.ecdc.europa.eu/sites/default/files/documents/1st-update-ROA_monophasic-S-Typhimurium-ST34_2022-00014_UK-amended-8-June.pdf" target="_blank" rel="noopener">évaluation rapide de l'épidémie, première mise à jour du 18 mai 2022, modifiée le 8 juin 2022</a> (PDF, en anglais).</li>
+  <li>ECDC, <a href="https://ecdc.europa.eu/en/news-events/rapid-outbreak-assessment-multi-country-salmonella-outbreak-linked-chocolate-products" target="_blank" rel="noopener">évaluation rapide d'avril 2022</a>.</li>
+  <li>Santé publique France, <a href="https://www.santepubliquefrance.fr/les-actualites/epidemie-internationale-de-salmonellose-chez-des-jeunes-enfants-en-lien-avec-la-5" target="_blank" rel="noopener">point de situation en France au 2 juin 2022</a>.</li>
+  <li>DGCCRF, Direction générale de la santé, Santé publique France, <a href="https://www.santepubliquefrance.fr/presse/rappel-de-lentierete-des-produits-kinder-fabriques-a-lusine-darlon-fermee-par-les-autorites" target="_blank" rel="noopener">communiqué du 8 avril 2022</a>.</li>
+  <li>Ferrero, <a href="https://prnewswire.com/news-releases/ferrero-announces-the-temporary-suspension-of-operations-in-arlon-belgium-and-extends-the-recall-of-kinder-products-manufactured-in-the-plant-301520841.html" target="_blank" rel="noopener">communiqué du 8 avril 2022</a> (en anglais).</li>
+  <li>Ferrero, <a href="https://www.ferrero.com/uk/en/news-stories/news/roduction-licence-confirmed-for-ferrero-arlon" target="_blank" rel="noopener">communiqué du 16 septembre 2022</a> (en anglais).</li>
+  <li>TV Lux, <a href="https://www.tvlux.be/actu/info/salmonelle-chez-ferrero-le-parquet-a-ouvert-une-enquete_39987" target="_blank" rel="noopener">article du 11 avril 2022</a>.</li>
+  <li>AFP, <a href="https://expatica.com/be/general/france-opens-probe-into-kinder-candy-salmonella-cases-267716" target="_blank" rel="noopener">dépêche reprise par Expatica, 2022</a> (en anglais).</li>
+</ul>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>. Toute personne ou société citée peut exercer son droit de réponse à la même adresse.</p>
 `,
   faq: [
-    { q: "L'affaire Kinder 2022 a-t-elle fait des morts ?", r: "Non. À la différence d'autres crises sanitaires, aucun décès n'a été associé à cette contamination à la salmonelle. Plusieurs enfants ont cependant été hospitalisés dans plusieurs pays européens, et des centaines de cas de salmonellose ont été recensés." },
-    { q: "Peut-on encore consommer les chocolats Kinder aujourd'hui ?", r: "Oui. Les lots concernés en 2022 ont été intégralement retirés et détruits. L'usine d'Arlon a repris sa production après mise en conformité. Les produits Kinder actuellement en rayon ne sont pas liés à cette affaire." },
-    { q: "Comment Ferrero a-t-il expliqué les retards dans le rappel ?", r: "Le groupe a reconnu avoir détecté des contaminations dès décembre 2021 dans le beurre de lait utilisé à Arlon, mais sans estimer alors qu'elles pouvaient contaminer le produit fini. La traçabilité interne de ces incidents est au cœur des critiques et des procédures judiciaires engagées." },
-    { q: "Comment reconnaître une salmonellose ?", r: "Les symptômes apparaissent 6 à 72 heures après l'ingestion : diarrhée, fièvre, douleurs abdominales, nausées, parfois vomissements. Chez un adulte en bonne santé, elle guérit spontanément en quelques jours avec une bonne hydratation. Chez un enfant, une personne âgée ou immunodéprimée, consultez un médecin." },
+    { q: "Combien de cas ont été recensés en France ?", r: "Au 2 juin 2022, Santé publique France recense 118 cas de salmonellose liés à cette épidémie, avec un âge médian de 4 ans. Vingt-deux personnes ont été hospitalisées, toutes sorties depuis." },
+    { q: "Y a-t-il eu des décès ?", r: "Aucun décès n'est rapporté par Santé publique France dans son point au 2 juin 2022, ni par l'ECDC et l'EFSA dans leur évaluation du 18 mai 2022." },
+    { q: "L'usine d'Arlon a-t-elle repris sa production ?", r: "Selon Ferrero, l'usine a reçu une autorisation conditionnelle le 17 juin 2022, puis l'autorité belge de sécurité alimentaire (AFSCA) a confirmé sa licence de production, ce que Ferrero a annoncé le 16 septembre 2022." },
   ],
   related: [
-    { url: "/rappels-alimentaires/kinder/", titre: "Rappels Kinder aujourd'hui", resume: "Liste à jour en temps réel" },
-    { url: "/dossiers/buitoni-2022/", titre: "Affaire Buitoni 2022", resume: "Pizzas Fraîch'Up E. coli" },
-    { url: "/rappels-alimentaires/produit-rappele-consomme-que-faire/", titre: "J'ai mangé un produit rappelé", resume: "Marche à suivre" },
-    { url: "/rappels-bebe-enfant/", titre: "Rappels bébé & enfant", resume: "Produits enfant" },
+    { url: "/rappels-alimentaires/kinder/", titre: "Rappels Kinder et Ferrero", resume: "Rappels publiés sur RappelConso" },
+    { url: "/rappels-alimentaires/", titre: "Rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
   ],
   author: AUTHOR,
 };
