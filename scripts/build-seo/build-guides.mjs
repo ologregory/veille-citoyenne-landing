@@ -14,77 +14,51 @@ const NOW = "2026-12-07T18:00:00+01:00";
 // ============================================================================
 const guide1 = {
   slugPage: "/rappels-alimentaires/produit-rappele-consomme-que-faire/",
-  title: "J'ai mangé un produit rappelé : que faire ? Marche à suivre",
-  h1: "J'ai mangé un produit rappelé, que faire ?",
-  h1Highlight: "produit rappelé",
-  description: "Vous avez consommé un produit qui vient d'être rappelé ? Voici la conduite à tenir selon le type de risque, les symptômes à surveiller et quand consulter un médecin.",
-  eyebrow: "Guide pratique",
+  title: "Produit rappelé : ce qu'indiquent les sources officielles",
+  h1: "Produit rappelé : ce qu'indiquent les sources officielles",
+  h1Highlight: "sources officielles",
+  description: "Produit rappelé en votre possession ou déjà consommé : les étapes indiquées par service-public.gouv.fr, avec les sources.",
+  eyebrow: "Rappels",
   breadcrumb: [
     { name: "Accueil", url: SITE + "/" },
     { name: "Rappels alimentaires", url: SITE + "/rappels-alimentaires/" },
-    { name: "Produit consommé : que faire ?", url: SITE + "/rappels-alimentaires/produit-rappele-consomme-que-faire/" },
+    { name: "Produit rappelé", url: SITE + "/rappels-alimentaires/produit-rappele-consomme-que-faire/" },
   ],
-  lead: "Un rappel sort et vous réalisez que vous avez consommé le produit concerné. Dans la majorité des cas, il n'y a aucune conséquence. Mais il est utile de savoir quels signes surveiller et quand il faut consulter rapidement.",
+  lead: "Service-public.gouv.fr indique la marche à suivre lorsqu'on possède un produit rappelé. Cette page la reprend telle quelle. Elle ne donne aucun conseil médical.",
   heroImageUrl: SITE + "/og-image.png",
-  heroImageAlt: "Veille Citoyenne — Guide : j'ai mangé un produit rappelé",
+  heroImageAlt: "Veille Citoyenne",
   datePublished: NOW,
-  dateModified: NOW,
+  dateModified: "2026-12-08T17:00:00+01:00",
   contentHtml: `
-<h2>1. Identifier le risque mentionné dans le rappel</h2>
-<p>Chaque fiche RappelConso indique un <strong>motif de rappel</strong> et un <strong>risque encouru</strong>. C'est la première information à repérer. Les motifs les plus fréquents sont :</p>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
+
+<h2>Les étapes indiquées par service-public.gouv.fr</h2>
+<p>Dans une <a href="https://www.service-public.gouv.fr/particuliers/actualites/A18561" target="_blank" rel="noopener">page publiée le 27 octobre 2025</a>, service-public.gouv.fr indique, pour une personne qui possède un produit rappelé :</p>
 <ul>
-  <li><strong>Contamination bactériologique</strong> : Listeria monocytogenes, Salmonella, E. coli, staphylocoques. Risque principalement digestif ou systémique.</li>
-  <li><strong>Allergène non déclaré</strong> : lait, œuf, gluten, soja, fruits à coque. Pas de risque sauf si vous êtes allergique à l'ingrédient en question.</li>
-  <li><strong>Corps étranger</strong> : verre, métal, plastique. Risque de blessure, pas d'intoxication.</li>
-  <li><strong>Résidus chimiques</strong> : oxyde d'éthylène, pesticides, métaux lourds. Risque long terme, pas aigu.</li>
-  <li><strong>Mycotoxines</strong> : aflatoxines, ochratoxines. Risque long terme.</li>
+  <li>ne plus utiliser le produit et le mettre immédiatement de côté ;</li>
+  <li>vérifier les informations sur <a href="https://rappel.conso.gouv.fr" target="_blank" rel="noopener">rappel.conso.gouv.fr</a> : photo, numéro de lot, marque, distributeur ;</li>
+  <li>suivre les instructions : retour en magasin, destruction du produit ou contact avec le fabricant ;</li>
+  <li>surveiller son état de santé en cas d'exposition ou de symptômes inhabituels ;</li>
+  <li>conserver les preuves d'achat (ticket de caisse, emballage, photos) ;</li>
+  <li>informer son entourage.</li>
 </ul>
-<div class="callout"><p><b>À retenir</b> : la conduite à tenir dépend du risque. Un allergène non déclaré ne vous concerne pas si vous n'êtes pas allergique. Une contamination bactérienne demande au contraire de rester vigilant quelques jours.</p></div>
+<h2>Où trouver les consignes propres à chaque rappel</h2>
+<p>L'Institut national de la consommation renvoie, pour chaque rappel, à la rubrique « Informations pratiques concernant le rappel » de la fiche publiée sur RappelConso.</p>
+<p>Les sources consultées ne donnent pas de conduite médicale générale. Cette page n'en donne pas non plus.</p>
 
-<h2>2. Je n'ai aucun symptôme</h2>
-<p>Dans la plupart des cas, vous ne développerez aucun symptôme. Les contrôles RappelConso retirent des lots à titre préventif, souvent avant même qu'un cas ne soit rapporté. La contamination d'un lot ne signifie pas que chaque pot, chaque sachet ou chaque bouteille du lot est forcément contaminé.</p>
-<p>Si vous n'avez rien ressenti depuis la consommation, voici les délais de surveillance recommandés selon le pathogène :</p>
+<h2>Sources</h2>
 <ul>
-  <li><strong>Salmonellose</strong> : symptômes 6 à 72 h après ingestion. Au-delà de 5 jours sans symptôme, le risque est écarté.</li>
-  <li><strong>E. coli entéro-hémorragique</strong> : symptômes 3 à 4 jours en moyenne, jusqu'à 10 jours maximum.</li>
-  <li><strong>Listeria</strong> : incubation jusqu'à 70 jours chez les personnes vulnérables (femmes enceintes, immunodéprimés, personnes âgées). Chez une personne en bonne santé, l'infection est souvent asymptomatique ou bénigne.</li>
-  <li><strong>Campylobacter</strong> : symptômes 2 à 5 jours après ingestion.</li>
+  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A18561" target="_blank" rel="noopener">« RappelConso recense les rappels de produits dangereux ou défectueux »</a>, publié le 27 octobre 2025.</li>
+  <li>Institut national de la consommation, <a href="https://www.inc-conso.fr/content/rappels-de-produits-comment-ca-marche" target="_blank" rel="noopener">« Rappels de produits, comment ça marche ? »</a>, page consultée le 08/12/2026.</li>
 </ul>
-
-<h2>3. Je ressens des symptômes</h2>
-<p>Les symptômes évocateurs d'une intoxication alimentaire sont : nausées, vomissements, diarrhée (parfois sanglante), crampes abdominales, fièvre. Dans la majorité des cas, ces symptômes passent en 24 à 48 heures sans traitement particulier, en s'hydratant.</p>
-<div class="warning"><p><b>Consultez un médecin rapidement</b> si vous présentez : fièvre au-dessus de 38,5 °C qui ne cède pas, diarrhée sanglante, signes de déshydratation importante (bouche sèche, urines rares et foncées, vertiges), douleurs abdominales intenses, raideur de la nuque, confusion, ou si les symptômes durent plus de 3 jours.</p></div>
-<p>Allez aux urgences sans attendre si vous êtes <strong>enceinte</strong>, <strong>immunodéprimé</strong>, ou si c'est un <strong>nourrisson ou une personne âgée</strong> qui présente ces signes.</p>
-
-<h2>4. Que dire au médecin</h2>
-<p>Précisez toujours à votre médecin ou aux urgences :</p>
-<ul>
-  <li>Le <strong>nom exact du produit</strong> consommé et sa marque.</li>
-  <li>La <strong>date et l'heure de consommation</strong>.</li>
-  <li>Le <strong>motif du rappel</strong> tel qu'indiqué sur RappelConso (nom du pathogène ou de la contamination).</li>
-  <li>Le <strong>numéro de lot</strong> si vous l'avez noté avant de jeter le produit.</li>
-  <li>Le <strong>lien vers la fiche RappelConso</strong> correspondante.</li>
-</ul>
-<p>Cette information change la prise en charge : certaines infections demandent des analyses biologiques spécifiques et un traitement antibiotique ciblé.</p>
-
-<h2>5. Déclarer une intoxication</h2>
-<p>Si vous avez contracté une intoxication alimentaire liée à un produit rappelé, vous pouvez le signaler à la <strong>DGCCRF</strong> via <a href="https://signal.conso.gouv.fr" target="_blank" rel="noopener">signal.conso.gouv.fr</a>. Cela aide les autorités à mesurer l'ampleur réelle du problème et à ajuster la portée des rappels.</p>
-<p>Pour un empoisonnement avéré, les <strong>Centres antipoison</strong> régionaux sont joignables 24 h/24 au 01 40 05 48 48 (Paris) ou autres numéros régionaux. Ils peuvent orienter vers la bonne prise en charge en quelques minutes.</p>
-
-<h2>6. Et si je veux être prévenu AVANT d'avoir consommé ?</h2>
-<p>Les rappels tombent souvent plusieurs jours après la mise en rayon du produit. L'idéal est d'être prévenu dès qu'un rappel est publié, pour pouvoir vérifier si vous avez le produit chez vous.</p>
-<p>L'application <strong>Veille Citoyenne</strong> agrège les rappels RappelConso en temps réel et envoie une notification instantanée pour les catégories que vous avez sélectionnées. Elle permet aussi de <a href="/guides/scanner-code-barres/">scanner un code-barres</a> pour vérifier qu'un produit n'est pas rappelé.</p>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Combien de temps après avoir mangé un produit peut-on tomber malade ?", r: "Cela dépend du pathogène : 6 à 72 h pour une salmonelle, 2 à 5 jours pour Campylobacter, jusqu'à 10 jours pour E. coli entérohémorragique, jusqu'à 70 jours pour Listeria chez une personne vulnérable." },
-    { q: "Dois-je aller aux urgences si je n'ai aucun symptôme ?", r: "Non, dans l'immense majorité des cas vous ne développerez aucun symptôme. Les urgences se consultent en cas de fièvre élevée, diarrhée sanglante, signes de déshydratation importante, ou si vous êtes enceinte, immunodéprimé, nourrisson ou personne âgée." },
-    { q: "Dois-je garder le produit rappelé comme preuve ?", r: "Notez au moins le numéro de lot, la date et la marque avant de le jeter ou de le rapporter au magasin. Si vous présentez des symptômes, cette information est précieuse pour votre médecin." },
-    { q: "Où signaler une intoxication alimentaire liée à un rappel ?", r: "Sur signal.conso.gouv.fr (DGCCRF) ou en appelant le Centre antipoison régional. Votre médecin peut aussi faire une déclaration obligatoire pour certaines infections (listériose, salmonellose à sérotypes typhiques)." },
+    { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." }
   ],
   related: [
-    { url: "/rappels-alimentaires/remboursement-produit-rappele/", titre: "Se faire rembourser", resume: "Procédures enseigne par enseigne" },
-    { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Liste à jour en temps réel" },
-    { url: "/guides/scanner-code-barres/", titre: "Scanner un produit", resume: "Vérifier en 2 secondes" },
+    { url: "/rappels-alimentaires/remboursement-produit-rappele/", titre: "Remboursement d'un produit rappelé", resume: "Ce que disent les sources officielles" },
+    { url: "/rappels-alimentaires/", titre: "Rappels alimentaires", resume: "Rappels publiés sur RappelConso" }
   ],
   author: AUTHOR,
 };
@@ -94,77 +68,52 @@ const guide1 = {
 // ============================================================================
 const guide2 = {
   slugPage: "/rappels-alimentaires/remboursement-produit-rappele/",
-  title: "Se faire rembourser un produit rappelé : procédure par enseigne",
-  h1: "Se faire rembourser un produit rappelé",
-  h1Highlight: "rembourser",
-  description: "Comment obtenir le remboursement d'un produit rappelé ? Procédures chez Leclerc, Carrefour, Lidl, Intermarché, et en cas de perte du ticket de caisse.",
-  eyebrow: "Guide pratique",
+  title: "Remboursement d'un produit rappelé : ce que disent les sources officielles",
+  h1: "Remboursement d'un produit rappelé : les sources officielles",
+  h1Highlight: "Remboursement",
+  description: "Remboursement ou échange d'un produit rappelé : ce qu'indiquent le ministère de l'Économie, l'Institut national de la consommation et service-public.gouv.fr.",
+  eyebrow: "Rappels",
   breadcrumb: [
     { name: "Accueil", url: SITE + "/" },
     { name: "Rappels alimentaires", url: SITE + "/rappels-alimentaires/" },
     { name: "Remboursement", url: SITE + "/rappels-alimentaires/remboursement-produit-rappele/" },
   ],
-  lead: "Un produit que vous avez acheté est rappelé. Vous avez le droit à un remboursement intégral, même sans ticket de caisse dans la plupart des cas. Voici comment procéder concrètement.",
+  lead: "Les modalités de remboursement d'un produit rappelé figurent dans chaque fiche de rappel. Cette page reprend ce qu'en disent les sources officielles, sans rien y ajouter.",
   heroImageUrl: SITE + "/og-image.png",
-  heroImageAlt: "Veille Citoyenne — Se faire rembourser un produit rappelé",
+  heroImageAlt: "Veille Citoyenne",
   datePublished: NOW,
-  dateModified: NOW,
+  dateModified: "2026-12-08T17:00:00+01:00",
   contentHtml: `
-<h2>Vos droits en cas de rappel</h2>
-<p>Un rappel de produit déclenche automatiquement une <strong>obligation de remboursement</strong> pour le vendeur, qu'il s'agisse du fabricant ou du distributeur. Cette obligation découle du Code de la consommation, de la garantie légale de conformité (articles L217-3 et suivants) et du principe de responsabilité du fait des produits défectueux.</p>
-<p>En pratique, vous rapportez le produit en magasin et vous êtes remboursé, sans discussion possible. Les enseignes ne peuvent pas vous refuser le remboursement, ni vous imposer un bon d'achat à la place d'un remboursement en liquide ou par virement, sauf accord mutuel.</p>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h2>Procédures par enseigne</h2>
+<h2>Ce qu'indiquent les sources</h2>
+<p>Selon l’<a href="https://www.inc-conso.fr/content/rappels-de-produits-comment-ca-marche" target="_blank" rel="noopener">Institut national de la consommation</a>, la personne qui a acheté un produit concerné par un rappel doit soit le détruire, soit le retourner en magasin afin d'obtenir un remboursement ou un échange.</p>
+<p>La <a href="https://www.economie.gouv.fr/cedef/fiches-pratiques/retrait-rappel-produits-dangereux" target="_blank" rel="noopener">fiche pratique du ministère de l'Économie</a>, datée du 30 mars 2026, cite parmi les suites possibles le retour du produit en magasin pour remboursement et la destruction du produit selon les instructions fournies.</p>
 
-<h3>Leclerc</h3>
-<p>Rapportez le produit à l'accueil de l'hypermarché ou du drive. Le remboursement est fait immédiatement en liquide, par virement sur la carte bancaire utilisée pour l'achat, ou en bon d'achat selon votre préférence. Si vous n'avez plus le ticket, le magasin peut souvent retrouver l'achat avec votre carte de fidélité ou votre relevé bancaire.</p>
+<h2>Les modalités propres à chaque rappel</h2>
+<p>L'Institut national de la consommation renvoie à la rubrique « Informations pratiques concernant le rappel » de la fiche publiée sur <a href="https://rappel.conso.gouv.fr" target="_blank" rel="noopener">RappelConso</a>.</p>
 
-<h3>Carrefour (hyper, Market, City, Express)</h3>
-<p>Rapportez le produit au point accueil de n'importe quel magasin Carrefour, pas forcément celui où vous l'avez acheté (vérifié pour les produits sous marque Carrefour). Pour un produit tiers rappelé, préférez le magasin d'achat pour éviter les refus. La carte Pass ou la carte de fidélité facilite la preuve d'achat.</p>
+<h2>Les preuves d'achat</h2>
+<p>Service-public.gouv.fr indique de conserver les preuves d'achat (ticket de caisse, emballage, photos). Le ministère de l'Économie précise qu'elles pourront servir en cas de réclamation ou de suivi.</p>
+<p>Les sources consultées n'indiquent ni délai, ni règle générale sur le remboursement sans ticket de caisse. Cette page n'en indique pas non plus.</p>
 
-<h3>Lidl</h3>
-<p>Lidl applique une politique de remboursement sans ticket très permissive. Rapportez le produit à l'accueil, précisez qu'il s'agit d'un rappel. Le remboursement est fait en liquide pour les petits montants, par virement sur carte bancaire pour les autres. Les produits rappelés sont également listés en magasin sur un panneau d'affichage dédié.</p>
+<h2>En cas de litige</h2>
+<p>Le ministère de l'Économie indique que des associations de consommateurs agréées peuvent apporter leur aide.</p>
 
-<h3>Intermarché, Super U, Auchan</h3>
-<p>Même procédure : accueil du magasin, remboursement obligatoire. Super U et Auchan demandent parfois un formulaire interne à remplir. Intermarché utilise souvent sa carte de fidélité pour retracer l'achat en l'absence de ticket.</p>
-
-<h3>Monoprix, Franprix, Casino</h3>
-<p>Remboursement standard à l'accueil du magasin. Les enseignes de proximité du groupe Casino appliquent la même procédure. Picard rembourse également ses produits surgelés rappelés sur simple présentation du produit.</p>
-
-<h3>Biocoop, Naturalia, La Vie Claire</h3>
-<p>Les magasins bio appliquent les mêmes règles. Les équipes sont souvent plus attentives aux rappels car leur clientèle y est sensible. Le remboursement se fait sans difficulté, même sans ticket.</p>
-
-<h3>Amazon, marketplaces en ligne</h3>
-<p>Signalez le rappel dans votre historique de commandes, section "Un problème avec cette commande". Amazon rembourse automatiquement les produits rappelés, souvent sans demander le retour du produit. Pour les autres marketplaces (Cdiscount, La Redoute, Fnac), passez par leur service client avec la référence de commande et le lien vers la fiche RappelConso.</p>
-
-<h2>Que faire si vous n'avez plus le ticket</h2>
-<p>Trois moyens de preuve sont acceptés en l'absence de ticket de caisse :</p>
+<h2>Sources</h2>
 <ul>
-  <li><strong>Carte de fidélité</strong> : la quasi-totalité des enseignes trace vos achats sur votre carte pour 1 à 3 ans. Demandez un historique à l'accueil.</li>
-  <li><strong>Relevé bancaire</strong> : montre le montant débité le jour de l'achat. C'est admissible même si le détail des articles n'apparaît pas.</li>
-  <li><strong>Ticket dématérialisé</strong> : si vous avez accepté la facturation électronique, le ticket est retrouvable dans l'application ou dans votre espace client en ligne.</li>
+  <li>Institut national de la consommation, <a href="https://www.inc-conso.fr/content/rappels-de-produits-comment-ca-marche" target="_blank" rel="noopener">« Rappels de produits, comment ça marche ? »</a>, page consultée le 08/12/2026.</li>
+  <li>Ministère de l'Économie, <a href="https://www.economie.gouv.fr/cedef/fiches-pratiques/retrait-rappel-produits-dangereux" target="_blank" rel="noopener">fiche pratique sur le retrait et le rappel de produits dangereux</a>, datée du 30 mars 2026.</li>
+  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A18561" target="_blank" rel="noopener">« RappelConso recense les rappels de produits dangereux ou défectueux »</a>, publié le 27 octobre 2025.</li>
 </ul>
-<div class="callout"><p><b>À noter</b> : les enseignes doivent vous rembourser même sans preuve d'achat quand le produit est identifiable comme provenant de leur magasin (marque de distributeur, emballage spécifique). En pratique, elles sont généralement arrangeantes sur ce sujet pour éviter le mécontentement.</p></div>
-
-<h2>Délais pour demander le remboursement</h2>
-<p>Il n'y a pas de délai légal strict pour un rappel. Les enseignes acceptent les retours tant que le lot concerné circule, soit en général jusqu'à la date limite indiquée sur le produit (DLC) prolongée de quelques semaines. Pour les produits avec une longue conservation (conserves, surgelés, produits d'hygiène), les remboursements sont possibles plusieurs mois après le rappel.</p>
-<p>Agissez rapidement si vous avez un doute : ne consommez pas le produit, mettez-le de côté dans un sachet identifié, et faites le remboursement dans les jours qui suivent.</p>
-
-<h2>Que faire du produit rappelé</h2>
-<p>Rapportez-le en magasin : c'est à la fois le moyen de vous faire rembourser et le circuit qui permet au distributeur de tracer les quantités restant à écarter. Si vous ne souhaitez pas vous déplacer, jetez le produit dans la poubelle ménagère après l'avoir rendu inutilisable (vider le contenu, déchirer l'emballage) pour éviter qu'il soit récupéré et consommé.</p>
-<p>Ne le donnez pas à une association, ne le laissez pas dans un lieu public, ne le vendez pas. La responsabilité du consommateur qui remettrait en circulation un produit rappelé pourrait être engagée.</p>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Je n'ai plus le ticket de caisse, puis-je être remboursé ?", r: "Oui dans la plupart des cas. Les enseignes acceptent la carte de fidélité, le relevé bancaire ou l'identification du produit comme preuve d'achat. Les marques de distributeur sont presque toujours remboursées sans preuve." },
-    { q: "Le magasin peut-il me donner un bon d'achat au lieu de me rembourser ?", r: "Non, sauf si vous êtes d'accord. Vous avez légalement droit à un remboursement dans le mode de paiement utilisé lors de l'achat (liquide, virement carte bancaire)." },
-    { q: "Dois-je rapporter le produit au magasin où je l'ai acheté ?", r: "C'est préférable mais pas obligatoire pour les produits sous marque de distributeur (Lidl, Carrefour, Leclerc…). Pour les marques nationales rappelées, le magasin d'achat est plus efficace." },
-    { q: "Dans quel délai dois-je demander le remboursement ?", r: "Pas de délai légal strict. En pratique, agissez dès que vous avez connaissance du rappel. Les enseignes acceptent les retours tant que le lot concerné est actif dans leur système." },
+    { q: "Un produit rappelé est-il remboursé ?", r: "Selon l'Institut national de la consommation, le produit concerné doit être soit détruit, soit retourné en magasin afin d'obtenir un remboursement ou un échange. Les modalités figurent dans la fiche de rappel publiée sur RappelConso." }
   ],
   related: [
-    { url: "/rappels-alimentaires/produit-rappele-consomme-que-faire/", titre: "J'ai mangé un produit rappelé", resume: "Marche à suivre" },
-    { url: "/rappels-alimentaires/leclerc/", titre: "Rappels chez Leclerc", resume: "Liste à jour" },
-    { url: "/rappels-alimentaires/carrefour/", titre: "Rappels chez Carrefour", resume: "Liste à jour" },
-    { url: "/rappels-alimentaires/lidl/", titre: "Rappels chez Lidl", resume: "Liste à jour" },
+    { url: "/rappels-alimentaires/produit-rappele-consomme-que-faire/", titre: "Produit rappelé", resume: "Les étapes indiquées par service-public.gouv.fr" },
+    { url: "/rappels-alimentaires/", titre: "Rappels alimentaires", resume: "Rappels publiés sur RappelConso" }
   ],
   author: AUTHOR,
 };
@@ -174,73 +123,50 @@ const guide2 = {
 // ============================================================================
 const guide3 = {
   slugPage: "/guides/scanner-code-barres/",
-  title: "Scanner un code-barres pour vérifier un rappel : comment faire",
-  h1: "Scanner un produit pour vérifier un rappel",
-  h1Highlight: "vérifier",
-  description: "Comment scanner un code-barres pour savoir en 2 secondes si un produit est rappelé ? Méthodes avec application et sans application.",
-  eyebrow: "Guide pratique",
+  title: "Scanner un code-barres pour chercher un rappel : fonctionnement et limites",
+  h1: "Scanner un code-barres pour chercher un rappel",
+  h1Highlight: "code-barres",
+  description: "Comment fonctionne le scan de code-barres de Veille Citoyenne, sur quelles données il s'appuie et quelles sont ses limites.",
+  eyebrow: "Guide",
   breadcrumb: [
     { name: "Accueil", url: SITE + "/" },
-    { name: "Guides", url: SITE + "/guides/" },
     { name: "Scanner un produit", url: SITE + "/guides/scanner-code-barres/" },
   ],
-  lead: "Vous avez un doute sur un produit chez vous ? Le code-barres contient tout ce qu'il faut pour vérifier qu'il n'est pas rappelé. Voici les deux méthodes qui fonctionnent, et leurs limites.",
+  lead: "L'application Veille Citoyenne lit un code-barres avec la caméra et le cherche dans les rappels publiés sur RappelConso. Cette page décrit ce fonctionnement et ses limites.",
   heroImageUrl: SITE + "/og-image.png",
-  heroImageAlt: "Veille Citoyenne — Scanner un code-barres pour vérifier un rappel",
+  heroImageAlt: "Veille Citoyenne",
   datePublished: NOW,
-  dateModified: NOW,
+  dateModified: "2026-12-08T17:00:00+01:00",
   contentHtml: `
-<h2>Ce que contient le code-barres</h2>
-<p>Un code-barres standard (EAN-13 ou UPC-A) identifie précisément un produit par son <strong>GTIN</strong> (Global Trade Item Number). C'est l'identifiant utilisé par RappelConso pour tracer les produits rappelés. En scannant ce code, un outil comparait le GTIN à la base officielle et renvoie une réponse en 2 secondes : rappelé ou pas.</p>
-<p>Mais attention à une subtilité importante : <strong>le code-barres identifie un modèle, pas un lot</strong>. Beaucoup de rappels ne concernent pas tous les packs d'un même produit, mais uniquement certains lots. Le vrai contrôle complet demande donc aussi de vérifier le numéro de lot imprimé sur l'emballage (généralement à côté de la DLC/DDM).</p>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h2>Méthode 1 : l'application Veille Citoyenne</h2>
-<p>C'est la méthode la plus directe.</p>
-<ol>
-  <li>Ouvrez l'app, cliquez sur l'icône de scanner (en bas à droite).</li>
-  <li>Approchez le code-barres de votre caméra. La reconnaissance est quasi instantanée.</li>
-  <li>Le résultat s'affiche : soit "Pas de rappel connu pour ce produit", soit la fiche du rappel actif avec les lots concernés.</li>
-  <li>Si un rappel existe, comparez le numéro de lot imprimé sur votre produit à ceux listés dans la fiche. Si votre lot n'est pas dans la liste, votre produit n'est pas concerné.</li>
-</ol>
-<p>L'app vérifie contre la base RappelConso officielle, donc le résultat est aussi fiable que la source gouvernementale. Elle gère aussi les alertes européennes Safety Gate (RAPEX) et les rappels ANSM pour les médicaments.</p>
+<h2>Les données utilisées</h2>
+<p>La DGCCRF met à disposition sur <a href="https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits" target="_blank" rel="noopener">data.gouv.fr</a> la liste des fiches de rappel publiées sur RappelConso, avec les codes-barres (GTIN) des produits. L'application construit son index de codes-barres à partir de ces données.</p>
 
-<h2>Méthode 2 : rechercher le produit sur rappel.conso.gouv.fr</h2>
-<p>Sans application, vous pouvez taper le nom du produit et la marque sur <a href="https://rappel.conso.gouv.fr/" target="_blank" rel="noopener">rappel.conso.gouv.fr</a>. La recherche renvoie les fiches de rappel associées. C'est fiable mais moins pratique : il faut connaître le libellé exact du produit, et on perd le lien direct code-barres.</p>
-<p>Cette méthode marche bien si vous avez identifié un rappel dans l'actualité et que vous voulez vérifier si votre pot/boîte/sachet est concerné. Elle est plus laborieuse pour une vérification de routine.</p>
+<h2>Le fonctionnement dans l'application</h2>
+<p>L'écran de scan demande l'accès à la caméra, lit le code-barres et le cherche dans cet index. Si le code figure dans une fiche de rappel, l'application ouvre la fiche la plus récente.</p>
 
-<h2>Que faire si le scan renvoie un rappel</h2>
-<p>Le résultat positif donne la fiche officielle : marque, lot, motif, conduite à tenir, lien vers la fiche RappelConso. Trois actions :</p>
+<h2>Les limites</h2>
+<p>Lorsque rien n'est trouvé, l'application affiche « Aucun rappel pour ce code-barres » et précise qu'un produit rappelé peut porter un code-barres différent de celui déclaré dans le rappel.</p>
+<p>L'absence de résultat ne garantit donc pas qu'un produit n'est pas rappelé.</p>
+
+<h2>Sans application</h2>
+<p>Le site officiel <a href="https://rappel.conso.gouv.fr" target="_blank" rel="noopener">rappel.conso.gouv.fr</a> publie une fiche pour chaque rappel. Selon service-public.gouv.fr, on y vérifie notamment la photo, le numéro de lot, la marque et le distributeur.</p>
+
+<h2>Sources</h2>
 <ul>
-  <li><strong>Vérifier le numéro de lot</strong> imprimé sur votre produit. Si votre lot n'est pas dans la liste, votre produit n'est pas rappelé.</li>
-  <li><strong>Vérifier la DLC / DDM</strong> : certains rappels ne concernent que des dates de péremption précises.</li>
-  <li><strong>Si votre produit est concerné</strong> : ne le consommez pas, rapportez-le en magasin pour le <a href="/rappels-alimentaires/remboursement-produit-rappele/">remboursement</a>, ou consultez notre <a href="/rappels-alimentaires/produit-rappele-consomme-que-faire/">guide si vous l'avez déjà consommé</a>.</li>
+  <li>DGCCRF, <a href="https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits" target="_blank" rel="noopener">jeu de données « RappelConso V2, rappels de produits »</a> sur data.gouv.fr.</li>
+  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A18561" target="_blank" rel="noopener">« RappelConso recense les rappels de produits dangereux ou défectueux »</a>, publié le 27 octobre 2025.</li>
+  <li>Code de l'application Veille Citoyenne, lu le 08/12/2026.</li>
 </ul>
-
-<h2>Les limites du scan</h2>
-<p>Trois cas où le scan ne suffit pas :</p>
-<ul>
-  <li><strong>Produits en vrac</strong> (fromage à la coupe, viande au comptoir, fruits et légumes) : pas de code-barres individuel, seule l'étiquette en magasin permet d'identifier le lot. Vérifiez auprès du magasin ou via RappelConso directement.</li>
-  <li><strong>Produits importés hors Europe</strong> : les codes-barres étrangers ne sont pas toujours tracés par RappelConso. La fiche peut exister sans que le code-barres soit indexé.</li>
-  <li><strong>Produits sans code-barres</strong> (restaurants, cantines, boulangerie artisanale) : seule une vérification manuelle du producteur et de la catégorie dans RappelConso est possible.</li>
-</ul>
-
-<h2>Pourquoi scanner régulièrement</h2>
-<p>Les rappels tombent chaque jour, souvent plusieurs par jour sur la catégorie alimentaire. Le scan permet de vérifier <strong>à l'achat</strong> et <strong>à la consommation</strong>, en particulier pour :</p>
-<ul>
-  <li>Les produits achetés il y a plusieurs semaines et stockés au congélateur ou en placard.</li>
-  <li>Les produits transmis par un tiers (colis cadeau, don alimentaire).</li>
-  <li>Les produits destinés à des personnes à risque : enfants, femmes enceintes, immunodéprimés, personnes âgées.</li>
-</ul>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Le scan fonctionne-t-il sans connexion internet ?", r: "Non, le scan a besoin d'une connexion pour interroger la base RappelConso en temps réel. L'app Veille Citoyenne garde en cache les derniers rappels pour un fonctionnement partiel hors ligne, mais la fraîcheur n'est garantie qu'en ligne." },
-    { q: "Et pour les médicaments ? Le code-barres marche-t-il ?", r: "Oui, les boîtes de médicaments ont un code-barres GTIN ou un Data Matrix. L'app Veille Citoyenne interroge aussi la base ANSM pour détecter les rappels de lots de médicaments et les ruptures d'approvisionnement." },
-    { q: "Je scanne, le produit n'est pas rappelé. Est-ce que je peux consommer en toute sécurité ?", r: "Oui, sous réserve que le produit soit en bon état visuel et dans ses dates (DLC/DDM). Un scan négatif à un instant T signifie qu'aucun rappel actif ne concerne ce GTIN. Un nouveau rappel pourrait tomber plus tard : d'où l'intérêt des notifications push qui vous préviennent sans attendre que vous rescanniez." },
+    { q: "Un scan sans résultat garantit-il que le produit n'est pas rappelé ?", r: "Non. L'application précise qu'un produit rappelé peut porter un code-barres différent de celui déclaré dans le rappel." }
   ],
   related: [
-    { url: "/rappels-alimentaires/produit-rappele-consomme-que-faire/", titre: "J'ai mangé un produit rappelé", resume: "Marche à suivre" },
-    { url: "/rappels-alimentaires/remboursement-produit-rappele/", titre: "Se faire rembourser", resume: "Procédures" },
-    { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Liste à jour" },
+    { url: "/rappels-alimentaires/produit-rappele-consomme-que-faire/", titre: "Produit rappelé", resume: "Les étapes indiquées par service-public.gouv.fr" },
+    { url: "/rappels-alimentaires/", titre: "Rappels alimentaires", resume: "Rappels publiés sur RappelConso" }
   ],
   author: AUTHOR,
 };
@@ -556,124 +482,85 @@ const guide8 = {
 
 const guide9 = {
   slugPage: "/guides/activer-notifications-rappels/",
-  title: "Activer les notifications de rappels sur iPhone et Android",
-  h1: "Activer les notifications de rappels sur iPhone et Android",
-  h1Highlight: "notifications",
-  description: "Comment activer les notifications push pour recevoir instantanément les rappels de produits : procédure iPhone, Android, et choix des catégories à suivre.",
-  eyebrow: "Guide pratique",
-  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Guides", url: SITE + "/guides/" }, { name: "Activer les notifications", url: SITE + "/guides/activer-notifications-rappels/" }],
-  lead: "Les rappels officiels tombent chaque jour, parfois plusieurs par heure sur l'alimentaire. Pour ne pas rater celui qui vous concerne, l'idéal est de recevoir une notification push dès qu'un rappel sort dans un domaine que vous suivez. Voici comment configurer ça en moins de deux minutes.",
+  title: "Notifications de Veille Citoyenne : fonctionnement",
+  h1: "Notifications de Veille Citoyenne : fonctionnement",
+  h1Highlight: "Notifications",
+  description: "Comment fonctionnent les notifications de l'application Veille Citoyenne : autorisation du navigateur et réglages par catégorie.",
+  eyebrow: "Guide",
+  breadcrumb: [
+    { name: "Accueil", url: SITE + "/" },
+    { name: "Notifications", url: SITE + "/guides/activer-notifications-rappels/" },
+  ],
+  lead: "Veille Citoyenne est une application web. Ses notifications passent par le système de notifications du navigateur. Cette page décrit ce qui a été vérifié dans le code de l'application.",
   heroImageUrl: SITE + "/og-image.png",
-  heroImageAlt: "Veille Citoyenne — Activer les notifications",
-  datePublished: NOW, dateModified: NOW,
+  heroImageAlt: "Veille Citoyenne",
+  datePublished: NOW,
+  dateModified: "2026-12-08T17:00:00+01:00",
   contentHtml: `
-<h2>Prérequis</h2>
-<p>Il vous faut l'application <strong>Veille Citoyenne</strong> installée (gratuite sur iOS et Android). Les notifications utilisent le système natif iOS / Android et respectent vos réglages globaux.</p>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h2>Sur iPhone (iOS 16+)</h2>
-<ol>
-  <li>Ouvrez l'app Veille Citoyenne.</li>
-  <li>Au premier lancement, iOS vous demande l'autorisation des notifications. Appuyez sur <strong>Autoriser</strong>. Si vous avez refusé, allez dans Réglages iOS → Notifications → Veille Citoyenne → activez "Autoriser les notifications".</li>
-  <li>Dans l'app, allez dans <strong>Mon profil → Catégories suivies</strong>.</li>
-  <li>Sélectionnez les domaines que vous voulez suivre : Alimentation (actif par défaut), et un domaine supplémentaire si vous êtes en version gratuite (Bébé, Médicaments, Automobile, Eau, Arnaques financières…). En Premium, tous les domaines sont actifs.</li>
-  <li>C'est fait. Vous recevrez une notification push dès qu'un rappel concerne un de vos domaines, généralement en moins de 2 heures après la publication officielle.</li>
-</ol>
+<h2>L'autorisation</h2>
+<p>Pour envoyer des notifications, l'application demande l'autorisation du navigateur. Sans cette autorisation, aucune notification n'est envoyée.</p>
 
-<h2>Sur Android (12+)</h2>
-<ol>
-  <li>Ouvrez l'app Veille Citoyenne.</li>
-  <li>Android vous demande l'autorisation des notifications. Appuyez sur <strong>Autoriser</strong>. Si refusé : Paramètres Android → Applications → Veille Citoyenne → Notifications → activez.</li>
-  <li>Dans l'app, allez dans <strong>Mon profil → Catégories suivies</strong>, cochez les domaines à surveiller.</li>
-  <li>Si vous utilisez un mode Économie d'énergie, assurez-vous que Veille Citoyenne a le droit de tourner en arrière-plan (Paramètres → Batterie → Veille Citoyenne → Autoriser).</li>
-</ol>
+<h2>Les réglages</h2>
+<p>La page Préférences de l'application contient des réglages de notification distincts, notamment pour la qualité de l'air, les pollens, Vigicrues et les épidémies.</p>
 
-<h2>Personnaliser les alertes</h2>
-<p>Dans l'app, deux niveaux de filtrage sont possibles :</p>
+<h2>Sources</h2>
 <ul>
-  <li><strong>Par domaine</strong> : alimentation, bébé, auto, médicaments, eau, air, arnaques, carburant, météo, épidémies.</li>
-  <li><strong>Par gravité</strong> : vous pouvez choisir de n'être notifié que pour les rappels de niveau "critique" (contaminations bactériologiques graves, stop drive…), ou pour tous les rappels y compris les moins graves (allergènes, corps étrangers).</li>
+  <li>Code de l'application Veille Citoyenne, lu le 08/12/2026.</li>
 </ul>
-
-<h2>Suivre une marque ou un distributeur précis</h2>
-<p>Au-delà des domaines, l'app permet de suivre des marques (Nestlé, Lactalis, Buitoni, Picot…) ou des enseignes (Leclerc, Carrefour, Lidl…). Vous ne recevez alors que les rappels qui concernent ces entités.</p>
-
-<h2>Que faire si les notifications ne fonctionnent pas</h2>
-<p>Trois causes fréquentes :</p>
-<ol>
-  <li><strong>Autorisation système refusée</strong> : vérifiez dans les réglages iOS ou Android (voir plus haut).</li>
-  <li><strong>Mode Ne pas déranger actif</strong> : les notifications sont reçues mais silencieuses. Désactivez le mode, ou autorisez l'app à ignorer le Ne pas déranger pour les alertes critiques.</li>
-  <li><strong>Économie d'énergie Android</strong> : l'app peut être bloquée en arrière-plan sur certains constructeurs (Samsung, Xiaomi, Huawei). Ajoutez l'app à la liste blanche.</li>
-</ol>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Les notifications sont-elles gratuites ?", r: "Oui. Les notifications pour les catégories gratuites (alimentation + un domaine au choix) sont incluses. La version Premium (3,99 €/mois) débloque toutes les catégories et le scan complet." },
-    { q: "Les notifications fonctionnent-elles hors connexion ?", r: "Non, l'appareil doit avoir une connexion internet pour recevoir les push. Dès qu'il se reconnecte, les notifications manquées sont reçues." },
-    { q: "Puis-je recevoir aussi par email ?", r: "La notification push est la méthode principale. Un résumé quotidien par email est en cours de développement." },
+    { q: "Les notifications fonctionnent-elles sans autorisation ?", r: "Non. L'application demande l'autorisation du navigateur avant d'envoyer des notifications." }
   ],
   related: [
-    { url: "/guides/scanner-code-barres/", titre: "Scanner un produit", resume: "Vérification ponctuelle" },
-    { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Pilier général" },
+    { url: "/guides/scanner-code-barres/", titre: "Scanner un code-barres", resume: "Fonctionnement et limites" },
+    { url: "/rappels-alimentaires/", titre: "Rappels alimentaires", resume: "Rappels publiés sur RappelConso" }
   ],
   author: AUTHOR,
 };
 
 const guide10 = {
   slugPage: "/qualite-eau-robinet/ma-commune/",
-  title: "Ma commune : eau non conforme ? Vérifier le dernier relevé Hub'Eau",
-  h1: "Ma commune : eau non conforme ?",
-  h1Highlight: "non conforme",
-  description: "Comment vérifier si l'eau du robinet de votre commune est actuellement non conforme : données Hub'Eau, polluants surveillés (PFAS, pesticides, nitrates, plomb), que faire.",
-  eyebrow: "Guide local",
-  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Qualité de l'eau", url: SITE + "/qualite-eau-robinet/" }, { name: "Ma commune", url: SITE + "/qualite-eau-robinet/ma-commune/" }],
-  lead: "La qualité de l'eau du robinet en France est contrôlée par les ARS (Agences Régionales de Santé) qui publient leurs analyses sur Hub'Eau. Une commune peut être ponctuellement déclarée en non-conformité pour un polluant précis (pesticides, nitrates, PFAS, plomb). Voici comment vérifier la vôtre.",
-  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Eau non conforme ma commune",
-  datePublished: NOW, dateModified: NOW,
+  title: "Eau du robinet de ma commune : les données Hub'Eau",
+  h1: "Eau du robinet de ma commune : les données Hub'Eau",
+  h1Highlight: "Hub'Eau",
+  description: "Qualité de l'eau du robinet par commune : ce que contiennent les données Hub'Eau et ce qu'affiche l'application Veille Citoyenne.",
+  eyebrow: "Eau",
+  breadcrumb: [
+    { name: "Accueil", url: SITE + "/" },
+    { name: "Qualité de l'eau", url: SITE + "/qualite-eau-robinet/" },
+    { name: "Ma commune", url: SITE + "/qualite-eau-robinet/ma-commune/" },
+  ],
+  lead: "Hub'Eau diffuse les résultats du contrôle sanitaire de l'eau distribuée, commune par commune. Cette page décrit ces données et la façon dont l'application Veille Citoyenne les affiche.",
+  heroImageUrl: SITE + "/og-image.png",
+  heroImageAlt: "Veille Citoyenne",
+  datePublished: NOW,
+  dateModified: "2026-12-08T17:00:00+01:00",
   contentHtml: `
-<h2>Les deux questions auxquelles vous voulez une réponse</h2>
-<p>Quand on cherche "qualité eau ma commune", on veut savoir deux choses :</p>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
+
+<h2>Ce que contiennent les données</h2>
+<p>Selon la <a href="https://hubeau.eaufrance.fr/page/api-qualite-eau-potable" target="_blank" rel="noopener">page de l'API « Qualité de l'eau potable » de Hub'Eau</a>, les données portent sur les résultats du contrôle sanitaire de l'eau distribuée, commune par commune. Elles comprennent les prélèvements, les résultats d'analyses et les liens entre communes et unités de distribution.</p>
+<p>La même page indique que les données d'origine sont publiées par le ministère chargé de la Santé sur data.gouv.fr, et que la mise à jour est mensuelle.</p>
+<p>Les conclusions de conformité sont établies au niveau de chaque prélèvement.</p>
+
+<h2>Dans l'application Veille Citoyenne</h2>
+<p>L'application interroge Hub'Eau à partir du nom de la commune et affiche les analyses des douze derniers mois du réseau de distribution trouvé. La mise à jour étant mensuelle, il ne s'agit pas de données en temps réel.</p>
+
+<h2>Sources</h2>
 <ul>
-  <li><strong>Est-ce qu'il y a une alerte en cours ?</strong> (eau déclarée non conforme sur un polluant, restriction de consommation, interdiction temporaire)</li>
-  <li><strong>Quel est le profil habituel de la commune ?</strong> (niveau de nitrates, pesticides, dureté, chlore…)</li>
+  <li>Hub'Eau, <a href="https://hubeau.eaufrance.fr/page/api-qualite-eau-potable" target="_blank" rel="noopener">API « Qualité de l'eau potable »</a>, page consultée le 08/12/2026.</li>
+  <li>Code de l'application Veille Citoyenne, lu le 08/12/2026.</li>
 </ul>
-<p>Les deux ne se consultent pas au même endroit. Les alertes actives sont communiquées par la mairie et l'ARS. Le profil habituel est public sur Hub'Eau.</p>
-
-<h2>Consulter Hub'Eau (dernier relevé officiel)</h2>
-<ol>
-  <li>Allez sur <a href="https://hubeau.eaufrance.fr/page/api-qualite-eau-potable" target="_blank" rel="noopener">hubeau.eaufrance.fr</a> ou sur le site <strong>Qualité de l'eau potable</strong> du ministère de la Santé.</li>
-  <li>Entrez le nom de votre commune ou son code postal.</li>
-  <li>Hub'Eau affiche les derniers prélèvements effectués, la date, et le verdict : conforme / non conforme sur chaque paramètre (bactériologique, chimique).</li>
-</ol>
-<p>Note : les ARS prélèvent à des fréquences très variables selon la taille de la commune. Une petite commune peut n'avoir qu'un contrôle par an ; une grande ville en a plusieurs par mois.</p>
-
-<h2>Les polluants les plus surveillés</h2>
-<ul>
-  <li><strong>Nitrates</strong> : agriculture intensive, zones d'élevage. Limite 50 mg/L.</li>
-  <li><strong>Pesticides et métabolites</strong> : traces d'herbicides (atrazine, chlortoluron…) souvent détectées à des niveaux faibles mais persistants.</li>
-  <li><strong>PFAS (polluants éternels)</strong> : les analyses sont obligatoires depuis 2026 pour certains PFAS. Première vague de résultats en cours de publication.</li>
-  <li><strong>Plomb</strong> : plutôt un enjeu de canalisation (anciens tuyaux) que de production.</li>
-  <li><strong>Bactériologie</strong> : E. coli, entérocoques. Rare en France mais déclenche des interdictions immédiates.</li>
-  <li><strong>CVM (chlorure de vinyle monomère)</strong> : issu de certaines canalisations PVC anciennes.</li>
-</ul>
-
-<h2>Que faire si votre commune est en alerte</h2>
-<ul>
-  <li><strong>Restriction de consommation pour une catégorie précise</strong> (nourrissons, femmes enceintes, immunodéprimés) : respectez la restriction tant qu'elle est active. Buvez de l'eau en bouteille pour la préparation des biberons.</li>
-  <li><strong>Interdiction totale</strong> : n'utilisez pas l'eau pour boire, cuisiner, laver des légumes, se brosser les dents. Ne pas faire bouillir — cela n'élimine pas les pesticides, PFAS ou nitrates.</li>
-  <li><strong>Non-conformité pesticide ou PFAS</strong> : dans la majorité des cas, la consommation reste autorisée (la non-conformité est un dépassement de seuil réglementaire qui n'implique pas un danger immédiat). Les autorités sanitaires précisent toujours la portée.</li>
-</ul>
-
-<h2>Être prévenu automatiquement</h2>
-<p>Hub'Eau publie les données mais ne pousse pas d'alerte vers les habitants. L'application <strong>Veille Citoyenne</strong> combine Hub'Eau, VigiEau (sécheresse) et les communiqués ARS pour envoyer une notification dès qu'une alerte concerne votre commune. Vous entrez votre commune une fois, et vous êtes prévenu à chaque incident.</p>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "L'eau de ma commune est déclarée non conforme, puis-je la boire ?", r: "Cela dépend du paramètre et du degré de dépassement. Pour les paramètres bactériologiques, non. Pour les nitrates et pesticides, souvent oui mais avec restrictions sur les publics sensibles (bébés, femmes enceintes). L'ARS publie systématiquement une consigne précise." },
-    { q: "Pourquoi certains polluants (PFAS, pesticides) peuvent-ils être présents sans alerte ?", r: "Un polluant peut être détecté à un niveau inférieur au seuil réglementaire, ce qui n'est pas une non-conformité. Les seuils sont fixés pour éviter des effets sanitaires, mais la détection à bas niveau peut quand même alerter sur une tendance de fond." },
-    { q: "Hub'Eau est-il à jour ?", r: "Les ARS publient leurs analyses quelques jours à quelques semaines après le prélèvement. La fréquence varie fortement selon la commune. Les très petites communes peuvent n'avoir qu'un contrôle annuel." },
+    { q: "À quelle fréquence les données Hub'Eau sur l'eau potable sont-elles mises à jour ?", r: "La page de l'API indique une mise à jour mensuelle." }
   ],
   related: [
-    { url: "/qualite-eau-robinet/", titre: "Qualité de l'eau du robinet", resume: "Pilier général" },
-    { url: "/guides/activer-notifications-rappels/", titre: "Activer les notifications", resume: "Guide app" },
-    { url: "/rappels-alimentaires/", titre: "Rappels alimentaires", resume: "Liste à jour" },
+    { url: "/qualite-eau-robinet/", titre: "Qualité de l'eau du robinet", resume: "Données Hub'Eau" }
   ],
   author: AUTHOR,
 };

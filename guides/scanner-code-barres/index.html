@@ -18,24 +18,24 @@ document.addEventListener('googletagmanager_removed', function() { gtag('consent
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Scanner un code-barres pour vérifier un rappel : comment faire</title>
+<title>Scanner un code-barres pour chercher un rappel : fonctionnement et limites</title>
 <link rel="canonical" href="https://veillecitoyenne.fr/guides/scanner-code-barres/">
-<meta name="description" content="Comment scanner un code-barres pour savoir en 2 secondes si un produit est rappelé ? Méthodes avec application et sans application.">
+<meta name="description" content="Comment fonctionne le scan de code-barres de Veille Citoyenne, sur quelles données il s&#x27;appuie et quelles sont ses limites.">
 <meta name="author" content="Rédaction Veille Citoyenne">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Veille Citoyenne">
-<meta property="og:title" content="Scanner un code-barres pour vérifier un rappel : comment faire">
-<meta property="og:description" content="Comment scanner un code-barres pour savoir en 2 secondes si un produit est rappelé ? Méthodes avec application et sans application.">
+<meta property="og:title" content="Scanner un code-barres pour chercher un rappel : fonctionnement et limites">
+<meta property="og:description" content="Comment fonctionne le scan de code-barres de Veille Citoyenne, sur quelles données il s&#x27;appuie et quelles sont ses limites.">
 <meta property="og:url" content="https://veillecitoyenne.fr/guides/scanner-code-barres/">
 <meta property="og:image" content="https://veillecitoyenne.fr/og-image.png">
 <meta property="og:locale" content="fr_FR">
 <meta property="article:published_time" content="2026-12-07T18:00:00+01:00">
-<meta property="article:modified_time" content="2026-12-07T18:00:00+01:00">
+<meta property="article:modified_time" content="2026-12-08T17:00:00+01:00">
 <meta property="article:author" content="Rédaction Veille Citoyenne">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Scanner un code-barres pour vérifier un rappel : comment faire">
-<meta name="twitter:description" content="Comment scanner un code-barres pour savoir en 2 secondes si un produit est rappelé ? Méthodes avec application et sans application.">
+<meta name="twitter:title" content="Scanner un code-barres pour chercher un rappel : fonctionnement et limites">
+<meta name="twitter:description" content="Comment fonctionne le scan de code-barres de Veille Citoyenne, sur quelles données il s&#x27;appuie et quelles sont ses limites.">
 <meta name="twitter:image" content="https://veillecitoyenne.fr/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -112,9 +112,9 @@ document.addEventListener('googletagmanager_removed', function() { gtag('consent
   .related small{display:block;color:var(--muted);font-weight:400;font-size:.76rem;margin-top:3px}
   @media(max-width:600px){.related{grid-template-columns:1fr}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://veillecitoyenne.fr/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://veillecitoyenne.fr/guides/"},{"@type":"ListItem","position":3,"name":"Scanner un produit","item":"https://veillecitoyenne.fr/guides/scanner-code-barres/"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Scanner un code-barres pour vérifier un rappel : comment faire","description":"Comment scanner un code-barres pour savoir en 2 secondes si un produit est rappelé ? Méthodes avec application et sans application.","url":"https://veillecitoyenne.fr/guides/scanner-code-barres/","datePublished":"2026-12-07T18:00:00+01:00","dateModified":"2026-12-07T18:00:00+01:00","inLanguage":"fr-FR","author":{"@type":"Person","name":"Rédaction Veille Citoyenne","url":"https://veillecitoyenne.fr/qui-sommes-nous.html"},"publisher":{"@type":"Organization","name":"Veille Citoyenne","url":"https://veillecitoyenne.fr/"},"image":"https://veillecitoyenne.fr/og-image.png","mainEntityOfPage":"https://veillecitoyenne.fr/guides/scanner-code-barres/"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Le scan fonctionne-t-il sans connexion internet ?","acceptedAnswer":{"@type":"Answer","text":"Non, le scan a besoin d'une connexion pour interroger la base RappelConso en temps réel. L'app Veille Citoyenne garde en cache les derniers rappels pour un fonctionnement partiel hors ligne, mais la fraîcheur n'est garantie qu'en ligne."}},{"@type":"Question","name":"Et pour les médicaments ? Le code-barres marche-t-il ?","acceptedAnswer":{"@type":"Answer","text":"Oui, les boîtes de médicaments ont un code-barres GTIN ou un Data Matrix. L'app Veille Citoyenne interroge aussi la base ANSM pour détecter les rappels de lots de médicaments et les ruptures d'approvisionnement."}},{"@type":"Question","name":"Je scanne, le produit n'est pas rappelé. Est-ce que je peux consommer en toute sécurité ?","acceptedAnswer":{"@type":"Answer","text":"Oui, sous réserve que le produit soit en bon état visuel et dans ses dates (DLC/DDM). Un scan négatif à un instant T signifie qu'aucun rappel actif ne concerne ce GTIN. Un nouveau rappel pourrait tomber plus tard : d'où l'intérêt des notifications push qui vous préviennent sans attendre que vous rescanniez."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://veillecitoyenne.fr/"},{"@type":"ListItem","position":2,"name":"Scanner un produit","item":"https://veillecitoyenne.fr/guides/scanner-code-barres/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Scanner un code-barres pour chercher un rappel : fonctionnement et limites","description":"Comment fonctionne le scan de code-barres de Veille Citoyenne, sur quelles données il s'appuie et quelles sont ses limites.","url":"https://veillecitoyenne.fr/guides/scanner-code-barres/","datePublished":"2026-12-07T18:00:00+01:00","dateModified":"2026-12-08T17:00:00+01:00","inLanguage":"fr-FR","author":{"@type":"Person","name":"Rédaction Veille Citoyenne","url":"https://veillecitoyenne.fr/qui-sommes-nous.html"},"publisher":{"@type":"Organization","name":"Veille Citoyenne","url":"https://veillecitoyenne.fr/"},"image":"https://veillecitoyenne.fr/og-image.png","mainEntityOfPage":"https://veillecitoyenne.fr/guides/scanner-code-barres/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Un scan sans résultat garantit-il que le produit n'est pas rappelé ?","acceptedAnswer":{"@type":"Answer","text":"Non. L'application précise qu'un produit rappelé peut porter un code-barres différent de celui déclaré dans le rappel."}}]}</script>
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WLG9ST8N" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -133,63 +133,44 @@ document.addEventListener('googletagmanager_removed', function() { gtag('consent
 
 <header class="page-hero wrap">
   <div class="crumb">
-    <a href="/">Accueil</a> <span class="arr">&rsaquo;</span> <a href="/guides/">Guides</a> <span class="arr">&rsaquo;</span> <span>Scanner un produit</span>
+    <a href="/">Accueil</a> <span class="arr">&rsaquo;</span> <span>Scanner un produit</span>
   </div>
-  <div class="eyebrow">Guide pratique</div>
-  <h1>Scanner un produit pour <span class="vio">vérifier</span> un rappel</h1>
-  <p class="lead">Vous avez un doute sur un produit chez vous ? Le code-barres contient tout ce qu&#x27;il faut pour vérifier qu&#x27;il n&#x27;est pas rappelé. Voici les deux méthodes qui fonctionnent, et leurs limites.</p>
+  <div class="eyebrow">Guide</div>
+  <h1>Scanner un <span class="vio">code-barres</span> pour chercher un rappel</h1>
+  <p class="lead">L&#x27;application Veille Citoyenne lit un code-barres avec la caméra et le cherche dans les rappels publiés sur RappelConso. Cette page décrit ce fonctionnement et ses limites.</p>
 </header>
 
 <main class="content wrap">
 
-<h2>Ce que contient le code-barres</h2>
-<p>Un code-barres standard (EAN-13 ou UPC-A) identifie précisément un produit par son <strong>GTIN</strong> (Global Trade Item Number). C'est l'identifiant utilisé par RappelConso pour tracer les produits rappelés. En scannant ce code, un outil comparait le GTIN à la base officielle et renvoie une réponse en 2 secondes : rappelé ou pas.</p>
-<p>Mais attention à une subtilité importante : <strong>le code-barres identifie un modèle, pas un lot</strong>. Beaucoup de rappels ne concernent pas tous les packs d'un même produit, mais uniquement certains lots. Le vrai contrôle complet demande donc aussi de vérifier le numéro de lot imprimé sur l'emballage (généralement à côté de la DLC/DDM).</p>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h2>Méthode 1 : l'application Veille Citoyenne</h2>
-<p>C'est la méthode la plus directe.</p>
-<ol>
-  <li>Ouvrez l'app, cliquez sur l'icône de scanner (en bas à droite).</li>
-  <li>Approchez le code-barres de votre caméra. La reconnaissance est quasi instantanée.</li>
-  <li>Le résultat s'affiche : soit "Pas de rappel connu pour ce produit", soit la fiche du rappel actif avec les lots concernés.</li>
-  <li>Si un rappel existe, comparez le numéro de lot imprimé sur votre produit à ceux listés dans la fiche. Si votre lot n'est pas dans la liste, votre produit n'est pas concerné.</li>
-</ol>
-<p>L'app vérifie contre la base RappelConso officielle, donc le résultat est aussi fiable que la source gouvernementale. Elle gère aussi les alertes européennes Safety Gate (RAPEX) et les rappels ANSM pour les médicaments.</p>
+<h2>Les données utilisées</h2>
+<p>La DGCCRF met à disposition sur <a href="https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits" target="_blank" rel="noopener">data.gouv.fr</a> la liste des fiches de rappel publiées sur RappelConso, avec les codes-barres (GTIN) des produits. L'application construit son index de codes-barres à partir de ces données.</p>
 
-<h2>Méthode 2 : rechercher le produit sur rappel.conso.gouv.fr</h2>
-<p>Sans application, vous pouvez taper le nom du produit et la marque sur <a href="https://rappel.conso.gouv.fr/" target="_blank" rel="noopener">rappel.conso.gouv.fr</a>. La recherche renvoie les fiches de rappel associées. C'est fiable mais moins pratique : il faut connaître le libellé exact du produit, et on perd le lien direct code-barres.</p>
-<p>Cette méthode marche bien si vous avez identifié un rappel dans l'actualité et que vous voulez vérifier si votre pot/boîte/sachet est concerné. Elle est plus laborieuse pour une vérification de routine.</p>
+<h2>Le fonctionnement dans l'application</h2>
+<p>L'écran de scan demande l'accès à la caméra, lit le code-barres et le cherche dans cet index. Si le code figure dans une fiche de rappel, l'application ouvre la fiche la plus récente.</p>
 
-<h2>Que faire si le scan renvoie un rappel</h2>
-<p>Le résultat positif donne la fiche officielle : marque, lot, motif, conduite à tenir, lien vers la fiche RappelConso. Trois actions :</p>
+<h2>Les limites</h2>
+<p>Lorsque rien n'est trouvé, l'application affiche « Aucun rappel pour ce code-barres » et précise qu'un produit rappelé peut porter un code-barres différent de celui déclaré dans le rappel.</p>
+<p>L'absence de résultat ne garantit donc pas qu'un produit n'est pas rappelé.</p>
+
+<h2>Sans application</h2>
+<p>Le site officiel <a href="https://rappel.conso.gouv.fr" target="_blank" rel="noopener">rappel.conso.gouv.fr</a> publie une fiche pour chaque rappel. Selon service-public.gouv.fr, on y vérifie notamment la photo, le numéro de lot, la marque et le distributeur.</p>
+
+<h2>Sources</h2>
 <ul>
-  <li><strong>Vérifier le numéro de lot</strong> imprimé sur votre produit. Si votre lot n'est pas dans la liste, votre produit n'est pas rappelé.</li>
-  <li><strong>Vérifier la DLC / DDM</strong> : certains rappels ne concernent que des dates de péremption précises.</li>
-  <li><strong>Si votre produit est concerné</strong> : ne le consommez pas, rapportez-le en magasin pour le <a href="/rappels-alimentaires/remboursement-produit-rappele/">remboursement</a>, ou consultez notre <a href="/rappels-alimentaires/produit-rappele-consomme-que-faire/">guide si vous l'avez déjà consommé</a>.</li>
+  <li>DGCCRF, <a href="https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits" target="_blank" rel="noopener">jeu de données « RappelConso V2, rappels de produits »</a> sur data.gouv.fr.</li>
+  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A18561" target="_blank" rel="noopener">« RappelConso recense les rappels de produits dangereux ou défectueux »</a>, publié le 27 octobre 2025.</li>
+  <li>Code de l'application Veille Citoyenne, lu le 08/12/2026.</li>
 </ul>
-
-<h2>Les limites du scan</h2>
-<p>Trois cas où le scan ne suffit pas :</p>
-<ul>
-  <li><strong>Produits en vrac</strong> (fromage à la coupe, viande au comptoir, fruits et légumes) : pas de code-barres individuel, seule l'étiquette en magasin permet d'identifier le lot. Vérifiez auprès du magasin ou via RappelConso directement.</li>
-  <li><strong>Produits importés hors Europe</strong> : les codes-barres étrangers ne sont pas toujours tracés par RappelConso. La fiche peut exister sans que le code-barres soit indexé.</li>
-  <li><strong>Produits sans code-barres</strong> (restaurants, cantines, boulangerie artisanale) : seule une vérification manuelle du producteur et de la catégorie dans RappelConso est possible.</li>
-</ul>
-
-<h2>Pourquoi scanner régulièrement</h2>
-<p>Les rappels tombent chaque jour, souvent plusieurs par jour sur la catégorie alimentaire. Le scan permet de vérifier <strong>à l'achat</strong> et <strong>à la consommation</strong>, en particulier pour :</p>
-<ul>
-  <li>Les produits achetés il y a plusieurs semaines et stockés au congélateur ou en placard.</li>
-  <li>Les produits transmis par un tiers (colis cadeau, don alimentaire).</li>
-  <li>Les produits destinés à des personnes à risque : enfants, femmes enceintes, immunodéprimés, personnes âgées.</li>
-</ul>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 
 
 <div class="signature">
   <div class="sig-av">V</div>
   <div class="sig-meta">
     <b><a href="https://veillecitoyenne.fr/qui-sommes-nous.html">Rédaction Veille Citoyenne</a></b>
-    <span>Publié le 07/12/2026 · mis à jour le 07/12/2026</span>
+    <span>Publié le 07/12/2026 · mis à jour le 08/12/2026</span>
   </div>
 </div>
 
@@ -202,14 +183,14 @@ document.addEventListener('googletagmanager_removed', function() { gtag('consent
 
 <div style="margin-top:50px" class="faq">
   <h2>Questions fréquentes</h2>
-  <details><summary>Le scan fonctionne-t-il sans connexion internet ?</summary><p>Non, le scan a besoin d&#x27;une connexion pour interroger la base RappelConso en temps réel. L&#x27;app Veille Citoyenne garde en cache les derniers rappels pour un fonctionnement partiel hors ligne, mais la fraîcheur n&#x27;est garantie qu&#x27;en ligne.</p></details><details><summary>Et pour les médicaments ? Le code-barres marche-t-il ?</summary><p>Oui, les boîtes de médicaments ont un code-barres GTIN ou un Data Matrix. L&#x27;app Veille Citoyenne interroge aussi la base ANSM pour détecter les rappels de lots de médicaments et les ruptures d&#x27;approvisionnement.</p></details><details><summary>Je scanne, le produit n&#x27;est pas rappelé. Est-ce que je peux consommer en toute sécurité ?</summary><p>Oui, sous réserve que le produit soit en bon état visuel et dans ses dates (DLC/DDM). Un scan négatif à un instant T signifie qu&#x27;aucun rappel actif ne concerne ce GTIN. Un nouveau rappel pourrait tomber plus tard : d&#x27;où l&#x27;intérêt des notifications push qui vous préviennent sans attendre que vous rescanniez.</p></details>
+  <details><summary>Un scan sans résultat garantit-il que le produit n&#x27;est pas rappelé ?</summary><p>Non. L&#x27;application précise qu&#x27;un produit rappelé peut porter un code-barres différent de celui déclaré dans le rappel.</p></details>
 </div>
 
 
 <div style="margin-top:40px">
   <h2>À voir aussi</h2>
   <div class="related">
-    <a href="/rappels-alimentaires/produit-rappele-consomme-que-faire/">J&#x27;ai mangé un produit rappelé<small>Marche à suivre</small></a><a href="/rappels-alimentaires/remboursement-produit-rappele/">Se faire rembourser<small>Procédures</small></a><a href="/rappels-alimentaires/">Tous les rappels alimentaires<small>Liste à jour</small></a>
+    <a href="/rappels-alimentaires/produit-rappele-consomme-que-faire/">Produit rappelé<small>Les étapes indiquées par service-public.gouv.fr</small></a><a href="/rappels-alimentaires/">Rappels alimentaires<small>Rappels publiés sur RappelConso</small></a>
   </div>
 </div>
 </main>
