@@ -132,7 +132,7 @@ const guide3 = {
     { name: "Accueil", url: SITE + "/" },
     { name: "Scanner un produit", url: SITE + "/guides/scanner-code-barres/" },
   ],
-  lead: "L'application Veille Citoyenne lit un code-barres avec la caméra et le cherche dans les rappels publiés sur RappelConso. Cette page décrit ce fonctionnement et ses limites.",
+  lead: "L'application Veille Citoyenne lit un code-barres avec la caméra et le cherche dans les rappels publiés en France sur RappelConso, puis dans les alertes européennes Safety Gate récentes lorsque leur code-barres est renseigné. Cette page décrit ce fonctionnement et ses limites.",
   heroImageUrl: SITE + "/og-image.png",
   heroImageAlt: "Veille Citoyenne",
   datePublished: NOW,
@@ -145,6 +145,7 @@ const guide3 = {
 
 <h2>Le fonctionnement dans l'application</h2>
 <p>L'écran de scan demande l'accès à la caméra, lit le code-barres et le cherche dans cet index. Si le code figure dans une fiche de rappel, l'application ouvre la fiche la plus récente.</p>
+<p>Si le code ne figure pas dans l'index RappelConso, l'application le cherche aussi dans les alertes européennes Safety Gate qu'elle a chargées récemment. Cette seconde recherche ne porte pas sur l'historique complet de Safety Gate et ne fonctionne que pour les alertes dont le code-barres est renseigné.</p>
 
 <h2>Les limites</h2>
 <p>Lorsque rien n'est trouvé, l'application affiche « Aucun rappel pour ce code-barres » et précise qu'un produit rappelé peut porter un code-barres différent de celui déclaré dans le rappel.</p>
@@ -485,7 +486,7 @@ const guide9 = {
   title: "Notifications de Veille Citoyenne : fonctionnement",
   h1: "Notifications de Veille Citoyenne : fonctionnement",
   h1Highlight: "Notifications",
-  description: "Comment fonctionnent les notifications de l'application Veille Citoyenne : autorisation du navigateur et réglages par catégorie.",
+  description: "Comment fonctionnent les notifications de l'application Veille Citoyenne : autorisation du navigateur, fréquence de vérification, version gratuite et version premium.",
   eyebrow: "Guide",
   breadcrumb: [
     { name: "Accueil", url: SITE + "/" },
@@ -502,8 +503,18 @@ const guide9 = {
 <h2>L'autorisation</h2>
 <p>Pour envoyer des notifications, l'application demande l'autorisation du navigateur. Sans cette autorisation, aucune notification n'est envoyée.</p>
 
-<h2>Les réglages</h2>
-<p>La page Préférences de l'application contient des réglages de notification distincts, notamment pour la qualité de l'air, les pollens, Vigicrues et les épidémies.</p>
+<h2>La fréquence</h2>
+<p>L'application vérifie les nouveautés toutes les 30 minutes. Il ne s'agit pas de temps réel.</p>
+
+<h2>En version gratuite</h2>
+<p>Les notifications portent sur les rappels de produits publiés sur RappelConso. Les rappels classés au niveau le plus grave par l'application sont toujours envoyés. Les autres ne le sont que pour les catégories choisies dans l'application.</p>
+
+<h2>En version premium ou pendant l'essai de 14 jours</h2>
+<p>D'autres sources peuvent être activées une à une : médicaments (ANSM), liste noire de l'AMF, BODACC, Safety Gate, vigilance Météo-France, Vigicrues, qualité de l'air (Atmo) et pollens.</p>
+<p>Un bilan est aussi envoyé une fois par jour, en une seule notification.</p>
+
+<h2>Les limites</h2>
+<p>Une notification dépend de la publication de l'information par la source officielle et de l'autorisation donnée au navigateur. L'absence de notification ne garantit pas l'absence de rappel ou d'alerte.</p>
 
 <h2>Sources</h2>
 <ul>

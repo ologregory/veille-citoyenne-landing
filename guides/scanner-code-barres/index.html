@@ -137,7 +137,7 @@ document.addEventListener('googletagmanager_removed', function() { gtag('consent
   </div>
   <div class="eyebrow">Guide</div>
   <h1>Scanner un <span class="vio">code-barres</span> pour chercher un rappel</h1>
-  <p class="lead">L&#x27;application Veille Citoyenne lit un code-barres avec la caméra et le cherche dans les rappels publiés sur RappelConso. Cette page décrit ce fonctionnement et ses limites.</p>
+  <p class="lead">L&#x27;application Veille Citoyenne lit un code-barres avec la caméra et le cherche dans les rappels publiés en France sur RappelConso, puis dans les alertes européennes Safety Gate récentes lorsque leur code-barres est renseigné. Cette page décrit ce fonctionnement et ses limites.</p>
 </header>
 
 <main class="content wrap">
@@ -149,6 +149,7 @@ document.addEventListener('googletagmanager_removed', function() { gtag('consent
 
 <h2>Le fonctionnement dans l'application</h2>
 <p>L'écran de scan demande l'accès à la caméra, lit le code-barres et le cherche dans cet index. Si le code figure dans une fiche de rappel, l'application ouvre la fiche la plus récente.</p>
+<p>Si le code ne figure pas dans l'index RappelConso, l'application le cherche aussi dans les alertes européennes Safety Gate qu'elle a chargées récemment. Cette seconde recherche ne porte pas sur l'historique complet de Safety Gate et ne fonctionne que pour les alertes dont le code-barres est renseigné.</p>
 
 <h2>Les limites</h2>
 <p>Lorsque rien n'est trouvé, l'application affiche « Aucun rappel pour ce code-barres » et précise qu'un produit rappelé peut porter un code-barres différent de celui déclaré dans le rappel.</p>
