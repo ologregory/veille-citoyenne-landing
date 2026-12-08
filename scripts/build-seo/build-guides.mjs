@@ -705,67 +705,52 @@ const guide10 = {
 };
 
 const guide11 = {
-  slugPage: "/alertes-medicaments/alerte-personnalisee/",
-  title: "Alerte rupture médicament personnalisée : être prévenu pour votre traitement",
-  h1: "Alerte rupture médicament personnalisée",
-  h1Highlight: "personnalisée",
-  description: "Comment configurer une alerte personnalisée pour votre traitement : surveillance ANSM, rupture d'approvisionnement, rappel de lot, prochaines disponibilités.",
-  eyebrow: "Guide pratique",
-  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Alertes médicaments", url: SITE + "/alertes-medicaments/" }, { name: "Alerte personnalisée", url: SITE + "/alertes-medicaments/alerte-personnalisee/" }],
-  lead: "Les ruptures de médicaments sont devenues fréquentes en France : amoxicilline en hiver, paracétamol, antidiabétiques (Ozempic), traitements de fond. Pour les patients chroniques, dépendre d'un traitement et apprendre sa rupture via le pharmacien est un stress évitable. Voici comment être prévenu en amont.",
-  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Alerte rupture médicament personnalisée",
-  datePublished: NOW, dateModified: NOW,
+  slugPage: "/alertes-medicaments/",
+  title: "Rappels et ruptures de médicaments : où trouver l'information officielle",
+  h1: "Médicaments : où trouver l'information officielle",
+  h1Highlight: "officielle",
+  description: "Ruptures, tensions et informations de sécurité sur les médicaments : les rubriques publiées par l'ANSM et la base de données publique, et ce qu'elles couvrent.",
+  eyebrow: "Sources officielles",
+  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Médicaments", url: SITE + "/alertes-medicaments/" }],
+  lead: "En France, les informations sur la disponibilité et la sécurité des médicaments sont publiées par l'Agence nationale de sécurité du médicament et des produits de santé (ANSM). Cette page indique où les trouver et ce qu'elles couvrent, d'après les sources officielles. Elle ne nomme aucun médicament.",
+  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Médicaments, sources officielles",
+  datePublished: NOW, dateModified: "2026-12-08T14:00:00+01:00",
   contentHtml: `
-<h2>Quelles ruptures sont tracées ?</h2>
-<p>L'<strong>ANSM</strong> publie en continu deux listes qui concernent les médicaments :</p>
-<ul>
-  <li><strong>Rappels de lots</strong> : un lot précis est retiré pour défaut (contamination, erreur d'étiquetage, défaut de dosage). Rare mais ponctuel.</li>
-  <li><strong>Tensions et ruptures d'approvisionnement</strong> : un médicament est en pénurie nationale ou régionale, avec conseils d'alternative publiés par les autorités sanitaires.</li>
-</ul>
-<p>Les deux sont des sources distinctes. Un médicament peut être en rupture sans que les lots déjà vendus soient rappelés.</p>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h2>Configurer une alerte pour votre traitement</h2>
-<ol>
-  <li>Dans l'application <strong>Veille Citoyenne</strong>, allez dans <strong>Mon profil → Médicaments suivis</strong>.</li>
-  <li>Entrez le nom commercial (ex. Doliprane, Ventoline, Lévothyrox, Ozempic, Jardiance) ou le principe actif (paracétamol, salbutamol, lévothyroxine, sémaglutide).</li>
-  <li>Vous pouvez aussi ajouter vos ordonnances via le scan de la boîte (code-barres ou Data Matrix).</li>
-  <li>Vous recevez une notification dès que :</li>
-</ol>
-<ul>
-  <li>Un <strong>rappel de lot</strong> est publié pour votre médicament.</li>
-  <li>Une <strong>rupture d'approvisionnement</strong> est annoncée au niveau national ou régional.</li>
-  <li>La situation évolue (retour à la normale, alternative recommandée par l'ANSM).</li>
-</ul>
+<div class="callout"><p><b>À savoir</b> : Veille Citoyenne n'est pas un professionnel de santé et ne donne aucun conseil médical. Cette page renvoie vers les publications des autorités, sans les commenter.</p></div>
 
-<h2>Ce qu'il faut faire si votre traitement est en rupture</h2>
+<h2>Tensions et ruptures : la rubrique de l'ANSM</h2>
+<p>L'ANSM tient une rubrique <a href="https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments" target="_blank" rel="noopener">« Disponibilité des produits de santé : médicaments »</a>. Selon son texte d'introduction, elle recense les médicaments d'intérêt thérapeutique majeur, c'est-à-dire ceux pour lesquels il n'y a pas ou pas suffisamment d'alternative thérapeutique, dont les difficultés sont déclarées à l'ANSM par les laboratoires pharmaceutiques.</p>
+<p>Chaque ligne du tableau porte un statut et une date de mise à jour. Les statuts utilisés sont :</p>
 <ul>
-  <li><strong>Ne stoppez pas votre traitement</strong> sans avis médical, même quelques jours. Certains médicaments (anticoagulants, antiépileptiques, insuline, antirejet) demandent une continuité stricte.</li>
-  <li><strong>Contactez votre pharmacien</strong> dès que vous êtes au courant. Il peut souvent proposer une alternative générique, un dosage proche ou une spécialité équivalente disponible.</li>
-  <li><strong>Contactez votre médecin</strong> si le pharmacien n'a pas d'équivalent. Une adaptation d'ordonnance peut être nécessaire.</li>
-  <li><strong>Vérifiez le site de l'ANSM</strong> : pour les médicaments d'intérêt thérapeutique majeur (MITM), l'ANSM publie un point de situation avec les molécules de substitution recommandées.</li>
+  <li>tension d'approvisionnement ;</li>
+  <li>rupture de stock ;</li>
+  <li>remise à disposition ;</li>
+  <li>arrêt de commercialisation.</li>
 </ul>
+<p>Le texte d'introduction ne précise pas si cette liste est exhaustive. Il ne contient pas de consigne destinée aux patients. Le tableau peut être exporté.</p>
 
-<h2>Les ruptures récentes les plus notables</h2>
+<h2>Les flux d'information de l'ANSM</h2>
+<p>L'ANSM propose <a href="https://ansm.sante.fr/page/flux-rss" target="_blank" rel="noopener">trois flux</a> : actualités, informations de sécurité, disponibilité des produits de santé.</p>
+
+<h2>La base de données publique des médicaments</h2>
+<p>La <a href="https://base-donnees-publique.medicaments.gouv.fr/telechargement" target="_blank" rel="noopener">base de données publique des médicaments</a> est présentée sous le logo du ministère chargé de la Santé, avec l'ANSM, la Haute Autorité de santé et l'Assurance Maladie. Sa page de téléchargement indique qu'elle est actualisée tous les mois et affiche la date de sa dernière mise à jour. Elle propose notamment un fichier des ruptures de stocks.</p>
+
+<h2>Sources</h2>
 <ul>
-  <li><strong>Amoxicilline</strong> (antibiotique pédiatrique) : tensions récurrentes en hiver depuis 2022, souvent liées à des problèmes d'approvisionnement mondiaux en matière première.</li>
-  <li><strong>Paracétamol pédiatrique</strong> (Doliprane sirop) : tensions saisonnières en hiver.</li>
-  <li><strong>Ozempic / Wegovy (sémaglutide)</strong> : rupture persistante depuis 2023, liée à une demande massive hors indication initiale (perte de poids).</li>
-  <li><strong>Lévothyrox</strong> : disponibilité stabilisée depuis la nouvelle formule, mais tensions ponctuelles.</li>
-  <li><strong>Insuline (certaines marques)</strong> : tensions logistiques épisodiques.</li>
+  <li>ANSM, <a href="https://ansm.sante.fr/disponibilites-des-produits-de-sante/medicaments" target="_blank" rel="noopener">Disponibilité des produits de santé : médicaments</a>, page consultée le 08/12/2026.</li>
+  <li>ANSM, <a href="https://ansm.sante.fr/page/flux-rss" target="_blank" rel="noopener">Flux RSS</a>, page consultée le 08/12/2026.</li>
+  <li>Base de données publique des médicaments, <a href="https://base-donnees-publique.medicaments.gouv.fr/telechargement" target="_blank" rel="noopener">page de téléchargement</a>, dernière mise à jour affichée : 30/11/2026.</li>
 </ul>
-
-<h2>Cas particulier : les patients chroniques</h2>
-<p>Pour les affections longue durée (ALD) et les traitements de fond (antidiabétiques, thyroïde, anticoagulants, immunosuppresseurs), vous pouvez demander à votre médecin une ordonnance renouvelable pour 3 mois au lieu de 1, ce qui donne un matelas de sécurité en cas de rupture ponctuelle. Vérifiez avec votre pharmacien si c'est possible pour votre traitement.</p>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "L'application lit-elle mon ordonnance ?", r: "Non. L'application ne traite pas de données médicales personnelles, elle surveille uniquement la disponibilité des médicaments que vous avez saisis vous-même. Aucune information sur votre traitement n'est transmise à qui que ce soit." },
-    { q: "Mon médicament est en rupture : puis-je le commander sur internet ?", r: "Pour les médicaments avec ordonnance, non. Seules les pharmacies en ligne autorisées (listées sur le site de l'Ordre des pharmaciens) peuvent délivrer. Toute autre source est à risque de contrefaçon." },
-    { q: "Combien de temps dure une rupture en moyenne ?", r: "Variable : quelques jours pour un problème logistique local, plusieurs semaines voire mois pour une pénurie mondiale (amoxicilline, Ozempic). L'ANSM met à jour sa fiche en continu." },
+    { q: "Où l'ANSM publie-t-elle les tensions et ruptures de médicaments ?", r: "Dans sa rubrique « Disponibilité des produits de santé : médicaments ». Chaque ligne porte un statut (tension d'approvisionnement, rupture de stock, remise à disposition ou arrêt de commercialisation) et une date de mise à jour." },
+    { q: "Cette rubrique couvre-t-elle tous les médicaments ?", r: "Son texte d'introduction indique qu'elle recense les médicaments d'intérêt thérapeutique majeur dont les difficultés sont déclarées par les laboratoires pharmaceutiques. Il ne précise pas si la liste est exhaustive." },
   ],
   related: [
-    { url: "/alertes-medicaments/", titre: "Pilier médicaments", resume: "Alertes ANSM" },
-    { url: "/guides/activer-notifications-rappels/", titre: "Activer les notifications", resume: "Guide app" },
-    { url: "/rappels-alimentaires/produit-rappele-consomme-que-faire/", titre: "J'ai mangé un produit rappelé", resume: "Guide pratique" },
+    { url: "/rappels-alimentaires/", titre: "Rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
   ],
   author: AUTHOR,
 };
@@ -1465,217 +1450,8 @@ const guide22 = {
   author: AUTHOR,
 };
 
-// ============================================================================
-// GUIDES MÉDICAMENTS (3 pages)
-// ============================================================================
-
-const guide23 = {
-  slugPage: "/alertes-medicaments/rappel-doliprane/",
-  title: "Rappel Doliprane : lots concernés et marche à suivre",
-  h1: "Rappel Doliprane : lots concernés",
-  h1Highlight: "Doliprane",
-  description: "Doliprane (paracétamol) : rappels de lots récents, raisons des rappels, que faire si vous avez une boîte concernée, alternatives en cas de rupture.",
-  eyebrow: "Alertes médicaments",
-  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Alertes médicaments", url: SITE + "/alertes-medicaments/" }, { name: "Rappel Doliprane", url: SITE + "/alertes-medicaments/rappel-doliprane/" }],
-  lead: "Le Doliprane (paracétamol, laboratoire Opella Healthcare) est le médicament le plus consommé en France. Ponctuellement, l'ANSM ordonne le rappel de certains lots pour défaut de conformité (étiquetage, dosage, pipette). Voici où vérifier et que faire si votre boîte est concernée.",
-  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Rappel Doliprane",
-  datePublished: NOW, dateModified: NOW,
-  contentHtml: `
-<div class="callout"><p><b>Consulter les rappels actifs</b> : la liste à jour des lots rappelés est sur <a href="https://ansm.sante.fr/" target="_blank" rel="noopener">ansm.sante.fr</a> et sur notre page <a href="/alertes-medicaments/">Alertes médicaments</a>. L'application Veille Citoyenne envoie une notification en temps réel.</p></div>
-
-<h2>Les formes de Doliprane concernées historiquement</h2>
-<ul>
-  <li><strong>Doliprane 500 mg et 1000 mg comprimés</strong> pour adulte : rappels très occasionnels, généralement pour défauts d'étiquetage ou de blister.</li>
-  <li><strong>Doliprane sachets</strong> : rappels rares.</li>
-  <li><strong>Doliprane sirop pour enfant (2,4 %, 100 mg/ml)</strong> : rappels plus fréquents, souvent pour un défaut de la pipette ou un problème d'étiquetage de dosage. Important à surveiller car le dosage pédiatrique est critique.</li>
-  <li><strong>Doliprane suppositoires</strong> : rappels possibles pour conformité.</li>
-</ul>
-
-<h2>Comment vérifier si votre boîte est concernée</h2>
-<ol>
-  <li>Prenez votre boîte de Doliprane.</li>
-  <li>Repérez le <strong>numéro de lot</strong> (gravé sur la boîte ou le sachet, souvent à côté de la date de péremption).</li>
-  <li>Comparez avec la liste des lots rappelés sur <a href="https://ansm.sante.fr/" target="_blank" rel="noopener">ansm.sante.fr</a> ou en scannant le code-barres via l'application Veille Citoyenne.</li>
-  <li>Si votre lot n'est pas dans la liste, vous n'êtes pas concerné, même si la forme (sirop, comprimés) l'est.</li>
-</ol>
-
-<h2>Que faire si votre lot est concerné</h2>
-<ol>
-  <li><strong>Arrêtez immédiatement l'utilisation</strong>.</li>
-  <li><strong>Rapportez la boîte en pharmacie</strong>, qui vous proposera un échange ou un remboursement et renverra le lot au laboratoire.</li>
-  <li><strong>En attendant</strong> : si votre enfant est en traitement, demandez conseil au pharmacien pour une solution de remplacement immédiate (autre forme de paracétamol, autre marque).</li>
-</ol>
-
-<h2>Si votre enfant a déjà consommé le produit rappelé</h2>
-<p>Dans la majorité des rappels Doliprane, la raison concerne un défaut d'emballage ou d'étiquetage et non une dangerosité immédiate du principe actif. Si vous avez donné le produit à votre enfant sans conséquence visible, surveillez simplement les 24-48 heures. En cas de doute :</p>
-<ul>
-  <li>Contactez votre médecin ou pharmacien.</li>
-  <li>Appelez le <strong>Centre antipoison régional</strong> (01 40 05 48 48 pour Paris, ou autres numéros régionaux).</li>
-  <li>En cas de symptômes anormaux, consultez les urgences.</li>
-</ul>
-
-<h2>Cas spécifique du Doliprane sirop (pipette)</h2>
-<p>Plusieurs rappels récents ont concerné la pipette de dosage du Doliprane sirop pour enfant, dont les graduations pouvaient s'effacer avec le temps ou présenter un défaut de lisibilité. Le dosage pédiatrique étant critique (lié au poids de l'enfant), un défaut de pipette doit toujours être pris au sérieux.</p>
-<p><strong>Conseil</strong> : vérifiez la lisibilité de votre pipette à chaque utilisation. En cas de doute, demandez une nouvelle pipette à votre pharmacien.</p>
-
-<h2>En cas de rupture</h2>
-<p>Le paracétamol a connu des tensions d'approvisionnement ces dernières années, particulièrement sur les formes pédiatriques en hiver. Les alternatives en cas d'indisponibilité :</p>
-<ul>
-  <li><strong>Autres marques de paracétamol</strong> : Dafalgan, Efferalgan, Paracétamol générique (Mylan, Biogaran, Teva, Sandoz…). Même principe actif.</li>
-  <li><strong>Autres formes</strong> : si le sirop est en rupture, demander les sachets ou suppositoires.</li>
-  <li><strong>Autres antipyrétiques</strong> : ibuprofène sous conditions (enfant de plus de 3 mois, avis médical). <strong>Jamais d'aspirine chez l'enfant</strong> (risque de syndrome de Reye).</li>
-</ul>
-`,
-  faq: [
-    { q: "J'ai donné du Doliprane rappelé à mon enfant, dois-je m'inquiéter ?", r: "Dans la majorité des rappels, la raison est un défaut d'emballage ou d'étiquetage et non une toxicité du principe actif. Si votre enfant va bien, surveillez simplement 24-48 heures. En cas de doute ou de symptômes inhabituels, consultez un médecin ou appelez le Centre antipoison." },
-    { q: "Dafalgan et Doliprane, quelle différence ?", r: "Aucune sur le principe actif : les deux sont du paracétamol à la même dose. La différence est la marque et la forme pharmaceutique (sachets, comprimés, sirop). Vous pouvez remplacer l'un par l'autre sans problème à dosage équivalent." },
-    { q: "Puis-je donner du paracétamol générique au lieu du Doliprane ?", r: "Oui, à dosage équivalent. Les génériques contiennent la même quantité de paracétamol, avec les mêmes contrôles qualité. Le prix est en général inférieur et le remboursement identique." },
-  ],
-  related: [
-    { url: "/alertes-medicaments/", titre: "Pilier médicaments", resume: "Alertes ANSM" },
-    { url: "/alertes-medicaments/alerte-personnalisee/", titre: "Alerte rupture personnalisée", resume: "Guide app" },
-    { url: "/alertes-medicaments/penurie-amoxicilline/", titre: "Pénurie amoxicilline", resume: "Point situation" },
-  ],
-  author: AUTHOR,
-};
-
-const guide24 = {
-  slugPage: "/alertes-medicaments/penurie-amoxicilline/",
-  title: "Pénurie d'amoxicilline : où en est-on, quelles alternatives",
-  h1: "Pénurie d'amoxicilline : point de situation",
-  h1Highlight: "amoxicilline",
-  description: "Pénurie d'amoxicilline en France : chronologie, causes, point de situation actuel, alternatives recommandées par l'ANSM, priorité donnée aux formes pédiatriques.",
-  eyebrow: "Alertes médicaments",
-  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Alertes médicaments", url: SITE + "/alertes-medicaments/" }, { name: "Pénurie amoxicilline", url: SITE + "/alertes-medicaments/penurie-amoxicilline/" }],
-  lead: "Depuis l'hiver 2022, l'amoxicilline — l'antibiotique le plus prescrit en France, notamment en pédiatrie — connaît des tensions d'approvisionnement récurrentes chaque hiver. Voici l'état de la situation et ce que recommande l'ANSM.",
-  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Pénurie amoxicilline",
-  datePublished: NOW, dateModified: NOW,
-  contentHtml: `
-<div class="callout"><p><b>Page à mise à jour régulière</b> — La situation évolue chaque semaine. Consultez la page officielle de l'ANSM "Tensions sur l'amoxicilline" pour le point à jour : <a href="https://ansm.sante.fr/" target="_blank" rel="noopener">ansm.sante.fr</a>.</p></div>
-
-<h2>Pourquoi cette pénurie</h2>
-<p>La pénurie d'amoxicilline a plusieurs causes combinées :</p>
-<ul>
-  <li><strong>Forte demande hivernale</strong> liée aux infections respiratoires, otites, angines bactériennes de l'enfant.</li>
-  <li><strong>Concentration mondiale de la production</strong> : l'essentiel du principe actif amoxicilline est produit dans quelques usines, notamment en Chine et en Inde, créant une dépendance logistique.</li>
-  <li><strong>Incidents industriels</strong> : fermetures ponctuelles d'usines (maintenance, incidents qualité) qui désorganisent la chaîne mondiale.</li>
-  <li><strong>Marché français peu rentable</strong> pour les laboratoires, qui orientent leur production vers d'autres pays.</li>
-  <li><strong>Épidémies plus intenses</strong> de bronchiolite, grippe, scarlatine ces derniers hivers.</li>
-</ul>
-
-<h2>Les mesures mises en place par l'ANSM</h2>
-<ul>
-  <li><strong>Priorisation des formes pédiatriques</strong> (poudre pour suspension buvable) : réservées aux enfants, non substituables par les comprimés chez l'adulte.</li>
-  <li><strong>Importation de médicaments étrangers</strong> : l'ANSM autorise la vente temporaire de boîtes d'amoxicilline destinées à l'origine à d'autres marchés européens, avec une notice en français ajoutée.</li>
-  <li><strong>Encadrement de la prescription</strong> : rappel aux médecins du bon usage, pour limiter les prescriptions non nécessaires (infections virales ne nécessitant pas d'antibiotique).</li>
-  <li><strong>Suivi en continu</strong> des stocks par les grossistes et pharmacies, avec une page de situation publique.</li>
-</ul>
-
-<h2>Les alternatives en cas d'indisponibilité</h2>
-<p>Discutez systématiquement avec votre médecin ou votre pharmacien. Les alternatives possibles selon l'indication :</p>
-<ul>
-  <li><strong>Infections ORL simples de l'enfant</strong> : céfuroxime axétil ou amoxicilline importée (notice étrangère).</li>
-  <li><strong>Angine à streptocoque</strong> : cefpodoxime ou alternative selon antibiogramme.</li>
-  <li><strong>Pneumopathie communautaire</strong> : macrolides (clarithromycine, azithromycine) selon le contexte.</li>
-  <li><strong>Amoxicilline + acide clavulanique (Augmentin)</strong> : parfois disponible quand l'amoxicilline seule ne l'est pas.</li>
-</ul>
-<p>L'ANSM publie des <strong>fiches de substitution par indication</strong>, consultables par les prescripteurs.</p>
-
-<h2>Que faire si votre enfant a besoin d'amoxicilline et que la pharmacie n'en a pas</h2>
-<ol>
-  <li><strong>Demandez au pharmacien de rechercher via son logiciel</strong> les pharmacies voisines qui ont du stock.</li>
-  <li><strong>Demandez si une forme importée</strong> est disponible (boîtes avec notice en français ajoutée).</li>
-  <li><strong>Contactez votre médecin</strong> pour éventuellement adapter la prescription vers une alternative.</li>
-  <li><strong>En cas d'urgence sanitaire</strong> (infection évolutive), ne restez pas sans traitement : contactez le 15 ou SOS Médecins.</li>
-</ol>
-
-<h2>Prévenir à long terme</h2>
-<p>Les ruptures récurrentes d'amoxicilline ont motivé un plan national :</p>
-<ul>
-  <li><strong>Réindustrialisation partielle</strong> : relocalisation en France d'une partie de la production d'antibiotiques génériques via le plan "Médicaments d'intérêt thérapeutique majeur".</li>
-  <li><strong>Obligation de stock</strong> pour les laboratoires : les MITM doivent maintenir un stock de sécurité de plusieurs mois.</li>
-  <li><strong>Bon usage des antibiotiques</strong> : campagnes grand public pour rappeler que les antibiotiques ne servent pas pour les infections virales.</li>
-</ul>
-`,
-  faq: [
-    { q: "Pourquoi encore une pénurie après celle de l'hiver 2022-2023 ?", r: "Les causes structurelles (concentration mondiale de la production, dépendance à quelques usines) ne se résolvent pas en un an. Des mesures sont en cours (relocalisation, stocks de sécurité) mais prendront plusieurs années à produire leurs effets." },
-    { q: "L'amoxicilline importée est-elle aussi efficace ?", r: "Oui. C'est le même principe actif, produit par les mêmes laboratoires, destiné à l'origine à d'autres marchés européens. Seule la notice est adaptée en français. Efficacité et sécurité identiques." },
-    { q: "Dois-je garder un stock d'amoxicilline au cas où ?", r: "Non. L'amoxicilline est un antibiotique qui ne s'utilise que sur prescription médicale et pour une indication précise. Un stock personnel favoriserait un mauvais usage (auto-médication, résistances bactériennes). Ne conservez jamais d'antibiotique entamé." },
-  ],
-  related: [
-    { url: "/alertes-medicaments/", titre: "Pilier médicaments", resume: "Alertes ANSM" },
-    { url: "/alertes-medicaments/alerte-personnalisee/", titre: "Alerte rupture personnalisée", resume: "Guide app" },
-    { url: "/alertes-medicaments/rappel-doliprane/", titre: "Rappel Doliprane", resume: "Lots concernés" },
-  ],
-  author: AUTHOR,
-};
-
-const guide25 = {
-  slugPage: "/alertes-medicaments/rupture-ozempic/",
-  title: "Rupture Ozempic (sémaglutide) : où en est-on, alternatives",
-  h1: "Rupture Ozempic : point de situation",
-  h1Highlight: "Ozempic",
-  description: "Ozempic (sémaglutide) : causes de la rupture persistante depuis 2023, priorité aux patients diabétiques, alternatives thérapeutiques, actions des autorités.",
-  eyebrow: "Alertes médicaments",
-  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Alertes médicaments", url: SITE + "/alertes-medicaments/" }, { name: "Rupture Ozempic", url: SITE + "/alertes-medicaments/rupture-ozempic/" }],
-  lead: "L'Ozempic (sémaglutide) est un médicament injectable du laboratoire Novo Nordisk, initialement indiqué pour le diabète de type 2. Il connaît depuis 2023 une rupture d'approvisionnement persistante liée à une explosion de la demande, notamment pour un usage hors indication en perte de poids.",
-  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Rupture Ozempic",
-  datePublished: NOW, dateModified: NOW,
-  contentHtml: `
-<h2>Les causes de la rupture</h2>
-<ul>
-  <li><strong>Demande massive</strong> : le sémaglutide a été popularisé pour son effet sur la perte de poids, provoquant une explosion de prescriptions hors indication en Europe et en Amérique du Nord.</li>
-  <li><strong>Capacité industrielle limitée</strong> : Novo Nordisk dispose d'un nombre restreint d'usines produisant le sémaglutide. Les investissements en nouvelles unités de production prennent plusieurs années.</li>
-  <li><strong>Priorité européenne</strong> : l'EMA (Agence européenne du médicament) a demandé la priorisation du médicament pour les patients diabétiques, mais la demande continue de dépasser l'offre.</li>
-</ul>
-
-<h2>Les mesures en France</h2>
-<p>L'ANSM a pris plusieurs décisions :</p>
-<ul>
-  <li><strong>Priorité absolue aux patients diabétiques</strong> en initiation ou en renouvellement de traitement.</li>
-  <li><strong>Restriction des prescriptions hors indication</strong> (perte de poids sans diabète). L'Assurance Maladie ne rembourse l'Ozempic que pour l'indication diabète.</li>
-  <li><strong>Sensibilisation des pharmacies</strong> : les patients non-diabétiques ne doivent pas être servis en priorité au détriment des patients diabétiques.</li>
-  <li><strong>Suivi hebdomadaire de la situation</strong>, publié sur ansm.sante.fr.</li>
-</ul>
-
-<h2>Les alternatives thérapeutiques</h2>
-<p>Pour un patient diabétique, à discuter avec votre médecin :</p>
-<ul>
-  <li><strong>Autres analogues du GLP-1</strong> : Trulicity (dulaglutide), Victoza (liraglutide), Rybelsus (sémaglutide oral, même molécule mais forme différente). Disponibilités variables.</li>
-  <li><strong>Autres classes thérapeutiques</strong> : inhibiteurs du SGLT2 (empagliflozine, dapagliflozine), metformine en premier choix, insulines selon le stade.</li>
-  <li><strong>Mounjaro (tirzépatide)</strong> : analogue GLP-1/GIP du laboratoire Lilly, approuvé en Europe. Disponibilité en cours de déploiement.</li>
-</ul>
-<p>L'adaptation du traitement doit être discutée avec votre diabétologue ou médecin traitant. Un changement de molécule peut nécessiter un ajustement du suivi glycémique dans les semaines qui suivent.</p>
-
-<h2>Ce qu'il faut savoir sur l'usage hors indication</h2>
-<p>L'utilisation du sémaglutide pour la perte de poids chez un patient non-diabétique est encadrée en France. Le Wegovy (sémaglutide à dose spécifique pour la perte de poids) est désormais disponible, mais avec des restrictions :</p>
-<ul>
-  <li>Prescription par un médecin.</li>
-  <li>Indication officielle : obésité (IMC ≥ 30) ou surpoids (IMC ≥ 27) avec au moins une comorbidité, en complément d'une diététique et d'une activité physique.</li>
-  <li>Non remboursé par l'Assurance Maladie en 2026 (coût à la charge du patient : plusieurs centaines d'euros par mois).</li>
-</ul>
-
-<h2>Ne pas utiliser certains "substituts" en vente en ligne</h2>
-<div class="warning"><p><b>Attention aux contrefaçons</b>. L'ANSM a signalé plusieurs cas d'Ozempic contrefait vendu en ligne. Les faux stylos peuvent contenir de l'insuline (risque d'hypoglycémie grave), une substance inefficace, ou pire. N'achetez jamais de l'Ozempic ailleurs qu'en pharmacie française autorisée.</p></div>
-
-<h2>Perspectives</h2>
-<p>Novo Nordisk a annoncé des investissements massifs pour tripler sa capacité de production d'ici 2027. Les tensions devraient progressivement se résorber, mais la demande continue d'augmenter en parallèle. La situation ne devrait pas se normaliser avant plusieurs années.</p>
-`,
-  faq: [
-    { q: "Je suis diabétique sous Ozempic, puis-je encore l'obtenir ?", r: "Oui, mais avec des difficultés d'approvisionnement ponctuelles. Les patients diabétiques sont prioritaires. Si votre pharmacie n'en a pas, demandez-lui de consulter les stocks régionaux, ou envisagez une alternative thérapeutique avec votre médecin." },
-    { q: "Puis-je prendre de l'Ozempic pour maigrir ?", r: "L'Ozempic est indiqué pour le diabète de type 2, pas pour la perte de poids. Pour cette indication, c'est le Wegovy (même molécule, dosage différent) qui est autorisé, sur prescription, en cas d'obésité ou surpoids avec comorbidité, avec un coût non remboursé." },
-    { q: "Pourquoi ne pas acheter de l'Ozempic en ligne moins cher ?", r: "Risque élevé de contrefaçon. Des faux stylos ont été signalés par l'ANSM contenant d'autres substances dangereuses. Achetez uniquement en pharmacie française autorisée sur présentation d'une ordonnance." },
-  ],
-  related: [
-    { url: "/alertes-medicaments/", titre: "Pilier médicaments", resume: "Alertes ANSM" },
-    { url: "/alertes-medicaments/alerte-personnalisee/", titre: "Alerte rupture personnalisée", resume: "Guide app" },
-    { url: "/alertes-medicaments/penurie-amoxicilline/", titre: "Pénurie amoxicilline", resume: "Point situation" },
-  ],
-  author: AUTHOR,
-};
-
 // === Main ===
-const guides = [guide1, guide2, guide3, guide5, guide6, guide7, guide8, guide9, guide10, guide11, guide12, guide13, guide14, guide15, guide16, guide17, guide18, guide19, guide20, guide21, guide22, guide23, guide24, guide25];
+const guides = [guide1, guide2, guide3, guide5, guide6, guide7, guide8, guide9, guide10, guide11, guide12, guide13, guide14, guide15, guide16, guide17, guide18, guide19, guide20, guide21, guide22];
 let total = 0;
 for (const g of guides) {
   const outDir = REPO_ROOT + g.slugPage.replace(/^\//, "");
