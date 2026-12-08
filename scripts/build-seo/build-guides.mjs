@@ -494,84 +494,58 @@ const guide7 = {
 // ============================================================================
 const guide8 = {
   slugPage: "/arnaques-finances/",
-  title: "Arnaques financières et liste noire AMF : guide et vérification",
-  h1: "Arnaques financières : liste noire AMF et conduite à tenir",
+  title: "Arnaques financières : les listes noires de l'AMF et où vérifier",
+  h1: "Arnaques financières : les listes noires de l'AMF",
   h1Highlight: "AMF",
-  description: "Liste noire AMF, types d'arnaques financières les plus courantes (crypto, forex, faux livret, usurpation), comment vérifier un acteur avant de placer son argent.",
-  eyebrow: "Dossier arnaques",
+  description: "Listes noires et mises en garde de l'Autorité des marchés financiers, registres Regafi et Orias : ce que publient les autorités, avec les sources.",
+  eyebrow: "Arnaques",
   breadcrumb: [
     { name: "Accueil", url: SITE + "/" },
-    { name: "Arnaques & entreprises", url: SITE + "/arnaques-finances/" },
+    { name: "Arnaques financières", url: SITE + "/arnaques-finances/" },
   ],
-  lead: "L'Autorité des marchés financiers (AMF) et l'Autorité de contrôle prudentiel et de résolution (ACPR) publient en continu la liste des acteurs non autorisés qui proposent des placements, crédits ou services financiers en France. Vérifier un nom sur ces listes avant de verser un euro est le réflexe le plus efficace pour éviter l'arnaque financière.",
+  lead: "L'Autorité des marchés financiers (AMF) publie des listes noires et des mises en garde sur des acteurs non autorisés. Cette page indique ce que contiennent ces listes et où vérifier une autorisation, d'après les publications de l'AMF.",
   heroImageUrl: SITE + "/og-image.png",
-  heroImageAlt: "Veille Citoyenne — Liste noire AMF et arnaques financières",
+  heroImageAlt: "Veille Citoyenne — Arnaques financières",
   datePublished: NOW,
-  dateModified: NOW,
+  dateModified: "2026-12-08T16:00:00+01:00",
   contentHtml: `
-<h2>Les trois listes officielles à connaître</h2>
-<p>Trois listes publiques, mises à jour chaque mois, permettent de vérifier qu'un acteur financier est autorisé à exercer en France :</p>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
+
+<h2>Ce que contiennent les listes noires de l'AMF</h2>
+<p>Selon la <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">page « Listes noires et mises en garde » de l'AMF</a>, la liste répertorie les acteurs figurant sur les listes noires, ceux qui ont fait l'objet d'une mise en garde publiée par l'AMF, et ceux qui usurpent un acteur régulé. L'AMF y propose de télécharger six listes noires thématiques.</p>
+<p>Pour les produits bancaires (livrets, crédits, moyens de paiement) et d'assurance, la même page renvoie aux listes noires du site Assurance Banque Épargne Info Service.</p>
+
+<h2>Une société absente de la liste n'est pas pour autant autorisée</h2>
+<p>La page de l'AMF précise que si la société recherchée ne figure pas sur les listes noires, il faut tout de même vérifier qu'elle dispose des autorisations nécessaires pour exercer en France. Dans ses communiqués, l'AMF indique que ces listes sont mises à jour régulièrement mais n'ont pas vocation à être complètes.</p>
+
+<h2>Où vérifier une autorisation</h2>
+<p>La <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/faire-les-verifications" target="_blank" rel="noopener">page « Vérifier une autorisation » de l'AMF</a> renvoie vers deux registres :</p>
 <ul>
-  <li><strong>Liste noire AMF</strong> — acteurs non autorisés proposant des placements de type Forex, cryptoactifs, biens divers (vins, diamants, métaux rares) ou usurpant l'identité de sociétés financières autorisées. Publiée sur <a href="https://www.amf-france.org/" target="_blank" rel="noopener">amf-france.org</a>.</li>
-  <li><strong>Liste noire ACPR</strong> — acteurs non autorisés proposant des crédits, de l'assurance ou des services bancaires. Publiée sur <a href="https://acpr.banque-france.fr/" target="_blank" rel="noopener">acpr.banque-france.fr</a>.</li>
-  <li><strong>Registre REGAFI</strong> (ACPR) et <strong>GECO</strong> (AMF) — les listes positives, où doit figurer tout acteur légalement autorisé. Un acteur <em>absent</em> de ces registres ne peut pas légalement proposer ses services en France.</li>
+  <li><a href="https://www.regafi.fr" target="_blank" rel="noopener">Regafi</a>, pour vérifier si un prestataire de services d'investissement est agréé ;</li>
+  <li><a href="https://www.orias.fr" target="_blank" rel="noopener">Orias</a>, pour vérifier si un conseiller en investissements financiers est habilité.</li>
 </ul>
-<div class="callout"><p><b>Principe simple</b> : si un nom est sur une liste noire, c'est une arnaque avérée. S'il n'est ni sur une liste noire, ni sur un registre officiel, c'est au minimum une alerte sérieuse. Ne versez pas d'argent sans réponse claire à cette question.</p></div>
+<p>L'AMF met en garde contre les usurpations d'identité : des escrocs se font passer pour des acteurs inscrits sur Regafi.</p>
+<p>En cas de doute, l'AMF invite à contacter Épargne Info Service au 01 53 45 62 00.</p>
 
-<h2>Les 6 types d'arnaques financières les plus signalés</h2>
+<h2>Dans l'application Veille Citoyenne</h2>
+<p>L'application reprend la liste noire de l'AMF publiée en données ouvertes sur data.gouv.fr. Comme la liste d'origine, elle n'est pas exhaustive.</p>
 
-<h3>1. Faux livrets d'épargne</h3>
-<p>Un site ou un démarcheur propose un livret ou un compte à terme avec un rendement anormalement élevé (3 %, 5 %, 8 % garantis, parfois plus). Des fonds sont versés sur un compte bancaire, parfois à l'étranger. L'argent est ensuite irrécupérable. Les faux livrets représentent des pertes cumulées de plusieurs centaines de millions d'euros par an en France.</p>
-
-<h3>2. Faux conseiller bancaire</h3>
-<p>Un escroc se fait passer pour un conseiller de votre banque (souvent par téléphone, après un SMS ou un email alarmant). Il vous demande de valider une opération ou de transférer vos économies vers un compte "sécurisé". Les sommes perdues peuvent dépasser 100 000 € par victime.</p>
-
-<h3>3. Arnaques aux cryptoactifs</h3>
-<p>Plateformes de trading crypto non autorisées, faux conseillers prometteurs de gains mirobolants, pig-butchering (relation amoureuse en ligne qui pousse à investir en crypto). L'AMF a ajouté en 2026 plusieurs dizaines de nouvelles plateformes crypto sur sa liste noire.</p>
-
-<h3>4. Arnaques au trading Forex et CFD</h3>
-<p>Plateformes de trading sur devises ou produits dérivés, non autorisées, qui bloquent le retrait des fonds. Très souvent démarchées par téléphone à partir de fichiers d'épargnants achetés.</p>
-
-<h3>5. Usurpation d'identité d'acteurs financiers</h3>
-<p>Un site reproduit à l'identique l'apparence d'une banque ou d'une société de gestion connue, avec le logo et le nom. Même l'URL peut ressembler (une lettre de différence). Les sommes versées partent vers des comptes contrôlés par les escrocs. L'AMF publie régulièrement des alertes nominatives sur ces cas.</p>
-
-<h3>6. Arnaques aux biens divers</h3>
-<p>Investissement dans des produits non financiers présentés comme très rentables : vins grands crus, diamants, métaux rares, panneaux solaires avec rendement garanti, cheptel bovin, EHPAD, parkings. Ces placements atypiques sont soumis à autorisation AMF depuis 2014.</p>
-
-<h2>Comment vérifier un acteur avant de verser de l'argent</h2>
-<ol>
-  <li>Allez sur <strong><a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">le portail AMF des listes noires et mises en garde</a></strong>.</li>
-  <li>Entrez le nom exact de la société ou du site qui vous démarche. Vérifiez aussi les variantes orthographiques.</li>
-  <li>Consultez en parallèle <strong><a href="https://acpr.banque-france.fr/" target="_blank" rel="noopener">la liste noire ACPR</a></strong> pour les crédits et assurances.</li>
-  <li>Si rien n'apparaît sur les listes noires, cherchez l'acteur sur <strong>REGAFI</strong> (ACPR) et <strong>GECO</strong> (AMF) : il doit <em>obligatoirement</em> y figurer pour être autorisé à commercialiser en France.</li>
-  <li>Si l'acteur n'est ni sur une liste noire, ni sur un registre positif, considérez-le comme <strong>non autorisé</strong>. L'absence d'inscription est en soi une alerte rouge.</li>
-</ol>
-
-<h2>Que faire si vous avez déjà versé de l'argent</h2>
-<p>Agissez vite. Dans l'ordre :</p>
+<h2>Sources</h2>
 <ul>
-  <li><strong>Contactez votre banque immédiatement</strong> pour tenter de bloquer le virement (si moins de 24 h) ou de contester une opération par carte.</li>
-  <li><strong>Déposez plainte</strong> en gendarmerie ou commissariat, ou en ligne via <a href="https://www.pre-plainte-en-ligne.gouv.fr" target="_blank" rel="noopener">pre-plainte-en-ligne.gouv.fr</a>.</li>
-  <li><strong>Signalez à l'AMF</strong> via son service <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/epargne-info-service" target="_blank" rel="noopener">Épargne Info Service</a> au 01 53 45 62 00.</li>
-  <li><strong>Signalez l'arnaque</strong> sur <a href="https://signal.conso.gouv.fr" target="_blank" rel="noopener">signal.conso.gouv.fr</a> et <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">internet-signalement.gouv.fr</a> pour que le site soit référencé.</li>
-  <li><strong>N'acceptez aucun appel ou mail</strong> d'un soi-disant "récupérateur de fonds" : c'est une seconde arnaque qui cible les victimes des premières.</li>
+  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">Listes noires et mises en garde</a>, page consultée le 08/12/2026.</li>
+  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/faire-les-verifications" target="_blank" rel="noopener">Vérifier une autorisation</a>, page consultée le 08/12/2026.</li>
+  <li>AMF, <a href="https://www.amf-france.org/fr/actualites-publications/actualites/protection-des-epargnants-lamf-facilite-la-consultation-des-mises-en-garde-et-listes-noires-par-les" target="_blank" rel="noopener">actualité du 27 mai 2019 sur le tableau unique des listes noires</a>.</li>
 </ul>
-
-<div class="warning"><p><b>Deuxième arnaque fréquente après la première</b> : les faux cabinets de recouvrement qui démarchent les victimes en promettant de récupérer les fonds moyennant une avance de frais. Ils figurent eux-mêmes régulièrement sur la liste noire AMF. Aucun professionnel sérieux ne demande d'avance pour une tentative de récupération.</p></div>
-
-<h2>Comment être prévenu des nouvelles mises à jour de la liste noire</h2>
-<p>L'AMF publie une actualisation mensuelle. L'application <strong>Veille Citoyenne</strong> ajoute cette source à son flux d'alertes financières et envoie une notification dès qu'une nouvelle société est inscrite. L'application permet aussi de vérifier instantanément un nom dans la liste noire, sans ouvrir plusieurs onglets.</p>
-<p>Le domaine <strong>Arnaques financières</strong> de l'application combine la liste noire AMF, la liste noire ACPR, et les alertes consommateurs DGCCRF liées à des arnaques (faux sites marchands, SMS frauduleux, arnaques CPF).</p>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "À quelle fréquence la liste noire AMF est-elle mise à jour ?", r: "L'AMF publie une actualisation mensuelle. Les ajouts peuvent cependant intervenir à tout moment en cas de signalement grave. La version en ligne sur amf-france.org est la plus récente." },
-    { q: "Un acteur peut-il quitter la liste noire ?", r: "Oui, dans certains cas. Un site fermé définitivement peut être retiré de la liste. Un acteur régularisé peut aussi quitter la liste. Pour l'épargnant, cela ne change rien : un acteur qui a été sur la liste noire ne doit jamais inspirer confiance." },
-    { q: "La liste noire AMF concerne-t-elle les cryptomonnaies ?", r: "Oui. Depuis 2020, l'AMF publie une section dédiée aux plateformes d'échange, de staking, de lending ou de trading de cryptoactifs non autorisées. Cette section s'enrichit à chaque mise à jour." },
-    { q: "Je soupçonne une arnaque, à qui signaler ?", r: "Signalez à l'AMF (Épargne Info Service : 01 53 45 62 00), à l'ACPR, et sur signal.conso.gouv.fr. Pour un démarchage par SMS ou email, signalez aussi au 33700 (démarchage téléphonique abusif) et sur internet-signalement.gouv.fr." },
+    { q: "Une société absente de la liste noire de l'AMF est-elle fiable ?", r: "Pas nécessairement. L'AMF indique que si une société ne figure pas sur ses listes noires, il faut tout de même vérifier qu'elle dispose des autorisations nécessaires pour exercer en France, et que ces listes n'ont pas vocation à être complètes." },
+    { q: "Où vérifier qu'un intermédiaire financier est autorisé ?", r: "L'AMF renvoie vers le registre Regafi pour les prestataires de services d'investissement et vers le registre de l'Orias pour les conseillers en investissements financiers." }
   ],
   related: [
-    { url: "/rappels-alimentaires/produit-rappele-consomme-que-faire/", titre: "J'ai mangé un produit rappelé", resume: "Guide pratique" },
-    { url: "/guides/scanner-code-barres/", titre: "Scanner un produit", resume: "Vérifier un rappel" },
+    { url: "/arnaques-finances/verifier-societe-autorisee/", titre: "Vérifier une autorisation", resume: "Regafi et Orias" },
+    { url: "/arnaques-finances/crypto/", titre: "Crypto-actifs", resume: "Liste noire et liste blanche" },
+    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'une escroquerie", resume: "Démarches officielles" }
   ],
   author: AUTHOR,
 };
@@ -766,7 +740,7 @@ const guide11 = {
 function makeArnaqueGuide({ slug, title, h1, h1Highlight, description, eyebrow = "Guide arnaques", crumbLabel, lead, contentHtml, faq, related }) {
   return {
     slugPage: slug, title, h1, h1Highlight, description, eyebrow,
-    breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Arnaques & entreprises", url: SITE + "/arnaques-finances/" }, { name: crumbLabel, url: SITE + slug }],
+    breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Arnaques financières", url: SITE + "/arnaques-finances/" }, { name: crumbLabel, url: SITE + slug }],
     lead, heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — " + title,
     datePublished: NOW, dateModified: NOW,
     contentHtml, faq, related, author: AUTHOR,
@@ -775,457 +749,333 @@ function makeArnaqueGuide({ slug, title, h1, h1Highlight, description, eyebrow =
 
 const guide12 = makeArnaqueGuide({
   slug: "/arnaques-finances/sentimentale/",
-  title: "Arnaque sentimentale (arnaque amoureuse) : reconnaître et réagir",
-  h1: "Arnaque sentimentale : comment la reconnaître",
-  h1Highlight: "sentimentale",
-  description: "Arnaque sentimentale (romance scam) : les signaux typiques (demande d'argent, profil idéal, drame en urgence), que faire si vous êtes victime, où signaler.",
-  crumbLabel: "Arnaque sentimentale",
-  lead: "L'arnaque sentimentale (romance scam ou pig-butchering dans sa variante crypto) est l'une des arnaques qui rapporte le plus en France : des centaines de milliers d'euros par victime dans les cas les plus graves. Voici comment la reconnaître.",
+  title: "Arnaque aux sentiments : ce que disent les sources officielles",
+  h1: "Arnaque aux sentiments : les sources officielles",
+  h1Highlight: "sentiments",
+  description: "Arnaque aux sentiments : définition, signalement et plainte en ligne, d'après service-public.gouv.fr et le ministère de l'Économie.",
+  eyebrow: "Arnaques",
+  crumbLabel: "Arnaque aux sentiments",
+  lead: "Service-public.gouv.fr définit l'escroquerie aux sentiments et indique comment porter plainte. Cette page reprend ce que disent les sources officielles, datées et attribuées.",
   contentHtml: `
-<h2>Le mécanisme</h2>
-<p>Un escroc crée un faux profil (souvent une personne séduisante, cadre expatrié, militaire en mission, ingénieur à l'étranger) sur un site de rencontre ou un réseau social. Après plusieurs semaines voire mois de messages tendres, apparaît une <strong>demande d'argent</strong> : un drame familial, un investissement à sécuriser, une urgence médicale, des frais de douane, une opération financière à débloquer.</p>
-<p>Dans la variante <strong>pig-butchering</strong>, l'arnaqueur convainc la victime d'investir avec lui en cryptomonnaies via une plateforme (fausse) qui montre des gains fictifs. La victime verse de plus en plus, jusqu'à la rupture brutale du contact et la perte totale.</p>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h2>Les 7 signaux à connaître</h2>
+<h2>La définition officielle</h2>
+<p>Selon <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34928/0_0_1_0_1?idFicheParent=F34124" target="_blank" rel="noopener">service-public.gouv.fr</a> (fiche vérifiée le 10 novembre 2026), l'escroquerie aux sentiments est une infraction : un individu malveillant aborde une personne, généralement sur un service de communication en ligne, et lui exprime des sentiments amoureux ou amicaux afin de la tromper pour obtenir de l'argent ou ses informations bancaires.</p>
+
+<h2>Ce qu'indique le ministère de l'Économie</h2>
+<p>Dans une <a href="https://www.economie.gouv.fr/particuliers/mes-droits-conso/eviter-les-arnaques/arnaque-sentimentale-en-ligne-brouteur-comment-les-reperer-et-sen-proteger" target="_blank" rel="noopener">page datée du 2 septembre 2026</a>, le ministère de l'Économie indique, pour une personne qui réalise qu'elle est victime :</p>
 <ul>
-  <li><strong>Profil trop parfait</strong> : physique, situation professionnelle, situation familiale (veuf, enfant malade, etc.).</li>
-  <li><strong>Jamais de visioconférence réelle</strong>, ou alors des appels très courts avec des excuses techniques récurrentes.</li>
-  <li><strong>Déclarations amoureuses très rapides</strong>, souvent dans les premières semaines.</li>
-  <li><strong>Impossibilité de se rencontrer</strong> malgré des projets évoqués (visa bloqué, mission prolongée, accident, hôpital).</li>
-  <li><strong>Demande d'argent</strong>, quelle que soit sa forme (virement, cryptomonnaie, cartes cadeau iTunes ou Steam, Western Union).</li>
-  <li><strong>Pression émotionnelle</strong> : "si tu m'aimais vraiment, tu m'aiderais". Isolement progressif : "n'en parle pas à ta famille, ils ne comprendraient pas".</li>
-  <li><strong>Plateforme d'investissement</strong> présentée comme une opportunité unique, avec des gains qui s'affichent en continu sur un tableau de bord.</li>
+  <li>rompre tout contact avec l'escroc, sans supprimer les preuves (messages, courriels, justificatifs de transfert d'argent, captures d'écran du profil) ;</li>
+  <li>signaler le profil auprès du site de rencontre ou du réseau social ;</li>
+  <li>signaler l'arnaque sur la plateforme <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">Pharos</a> ;</li>
+  <li>déposer plainte.</li>
 </ul>
 
-<h2>Que faire si vous êtes victime</h2>
-<ol>
-  <li><strong>Arrêtez tout contact</strong>. Ne tentez pas de récupérer l'argent vous-même en continuant la relation.</li>
-  <li><strong>Déposez plainte</strong> en gendarmerie ou commissariat. Apportez toutes les preuves (échanges, relevés bancaires, virements).</li>
-  <li><strong>Contactez votre banque</strong> : si des virements sont récents (moins de 24 h), ils peuvent parfois être bloqués.</li>
-  <li><strong>Signalez</strong> sur <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">internet-signalement.gouv.fr</a> et <a href="https://signal.conso.gouv.fr" target="_blank" rel="noopener">signal.conso.gouv.fr</a>.</li>
-  <li><strong>Méfiez-vous des "récupérateurs de fonds"</strong> qui vous démarcheraient ensuite en promettant de récupérer l'argent : c'est une deuxième arnaque.</li>
-  <li><strong>Parlez-en</strong> : associations d'aide aux victimes, France Victimes au 116 006, votre médecin ou un psychologue. Le traumatisme est réel.</li>
-</ol>
+<h2>La plainte en ligne</h2>
+<p>Service-public.gouv.fr indique qu'une victime d'escroquerie aux sentiments peut déposer plainte en ligne depuis la plateforme THESEE. La démarche diffère selon que l'escroquerie s'accompagne ou non d'un chantage en ligne.</p>
+<p>Le ministère de la Justice indique le numéro d'Info Escroqueries : 0 805 805 817, appel gratuit depuis la France, du lundi au vendredi de 9 h à 18 h 30.</p>
 
-<h2>Prévention</h2>
-<p>Ne versez jamais d'argent à une personne rencontrée exclusivement en ligne, quel que soit le motif. Un vrai partenaire ne demande pas de virement. Avant toute transaction, faites une recherche d'image inversée du profil (Google Images) pour vérifier que la photo n'est pas volée. Vérifiez le nom et l'identité dans les registres officiels (associations, entreprises).</p>
+<h2>Sources</h2>
+<ul>
+  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34928/0_0_1_0_1?idFicheParent=F34124" target="_blank" rel="noopener">fiche « Arnaque aux sentiments : escroquerie, chantage, sextorsion »</a>, vérifiée le 10 novembre 2026.</li>
+  <li>Ministère de l'Économie, <a href="https://www.economie.gouv.fr/particuliers/mes-droits-conso/eviter-les-arnaques/arnaque-sentimentale-en-ligne-brouteur-comment-les-reperer-et-sen-proteger" target="_blank" rel="noopener">page sur l'arnaque sentimentale en ligne</a>, datée du 2 septembre 2026.</li>
+  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Arnaque, fraude, escroquerie »</a>, consultée le 08/12/2026.</li>
+</ul>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Comment vérifier qu'une photo de profil n'est pas volée ?", r: "Faites un clic droit sur la photo, enregistrez-la, puis chargez-la sur Google Images (icône appareil photo dans la barre de recherche). Si la photo apparaît sur plusieurs profils avec des noms différents, ou sur un site d'agence de mannequins, c'est très suspect." },
-    { q: "Ma banque peut-elle me rembourser ?", r: "Pour un virement SEPA autorisé, la banque n'est généralement pas tenue de rembourser. Pour un paiement par carte dont vous contestez la validité, un rappel de débit (chargeback) est parfois possible sous 70 jours. Consultez votre banque sans tarder." },
-    { q: "Est-ce que je risque des poursuites si j'ai transféré de l'argent pour un escroc à mon insu ?", r: "Dans certains cas (blanchiment, complicité involontaire), oui — par exemple si vous avez relayé des virements reçus. Déposez plainte vous-même rapidement : la victime qui dénonce bénéficie en général d'une approche compréhensive." },
+    { q: "L'arnaque aux sentiments est-elle une infraction ?", r: "Oui. Service-public.gouv.fr indique que l'escroquerie aux sentiments est une infraction." },
+    { q: "Peut-on porter plainte en ligne ?", r: "Oui. Service-public.gouv.fr indique qu'une victime d'escroquerie aux sentiments peut déposer plainte en ligne depuis la plateforme THESEE." }
   ],
   related: [
-    { url: "/arnaques-finances/", titre: "Pilier arnaques", resume: "Guide général" },
-    { url: "/arnaques-finances/crypto/", titre: "Arnaque crypto", resume: "Variante pig-butchering" },
-    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'arnaque, que faire", resume: "Démarches" },
+    { url: "/arnaques-finances/", titre: "Arnaques financières", resume: "Listes noires de l'AMF" },
+    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'une escroquerie", resume: "Démarches officielles" }
   ],
 });
 
 const guide13 = makeArnaqueGuide({
   slug: "/arnaques-finances/antai-fausse-amende/",
-  title: "Arnaque ANTAI : fausse amende, SMS ou email à ignorer",
-  h1: "Arnaque ANTAI : fausse amende, comment la reconnaître",
-  h1Highlight: "fausse amende",
-  description: "Arnaque ANTAI : un SMS ou email vous annonce une amende impayée à régler en urgence. Voici comment distinguer le vrai courrier de l'arnaque et que faire.",
-  crumbLabel: "Arnaque ANTAI",
-  lead: "L'Agence Nationale de Traitement Automatisé des Infractions (ANTAI) est l'organisme qui gère la plupart des amendes de la route en France. Son nom est massivement usurpé par des escrocs qui envoient de faux SMS ou emails annonçant une amende impayée.",
+  title: "Faux messages d'amende : ce que disent les services officiels",
+  h1: "Faux messages d'amende : les adresses officielles",
+  h1Highlight: "officielles",
+  description: "Faux SMS et courriels d'amende : le site officiel de paiement et les moyens de signalement indiqués par les services de l'État.",
+  eyebrow: "Arnaques",
+  crumbLabel: "Faux messages d'amende",
+  lead: "Des messages frauduleux se font passer pour l'Agence nationale de traitement automatisé des infractions (ANTAI). Cette page reprend ce qu'indiquent les services de l'État sur le site officiel de paiement et sur le signalement.",
   contentHtml: `
-<h2>Le mécanisme de l'arnaque</h2>
-<p>Vous recevez un SMS ou un email qui ressemble à ceci : <em>"ANTAI : vous avez une amende impayée de 35€. Majoration dans 48h. Réglez ici : antai-amende[.]fr/paiement"</em>. Le site ressemble au site officiel de l'ANTAI, avec un logo, une Marianne, les couleurs du gouvernement. Vous entrez vos coordonnées bancaires pour payer. L'argent part vers un compte frauduleux et vos coordonnées bancaires peuvent être réutilisées pour d'autres fraudes.</p>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h2>Comment reconnaître une vraie amende</h2>
+<h2>Le site officiel de paiement</h2>
+<p>Dans une <a href="https://www.plus.transformation.gouv.fr/experiences/4190216_paiement-amendes" target="_blank" rel="noopener">réponse publiée sur la plateforme Services Publics+</a>, le service amendes.gouv.fr indique que si le lien de paiement reçu par SMS ou par courriel ne redirige pas vers l'unique site officiel de paiement des amendes, www.amendes.gouv.fr, l'expéditeur du message n'est pas l'ANTAI.</p>
+
+<h2>Le signalement</h2>
+<p>La même réponse indique de transférer le message au 33700, la plateforme de signalement des spams vocaux et SMS, et de signaler le site frauduleux sur <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">internet-signalement.gouv.fr</a>.</p>
+
+<h2>En cas d'escroquerie</h2>
+<p>Selon service-public.gouv.fr, une victime d'escroquerie peut déposer plainte à la police, à la gendarmerie, ou par courrier auprès du procureur ; pour certaines escroqueries, la plainte peut être déposée en ligne. Le service en ligne THESEE permet de savoir si la plainte en ligne est possible (fiche « Escroquerie », vérifiée le 28 mai 2025).</p>
+<p>Le ministère de la Justice indique le numéro d'Info Escroqueries : 0 805 805 817, appel gratuit depuis la France, du lundi au vendredi de 9 h à 18 h 30.</p>
+
+<h2>Sources</h2>
 <ul>
-  <li><strong>Un courrier papier</strong> est la règle pour les amendes forfaitaires. L'ANTAI envoie des avis de contravention par la Poste, à l'adresse indiquée sur la carte grise.</li>
-  <li><strong>L'URL officielle</strong> est <strong>antai.gouv.fr</strong> ou <strong>stationnement.gouv.fr</strong>. Jamais antai-amende.fr, amende-antai.com, impayee-gov.fr, etc.</li>
-  <li><strong>Les SMS officiels de l'ANTAI sont rares</strong> et ne demandent jamais de paiement dans l'immédiat.</li>
-  <li><strong>Un vrai avis contient le numéro de contravention, la date, le lieu, le véhicule</strong>. Un SMS générique "amende impayée" sans détails est forcément faux.</li>
-  <li><strong>Un vrai mail de relance</strong> provient de @dgfip.finances.gouv.fr ou @antai.gouv.fr, pas d'une adresse gmail ou d'un nom de domaine proche.</li>
+  <li>Services Publics+, <a href="https://www.plus.transformation.gouv.fr/experiences/4190216_paiement-amendes" target="_blank" rel="noopener">réponse du service amendes.gouv.fr à un usager</a>, consultée le 08/12/2026.</li>
+  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A16378" target="_blank" rel="noopener">fiche « Escroquerie »</a>, vérifiée le 28 mai 2025, et <a href="https://www.service-public.gouv.fr/particuliers/actualites/A15295" target="_blank" rel="noopener">page sur le dépôt de plainte pour escroquerie</a>.</li>
+  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Arnaque, fraude, escroquerie »</a>, consultée le 08/12/2026.</li>
 </ul>
-
-<h2>Ce qu'il faut faire</h2>
-<ol>
-  <li><strong>Ne cliquez sur aucun lien</strong> dans le SMS ou l'email.</li>
-  <li><strong>Supprimez le message</strong>.</li>
-  <li><strong>Signalez</strong> le SMS au 33700 (gratuit) en le transférant.</li>
-  <li><strong>Signalez</strong> le site sur <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">internet-signalement.gouv.fr</a>.</li>
-  <li><strong>Si vous avez un doute</strong> sur une vraie amende : allez vous-même sur <a href="https://www.antai.gouv.fr" target="_blank" rel="noopener">antai.gouv.fr</a>, section "Consulter mon dossier", et connectez-vous avec FranceConnect.</li>
-</ol>
-
-<h2>Si vous avez déjà payé</h2>
-<ol>
-  <li><strong>Contactez votre banque immédiatement</strong> pour faire opposition sur votre carte bancaire. Changez vos codes.</li>
-  <li><strong>Déposez plainte</strong> (en ligne ou en commissariat).</li>
-  <li><strong>Surveillez vos comptes</strong> pendant les semaines qui suivent : d'autres prélèvements frauduleux peuvent arriver.</li>
-  <li><strong>Demandez un rappel de débit</strong> à votre banque si le paiement s'est fait par carte (chargeback). Sous conditions, la banque peut rembourser.</li>
-</ol>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Comment l'ANTAI a-t-elle obtenu mon numéro de téléphone ?", r: "Elle ne l'a pas. Les escrocs envoient leurs SMS en masse sur des numéros aléatoires ou issus de fuites de données. Recevoir ce SMS ne signifie pas que vous avez une vraie amende." },
-    { q: "Je viens de payer, puis-je récupérer l'argent ?", r: "C'est possible mais rarement rapide. Prévenez votre banque dans les premières heures. Pour un paiement carte, le chargeback peut aboutir dans un délai de 70 jours. Déposez plainte même si la somme est petite — elle contribue à l'enquête." },
-    { q: "Pourquoi tant de gens tombent-ils dans le piège ?", r: "L'arnaque joue sur deux ressorts : la peur d'une majoration légale, et la familiarité avec le logo officiel. Le SMS arrive souvent au moment où la personne est pressée. Le site reproduit l'habillage institutionnel pour endormir la vigilance." },
+    { q: "Quel est le site officiel pour payer une amende ?", r: "Le service amendes.gouv.fr indique que l'unique site officiel de paiement des amendes est www.amendes.gouv.fr." },
+    { q: "Où signaler un faux SMS d'amende ?", r: "Le service amendes.gouv.fr indique de transférer le message au 33700 et de signaler le site frauduleux sur internet-signalement.gouv.fr." }
   ],
   related: [
-    { url: "/arnaques-finances/", titre: "Pilier arnaques", resume: "Guide général" },
-    { url: "/arnaques-finances/sms-frauduleux/", titre: "Arnaque SMS colis", resume: "Autre variante" },
-    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'arnaque, que faire", resume: "Démarches" },
+    { url: "/arnaques-finances/", titre: "Arnaques financières", resume: "Listes noires de l'AMF" },
+    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'une escroquerie", resume: "Démarches officielles" },
+    { url: "/arnaques-finances/sms-frauduleux/", titre: "SMS frauduleux", resume: "Le 33700" }
   ],
 });
 
 const guide14 = makeArnaqueGuide({
   slug: "/arnaques-finances/cpf/",
-  title: "Arnaque CPF : démarchage téléphonique et faux organismes de formation",
-  h1: "Arnaque au CPF (Compte Personnel de Formation)",
-  h1Highlight: "CPF",
-  description: "Arnaque CPF : comment la reconnaître (démarchage téléphonique, formations fictives, vol de droits CPF), nouvelles règles depuis 2023, que faire.",
-  crumbLabel: "Arnaque CPF",
-  lead: "Depuis 2019, l'arnaque au Compte Personnel de Formation (CPF) a coûté des centaines de millions d'euros à l'État français. Des organismes frauduleux soutirent les droits CPF des salariés via un démarchage téléphonique abusif ou de fausses inscriptions. Voici où en sont les règles depuis la loi 2022-1587.",
+  title: "Démarchage CPF : ce que dit la loi du 19 décembre 2022",
+  h1: "Démarchage CPF : ce que dit la loi",
+  h1Highlight: "loi",
+  description: "Compte personnel de formation : la loi du 19 décembre 2022 interdit le démarchage des titulaires. Ce que dit le texte, avec les sources.",
+  eyebrow: "Arnaques",
+  crumbLabel: "Démarchage CPF",
+  lead: "La loi du 19 décembre 2022 vise à lutter contre la fraude au compte personnel de formation (CPF) et interdit le démarchage de ses titulaires. Cette page reprend ce qu'en disent les sources officielles.",
   contentHtml: `
-<h2>Les deux formes d'arnaque CPF</h2>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h3>1. Le démarchage trompeur</h3>
-<p>Un appel ou un SMS vous informe que vos droits CPF vont expirer, ou vous propose une formation "100% financée par le CPF" (anglais, bureautique, permis). L'organisme mobilise vos droits CPF sans que vous suiviez réellement la formation. L'État paie, l'organisme encaisse, vous perdez vos droits.</p>
+<h2>Ce que dit la loi</h2>
+<p>Selon <a href="https://www.vie-publique.fr/loi/286642-loi-fraude-cpf-compte-personnel-de-formation" target="_blank" rel="noopener">vie-publique.fr</a>, la loi visant à lutter contre la fraude au compte personnel de formation et à interdire le démarchage de ses titulaires a été promulguée le 19 décembre 2022 et publiée au Journal officiel du 20 décembre 2022. Elle a pour objectif de mieux lutter contre le démarchage abusif et la fraude dans l'utilisation du CPF.</p>
+<p>La direction des affaires juridiques du ministère de l'Économie précise que cette loi, n° 2022-1587, prohibe tout démarchage ou prospection commerciale des titulaires d'un CPF par téléphone, SMS, courrier électronique ou sur un réseau social.</p>
 
-<h3>2. Le vol d'identité CPF</h3>
-<p>Après avoir obtenu vos identifiants (numéro de sécurité sociale, coordonnées) par phishing ou démarchage, l'escroc crée un dossier à votre nom, inscrit à une formation fictive et récupère la somme. Vous pouvez ne pas vous en rendre compte avant plusieurs mois.</p>
+<h2>En cas d'escroquerie</h2>
+<p>Selon service-public.gouv.fr, une victime d'escroquerie peut déposer plainte à la police, à la gendarmerie, ou par courrier auprès du procureur ; pour certaines escroqueries, la plainte peut être déposée en ligne. Le service en ligne THESEE permet de savoir si la plainte en ligne est possible (fiche « Escroquerie », vérifiée le 28 mai 2025).</p>
+<p>Le ministère de la Justice indique le numéro d'Info Escroqueries : 0 805 805 817, appel gratuit depuis la France, du lundi au vendredi de 9 h à 18 h 30.</p>
 
-<h2>Les règles depuis 2023</h2>
-<p>La <strong>loi du 19 décembre 2022</strong> a apporté trois changements majeurs :</p>
+<h2>Sources</h2>
 <ul>
-  <li><strong>Interdiction totale du démarchage CPF</strong> par téléphone, SMS, email, réseaux sociaux. Si on vous appelle pour une formation CPF, c'est illégal, donc suspect.</li>
-  <li><strong>Reste à charge de 100 €</strong> depuis mai 2024 pour la plupart des formations financées par le CPF (hors publics spécifiques). L'organisme qui prétend un financement "à 100% CPF" sans reste à charge est hors cadre.</li>
-  <li><strong>Authentification obligatoire via FranceConnect+</strong> pour accéder à son compte MonCompteFormation. Plus difficile de voler une identité.</li>
+  <li>Vie-publique.fr, <a href="https://www.vie-publique.fr/loi/286642-loi-fraude-cpf-compte-personnel-de-formation" target="_blank" rel="noopener">« Loi du 19 décembre 2022 visant à lutter contre la fraude au compte personnel de formation »</a>.</li>
+  <li>Ministère de l'Économie, direction des affaires juridiques, <a href="https://www.economie.gouv.fr/node/3219485" target="_blank" rel="noopener">lettre du 12 janvier 2023</a>.</li>
+  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A16378" target="_blank" rel="noopener">fiche « Escroquerie »</a>, vérifiée le 28 mai 2025, et <a href="https://www.service-public.gouv.fr/particuliers/actualites/A15295" target="_blank" rel="noopener">page sur le dépôt de plainte pour escroquerie</a>.</li>
+  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Arnaque, fraude, escroquerie »</a>, consultée le 08/12/2026.</li>
 </ul>
-
-<h2>Comment reconnaître une arnaque</h2>
-<ul>
-  <li><strong>Un appel ou SMS vous propose une formation CPF</strong> : illégal depuis 2023, donc arnaque certaine.</li>
-  <li><strong>On vous propose une formation "financée 100% CPF sans reste à charge"</strong> : hors cadre légal pour la plupart des cas depuis 2024.</li>
-  <li><strong>Un intermédiaire vous demande vos identifiants CPF</strong> ou votre numéro de sécurité sociale.</li>
-  <li><strong>On vous propose un cadeau</strong> (iPhone, bon d'achat, voyage) en échange d'une inscription CPF.</li>
-  <li><strong>Un organisme inconnu vous propose un permis de conduire "à 1€ via le CPF"</strong>.</li>
-</ul>
-
-<h2>Que faire</h2>
-<ul>
-  <li><strong>Ne donnez jamais d'information par téléphone</strong>. Raccrochez.</li>
-  <li><strong>Vérifiez vous-même vos droits</strong> sur <a href="https://www.moncompteformation.gouv.fr" target="_blank" rel="noopener">moncompteformation.gouv.fr</a>, avec FranceConnect+. C'est le seul site officiel.</li>
-  <li><strong>Vérifiez l'organisme de formation</strong> dans le registre public <strong>Qualiopi</strong>.</li>
-  <li><strong>Signalez le démarchage</strong> au <strong>33700</strong> (envoi du SMS gratuit) ou sur la plateforme <strong>SignalConso</strong>.</li>
-  <li><strong>Si vos droits ont été utilisés à votre insu</strong>, contactez immédiatement la Caisse des Dépôts et déposez plainte.</li>
-</ul>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "On m'a inscrit à une formation CPF sans mon accord, que faire ?", r: "Signalez immédiatement à la Caisse des Dépôts via moncompteformation.gouv.fr. Déposez plainte. Vos droits peuvent être restaurés après enquête." },
-    { q: "Les formations en langues ou bureautique sont-elles toutes des arnaques ?", r: "Non. Elles sont massivement proposées par des organismes légitimes. L'arnaque n'est pas la formation elle-même mais le démarchage illégal ou la fausse inscription. Un organisme Qualiopi qui vous propose spontanément une formation sans que vous l'ayez contacté est toujours à vérifier." },
-    { q: "Je dois payer 100 € de reste à charge, est-ce normal ?", r: "Oui, depuis mai 2024 le reste à charge est de 100 € pour la plupart des formations CPF, sauf exonérations (demandeur d'emploi, bilan de compétences, VAE). Un organisme qui vous dit l'inverse est hors cadre." },
+    { q: "Le démarchage téléphonique pour le CPF est-il autorisé ?", r: "Non. Selon la direction des affaires juridiques du ministère de l'Économie, la loi n° 2022-1587 du 19 décembre 2022 prohibe tout démarchage ou prospection commerciale des titulaires d'un CPF par téléphone, SMS, courrier électronique ou sur un réseau social." }
   ],
   related: [
-    { url: "/arnaques-finances/", titre: "Pilier arnaques", resume: "Guide général" },
-    { url: "/arnaques-finances/sentimentale/", titre: "Arnaque sentimentale", resume: "Autre variante" },
-    { url: "/arnaques-finances/sms-frauduleux/", titre: "Arnaque SMS", resume: "Autre variante" },
+    { url: "/arnaques-finances/", titre: "Arnaques financières", resume: "Listes noires de l'AMF" },
+    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'une escroquerie", resume: "Démarches officielles" }
   ],
 });
 
 const guide15 = makeArnaqueGuide({
   slug: "/arnaques-finances/sms-frauduleux/",
-  title: "Arnaque SMS : colis, Ameli, amende, carte vitale — les pièges courants",
-  h1: "Arnaque SMS : colis, Ameli, amende, carte vitale",
-  h1Highlight: "SMS",
-  description: "Les arnaques par SMS les plus fréquentes en France : faux colis, faux Ameli, fausse amende ANTAI, fausse carte vitale. Comment les reconnaître et signaler.",
-  crumbLabel: "Arnaque SMS",
-  lead: "L'arnaque par SMS (smishing) est devenue l'arnaque numérique la plus fréquente en France. Un faux message sur un colis, votre Ameli, votre carte vitale ou une amende, suivi d'un lien piégé. Voici les variantes à connaître et les réflexes à avoir.",
+  title: "SMS frauduleux : le 33700 et les signalements officiels",
+  h1: "SMS frauduleux : le 33700 et les signalements",
+  h1Highlight: "33700",
+  description: "SMS frauduleux et hameçonnage : le dispositif 33700 et les autres moyens de signalement indiqués par la DGCCRF, l'Arcep et le ministère de l'Économie.",
+  eyebrow: "Arnaques",
+  crumbLabel: "SMS frauduleux",
+  lead: "Le dispositif 33700 permet de signaler les SMS et appels frauduleux. Cette page reprend ce qu'en disent la DGCCRF, l'Arcep et le ministère de l'Économie.",
   contentHtml: `
-<h2>Les principales variantes</h2>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h3>1. Faux colis</h3>
-<p><em>"Votre colis n'a pas pu être livré, cliquez pour reprogrammer : la-poste-livraison-colis[.]com"</em>. Le site demande vos informations personnelles et un paiement de "frais de dédouanement" ou "frais de re-livraison" de quelques euros. Vos coordonnées bancaires sont capturées.</p>
+<h2>Ce qu'est l'hameçonnage</h2>
+<p>Dans une <a href="https://www.economie.gouv.fr/particuliers/phishing-hameconnage-filoutage" target="_blank" rel="noopener">page datée du 12 septembre 2025</a>, le ministère de l'Économie définit l'hameçonnage comme une arnaque : un courriel ou un SMS suspect peut être une tentative de dérober des données personnelles.</p>
 
-<h3>2. Faux Ameli / CPAM</h3>
-<p><em>"Nouvelle attestation Vitale disponible. Mettez à jour vos informations avant [date] pour conserver vos droits : ameli-verification[.]fr"</em>. Le site récupère numéro de sécu, RIB, carte bancaire.</p>
+<h2>Le 33700</h2>
+<p>Selon l’<a href="https://www.arcep.fr/demarches-et-services/sms-appels-et-courriers-electroniques-indesirables-et-ou-frauduleux.html" target="_blank" rel="noopener">Arcep</a>, le dispositif 33700 est un système de signalement qui permet d'alerter gratuitement les opérateurs sur des SMS, MMS ou appels jugés suspects.</p>
+<p>La <a href="https://www.economie.gouv.fr/dgccrf/sms-et-appels-indesirables-le-33-700-facilite-le-signalement-des-numeros-frauduleux" target="_blank" rel="noopener">DGCCRF</a> indique qu'un spam reçu par SMS peut être transféré, sans commentaire, au numéro 33 700, ou signalé sur le site www.33700.fr. Elle précise que le 33 700 ne concerne que les appels frauduleux, et non le démarchage.</p>
 
-<h3>3. Fausse amende ANTAI</h3>
-<p>Voir le guide dédié <a href="/arnaques-finances/antai-fausse-amende/">Arnaque ANTAI</a>.</p>
-
-<h3>4. Fausse carte vitale</h3>
-<p><em>"Votre nouvelle carte Vitale est prête, renseignez votre adresse pour la recevoir : carte-vitale-gouv[.]fr"</em>. Même mécanisme : récupération d'informations personnelles + frais de "traitement" prélevés.</p>
-
-<h3>5. Faux impôts</h3>
-<p><em>"Remboursement en attente de 384€. Confirmez vos coordonnées : impots-remboursement[.]fr"</em>. L'ADMINISTRATION fiscale ne demande jamais une confirmation par SMS.</p>
-
-<h3>6. Faux appels bancaires (vishing + smishing)</h3>
-<p>Un SMS vous prévient d'une opération suspecte, puis vous êtes rappelé par un "conseiller" qui vous demande de valider des opérations réelles dépouillant votre compte.</p>
-
-<h2>Comment reconnaître</h2>
+<h2>Les autres signalements</h2>
+<p>Le ministère de l'Économie indique, selon le cas :</p>
 <ul>
-  <li><strong>URL douteuse</strong> : l'URL officielle est courte (laposte.fr, ameli.fr, antai.gouv.fr, impots.gouv.fr). Toute URL avec un tiret, un suffixe inhabituel ou un domaine .com/.info/.fr suspect est un indicateur fort.</li>
-  <li><strong>Urgence imposée</strong> : "sous 24h", "dernière chance", "sinon vos droits sont perdus".</li>
-  <li><strong>Demande de paiement d'une petite somme</strong> (2€, 3€, 5€) : un prétexte pour capturer la carte bancaire.</li>
-  <li><strong>Fautes de français</strong>, formulations bizarres.</li>
-  <li><strong>Expéditeur inconnu ou numéro court étranger</strong>.</li>
+  <li>pour un courriel suspect : signal-spam.fr ;</li>
+  <li>pour un site internet suspect : la plateforme « Phishing Initiative » ;</li>
+  <li>pour un SMS suspect : le 33700.</li>
 </ul>
 
-<h2>Que faire</h2>
-<ol>
-  <li><strong>Ne cliquez pas</strong>. Supprimez.</li>
-  <li><strong>Transférez le SMS au 33700</strong> (gratuit). Si on vous demande le numéro de l'expéditeur, envoyez-le aussi.</li>
-  <li><strong>Signalez</strong> sur <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">internet-signalement.gouv.fr</a>.</li>
-  <li><strong>Si vous avez un doute</strong> sur un vrai message, allez vous-même sur le site officiel (jamais via le lien du SMS).</li>
-</ol>
+<h2>En cas d'escroquerie</h2>
+<p>Selon service-public.gouv.fr, une victime d'escroquerie peut déposer plainte à la police, à la gendarmerie, ou par courrier auprès du procureur ; pour certaines escroqueries, la plainte peut être déposée en ligne. Le service en ligne THESEE permet de savoir si la plainte en ligne est possible (fiche « Escroquerie », vérifiée le 28 mai 2025).</p>
+<p>Le ministère de la Justice indique le numéro d'Info Escroqueries : 0 805 805 817, appel gratuit depuis la France, du lundi au vendredi de 9 h à 18 h 30.</p>
 
-<h2>Si vous avez déjà cliqué et saisi des informations</h2>
-<ol>
-  <li><strong>Faites opposition</strong> sur votre carte bancaire immédiatement.</li>
-  <li><strong>Changez vos mots de passe</strong> si vous les avez saisis sur le faux site.</li>
-  <li><strong>Déposez plainte</strong>.</li>
-  <li><strong>Surveillez vos comptes</strong> pendant plusieurs semaines.</li>
-</ol>
+<h2>Sources</h2>
+<ul>
+  <li>Ministère de l'Économie, <a href="https://www.economie.gouv.fr/particuliers/phishing-hameconnage-filoutage" target="_blank" rel="noopener">page « Phishing (hameçonnage ou filoutage) »</a>, datée du 12 septembre 2025.</li>
+  <li>DGCCRF, <a href="https://www.economie.gouv.fr/dgccrf/sms-et-appels-indesirables-le-33-700-facilite-le-signalement-des-numeros-frauduleux" target="_blank" rel="noopener">« SMS et appels indésirables : le 33 700 facilite le signalement des numéros frauduleux »</a>, 7 mai 2024.</li>
+  <li>Arcep, <a href="https://www.arcep.fr/demarches-et-services/sms-appels-et-courriers-electroniques-indesirables-et-ou-frauduleux.html" target="_blank" rel="noopener">fiche pratique sur les SMS, appels et courriers électroniques indésirables ou frauduleux</a>.</li>
+  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A16378" target="_blank" rel="noopener">fiche « Escroquerie »</a>, vérifiée le 28 mai 2025, et <a href="https://www.service-public.gouv.fr/particuliers/actualites/A15295" target="_blank" rel="noopener">page sur le dépôt de plainte pour escroquerie</a>.</li>
+  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Arnaque, fraude, escroquerie »</a>, consultée le 08/12/2026.</li>
+</ul>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Pourquoi tant de SMS frauduleux ces dernières années ?", r: "Le smishing est bon marché à envoyer (quelques centimes par SMS) et rapporte vite : il suffit que 1 personne sur 10 000 cliquer et paie pour que l'opération soit rentable. Les escrocs opèrent souvent depuis l'étranger avec des numéros virtuels." },
-    { q: "Mon numéro a-t-il fuité quelque part ?", r: "Probablement, mais souvent sans lien avec votre comportement. Les bases de numéros sont vendues sur le dark web après des fuites de données massives (grandes entreprises, assureurs, opérateurs). Changer de numéro ne règle pas le problème à long terme." },
-    { q: "Le 33700 est-il efficace ?", r: "Oui, à condition que beaucoup de personnes signalent le même numéro. Les opérateurs identifient les numéros utilisés pour du smishing et les bloquent. Signaler reste utile même si vous n'avez pas cliqué." },
+    { q: "Comment signaler un SMS frauduleux ?", r: "La DGCCRF indique qu'un spam reçu par SMS peut être transféré, sans commentaire, au numéro 33 700, ou signalé sur le site www.33700.fr." },
+    { q: "Le 33700 sert-il aussi contre le démarchage ?", r: "Non. La DGCCRF précise que le 33 700 ne concerne que les appels frauduleux, et non le démarchage." }
   ],
   related: [
-    { url: "/arnaques-finances/antai-fausse-amende/", titre: "Arnaque ANTAI", resume: "Variante spécifique" },
-    { url: "/arnaques-finances/", titre: "Pilier arnaques", resume: "Guide général" },
-    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'arnaque", resume: "Démarches" },
+    { url: "/arnaques-finances/", titre: "Arnaques financières", resume: "Listes noires de l'AMF" },
+    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'une escroquerie", resume: "Démarches officielles" }
   ],
 });
 
 const guide16 = makeArnaqueGuide({
   slug: "/arnaques-finances/faux-conseiller-bancaire/",
-  title: "Arnaque au faux conseiller bancaire : spoofing et manipulation",
-  h1: "Arnaque au faux conseiller bancaire",
-  h1Highlight: "faux conseiller",
-  description: "Arnaque au faux conseiller bancaire : spoofing du numéro, prétexte d'opération suspecte, manipulation pour transférer vos fonds sur un \"compte sécurisé\". Que faire.",
+  title: "Fraude au faux conseiller bancaire : la définition officielle",
+  h1: "Faux conseiller bancaire : la définition officielle",
+  h1Highlight: "officielle",
+  description: "Fraude au faux conseiller bancaire : la définition donnée par Cybermalveillance.gouv.fr et le ministère de l'Économie, et les démarches officielles.",
+  eyebrow: "Arnaques",
   crumbLabel: "Faux conseiller bancaire",
-  lead: "L'arnaque au faux conseiller bancaire est l'une des plus dommageables en France : pertes moyennes autour de 15 000 € par victime, jusqu'à plusieurs centaines de milliers d'euros dans les cas graves. L'escroc se fait passer pour votre banque et manipule avec un sang-froid remarquable.",
+  lead: "Cybermalveillance.gouv.fr et le ministère de l'Économie décrivent la fraude au faux conseiller bancaire. Cette page reprend leurs définitions et les démarches indiquées par les services de l'État.",
   contentHtml: `
-<h2>Le mécanisme</h2>
-<ol>
-  <li><strong>Préparation</strong> : l'escroc dispose de vos données (nom, banque, parfois numéros de compte) obtenues par une fuite ou un précédent phishing.</li>
-  <li><strong>Mise en scène</strong> : vous recevez un SMS ou un email alarmant ("opération suspecte sur votre compte"). Peu après, votre téléphone sonne. Le numéro affiché est celui de votre banque (spoofing : la technique falsifie l'identifiant d'appelant).</li>
-  <li><strong>Persuasion</strong> : le "conseiller" vous explique calmement qu'une opération frauduleuse est en cours et qu'il faut la bloquer avec vous. Il connaît votre nom, votre banque, des détails vraisemblables.</li>
-  <li><strong>Action</strong> : il vous demande de valider des opérations sur votre application bancaire — soi-disant pour "annuler" les mouvements suspects. En réalité, vous validez des virements vers des comptes qu'il contrôle, ou l'ajout de bénéficiaires frauduleux.</li>
-  <li><strong>Pression temporelle</strong> : "ne raccrochez pas, c'est urgent", "ne contactez personne, l'enquête est en cours".</li>
-</ol>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h2>Ce qui doit vous alerter immédiatement</h2>
+<h2>La définition officielle</h2>
+<p>Selon la <a href="https://www.Cybermalveillance.gouv.fr/medias/2023/01/240208_FicheReflexe_FraudeFauxConseillerBancaire.pdf" target="_blank" rel="noopener">fiche réflexe de Cybermalveillance.gouv.fr</a>, la fraude au faux conseiller bancaire est une forme d'escroquerie dans laquelle l'escroc contacte la victime en prétendant être un agent du service anti-fraude de sa banque, dont il usurpe parfois le numéro, pour lui faire valider des opérations frauduleuses sur ses comptes bancaires.</p>
+<p>Le <a href="https://www.economie.gouv.fr/particuliers/operations-bancaires-distance-protection-securite-risque-fraude-piratage-donnees" target="_blank" rel="noopener">ministère de l'Économie</a> précise que le numéro affiché peut ressembler à celui de l'agence ou du service client.</p>
+
+<h2>En cas d'escroquerie</h2>
+<p>Selon service-public.gouv.fr, une victime d'escroquerie peut déposer plainte à la police, à la gendarmerie, ou par courrier auprès du procureur ; pour certaines escroqueries, la plainte peut être déposée en ligne. Le service en ligne THESEE permet de savoir si la plainte en ligne est possible (fiche « Escroquerie », vérifiée le 28 mai 2025).</p>
+<p>Le ministère de la Justice indique le numéro d'Info Escroqueries : 0 805 805 817, appel gratuit depuis la France, du lundi au vendredi de 9 h à 18 h 30.</p>
+
+<h2>Sources</h2>
 <ul>
-  <li><strong>Le conseiller vous demande de valider une opération</strong> via votre application sécurisée ou de communiquer un code reçu par SMS.</li>
-  <li><strong>On vous demande vos codes d'accès</strong> (jamais un vrai conseiller ne le fait).</li>
-  <li><strong>On vous demande de virer de l'argent vers un "compte sécurisé"</strong> ou un "compte tampon". Ce compte n'existe pas dans les banques : les vraies banques ne font pas transiter de l'argent pour "le mettre à l'abri".</li>
-  <li><strong>Pression extrême</strong> à ne raccrocher sous aucun prétexte, à ne pas contacter la famille, un avocat, la police.</li>
-  <li><strong>Discours anormalement calme</strong> et professionnel, mais insistant.</li>
+  <li>Cybermalveillance.gouv.fr, <a href="https://www.Cybermalveillance.gouv.fr/medias/2023/01/240208_FicheReflexe_FraudeFauxConseillerBancaire.pdf" target="_blank" rel="noopener">fiche réflexe « Fraude au faux conseiller bancaire »</a> (PDF).</li>
+  <li>Ministère de l'Économie, <a href="https://www.economie.gouv.fr/particuliers/operations-bancaires-distance-protection-securite-risque-fraude-piratage-donnees" target="_blank" rel="noopener">page sur la sécurité des opérations bancaires à distance</a>.</li>
+  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A16378" target="_blank" rel="noopener">fiche « Escroquerie »</a>, vérifiée le 28 mai 2025, et <a href="https://www.service-public.gouv.fr/particuliers/actualites/A15295" target="_blank" rel="noopener">page sur le dépôt de plainte pour escroquerie</a>.</li>
+  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Arnaque, fraude, escroquerie »</a>, consultée le 08/12/2026.</li>
 </ul>
-
-<h2>La bonne réaction</h2>
-<ol>
-  <li><strong>Raccrochez</strong>. Dites simplement "je vais vous rappeler" et coupez.</li>
-  <li><strong>Appelez vous-même votre banque</strong> via le numéro imprimé au dos de votre carte bancaire. Ne rappelez pas le numéro qui vient de vous appeler.</li>
-  <li><strong>Vérifiez</strong> avec le vrai conseiller. Dans 99% des cas, aucun incident n'est en cours.</li>
-</ol>
-
-<h2>Si vous avez déjà validé une opération</h2>
-<ol>
-  <li><strong>Contactez immédiatement votre banque</strong> par téléphone et par email, avec preuve. Demandez l'annulation urgente des virements.</li>
-  <li><strong>Déposez plainte</strong> le jour même. Un délai rapide aide pour une éventuelle procédure de retour des fonds.</li>
-  <li><strong>Le droit au remboursement bancaire</strong> : si vous avez été victime d'une fraude dont la cause est un détournement de vos codes (spoofing), votre banque doit en principe vous rembourser. Depuis 2024, les banques ont une obligation renforcée sur ce point. Si votre banque refuse, saisissez le <strong>Médiateur de l'ACPR</strong>.</li>
-  <li><strong>Changez tous vos mots de passe bancaires</strong>, demandez une nouvelle carte, activez l'authentification forte sur tous vos comptes.</li>
-</ol>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Comment le voleur connaît-il mon nom et ma banque ?", r: "Souvent par une fuite de données antérieure (banque, assureur, grande enseigne). Cela ne signifie pas que votre banque est complice : c'est une donnée volée ailleurs et achetée sur des marchés illégaux." },
-    { q: "Ma banque doit-elle me rembourser ?", r: "Oui dans la plupart des cas de spoofing suivi de fraude non autorisée, en vertu de l'article L.133-18 du Code monétaire et financier et de la directive DSP2. Si votre banque refuse ou tarde, saisissez le Médiateur de l'ACPR, gratuit et compétent." },
-    { q: "Que faire si la banque prétend que \"j'ai validé l'opération\" ?", r: "C'est précisément le mécanisme de l'arnaque : la validation a été faite mais obtenue par tromperie. Ce n'est pas de la négligence si vous avez été manipulé par un spoofing crédible. Insistez, saisissez le médiateur, consultez une association de consommateurs." },
+    { q: "Qu'est-ce que la fraude au faux conseiller bancaire ?", r: "Selon Cybermalveillance.gouv.fr, c'est une forme d'escroquerie dans laquelle l'escroc contacte la victime en prétendant être un agent du service anti-fraude de sa banque, pour lui faire valider des opérations frauduleuses sur ses comptes." }
   ],
   related: [
-    { url: "/arnaques-finances/", titre: "Pilier arnaques", resume: "Guide général" },
-    { url: "/arnaques-finances/sms-frauduleux/", titre: "Arnaque SMS", resume: "Phase initiale" },
-    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'arnaque", resume: "Démarches" },
+    { url: "/arnaques-finances/", titre: "Arnaques financières", resume: "Listes noires de l'AMF" },
+    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'une escroquerie", resume: "Démarches officielles" }
   ],
 });
 
 const guide17 = makeArnaqueGuide({
   slug: "/arnaques-finances/victime-que-faire/",
-  title: "J'ai été victime d'une arnaque financière : les démarches urgentes",
-  h1: "Victime d'une arnaque : les démarches",
-  h1Highlight: "démarches",
-  description: "Victime d'une arnaque financière : les 8 démarches à faire dans les 72 premières heures pour maximiser les chances de récupérer les fonds et sanctionner l'escroc.",
-  crumbLabel: "Victime : que faire",
-  lead: "Vous venez de réaliser que vous avez été victime d'une arnaque financière. La rapidité des premières démarches conditionne fortement vos chances de récupérer tout ou partie de l'argent. Voici la marche à suivre.",
+  title: "Victime d'une escroquerie : les démarches indiquées par l'État",
+  h1: "Victime d'une escroquerie : les démarches officielles",
+  h1Highlight: "officielles",
+  description: "Victime d'une escroquerie : plainte, plainte en ligne THESEE, signalement Pharos et Info Escroqueries, d'après service-public.gouv.fr et le ministère de la Justice.",
+  eyebrow: "Arnaques",
+  crumbLabel: "Victime d'une escroquerie",
+  lead: "Service-public.gouv.fr et le ministère de la Justice indiquent les démarches ouvertes à une victime d'escroquerie. Cette page les reprend, datées et attribuées.",
   contentHtml: `
-<h2>Les 72 premières heures sont cruciales</h2>
-<p>Les procédures bancaires de recouvrement sont rapides mais fenêtrées. Un virement SEPA peut parfois être bloqué s'il n'est pas encore exécuté. Un paiement carte peut faire l'objet d'un rappel de débit (chargeback) dans un délai court.</p>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h2>Étape 1 : opposition et sécurisation</h2>
+<h2>Porter plainte</h2>
+<p>Selon service-public.gouv.fr, une victime d'escroquerie peut déposer plainte à la police, à la gendarmerie, ou par courrier auprès du procureur ; pour certaines escroqueries, la plainte peut être déposée en ligne. Le service en ligne THESEE permet de savoir si la plainte en ligne est possible (fiche « Escroquerie », vérifiée le 28 mai 2025). La même fiche précise que la plainte effectuée sur THESEE est transmise à la Police nationale pour traitement.</p>
+
+<h2>Signaler</h2>
+<p>Le <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">ministère de la Justice</a> indique qu'une personne victime ou témoin d'une infraction sur internet peut faire un signalement sur <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">Pharos</a>.</p>
+
+<h2>Être renseigné</h2>
+<p>Le ministère de la Justice indique le numéro d'Info Escroqueries : 0 805 805 817, appel gratuit depuis la France, du lundi au vendredi de 9 h à 18 h 30.</p>
+
+<h2>Sources</h2>
 <ul>
-  <li><strong>Carte bancaire</strong> : opposition immédiate via votre application bancaire, ou le numéro d'opposition imprimé au dos de la carte (24/7).</li>
-  <li><strong>Virement SEPA</strong> : contactez votre banque, demandez le gel si le virement n'est pas encore exécuté.</li>
-  <li><strong>Codes d'accès</strong> : changez tous vos mots de passe (banque, impôts, Ameli, messagerie). Activez l'authentification forte partout.</li>
+  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A16378" target="_blank" rel="noopener">fiche « Escroquerie »</a>, vérifiée le 28 mai 2025, et <a href="https://www.service-public.gouv.fr/particuliers/actualites/A15295" target="_blank" rel="noopener">page sur le dépôt de plainte pour escroquerie</a>.</li>
+  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Arnaque, fraude, escroquerie »</a>, consultée le 08/12/2026.</li>
 </ul>
-
-<h2>Étape 2 : déposer plainte</h2>
-<ul>
-  <li>Allez au commissariat ou en gendarmerie avec toutes les preuves (échanges, captures d'écran, relevés, preuves de virement).</li>
-  <li>Ou utilisez <a href="https://www.pre-plainte-en-ligne.gouv.fr" target="_blank" rel="noopener">pre-plainte-en-ligne.gouv.fr</a> pour préparer le dossier à l'avance.</li>
-  <li>Un récépissé de plainte vous est remis : conservez-le, vous en aurez besoin pour la banque et votre assurance.</li>
-</ul>
-
-<h2>Étape 3 : signaler à l'autorité compétente</h2>
-<ul>
-  <li><strong>Arnaque à l'investissement</strong> (faux livret, crypto, Forex, placement atypique) : signalez à l'<strong>AMF</strong> (Épargne Info Service : 01 53 45 62 00).</li>
-  <li><strong>Arnaque bancaire / crédit</strong> : signalez à l'<strong>ACPR</strong>.</li>
-  <li><strong>Arnaque à la consommation</strong> (faux site, SMS, démarchage) : <a href="https://signal.conso.gouv.fr" target="_blank" rel="noopener">signal.conso.gouv.fr</a>.</li>
-  <li><strong>Contenu internet illicite</strong> : <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">internet-signalement.gouv.fr</a>.</li>
-  <li><strong>Démarchage téléphonique</strong> : <strong>33700</strong> ou Bloctel.</li>
-</ul>
-
-<h2>Étape 4 : écrire à votre banque en recommandé</h2>
-<p>Au-delà du contact téléphonique, envoyez un courrier recommandé avec accusé de réception. Rappelez les faits, joignez le récépissé de plainte, demandez explicitement le remboursement.</p>
-<p>Depuis la DSP2 et le Code monétaire et financier, la banque doit vous rembourser les opérations non autorisées sauf négligence grave de votre part. Un spoofing crédible n'est pas une négligence grave.</p>
-
-<h2>Étape 5 : saisir le médiateur si la banque refuse</h2>
-<ul>
-  <li><strong>Médiateur bancaire</strong> interne à votre banque (coordonnées sur votre convention de compte).</li>
-  <li><strong>Médiateur de l'ACPR</strong> si celui de la banque ne répond pas ou refuse.</li>
-  <li><strong>Médiateur national de la consommation</strong>.</li>
-</ul>
-<p>La médiation est gratuite. L'avis du médiateur n'est pas contraignant mais influence fortement la décision.</p>
-
-<h2>Étape 6 : protéger votre identité</h2>
-<p>Si l'escroc a obtenu votre numéro de sécurité sociale, votre pièce d'identité ou des documents personnels :</p>
-<ul>
-  <li>Signalez un vol d'identité à la gendarmerie.</li>
-  <li>Alertez votre Caisse d'Assurance Maladie, votre employeur, votre banque.</li>
-  <li>Surveillez les ouvertures de compte à votre nom (demandez un extrait du FICOBA auprès du fisc).</li>
-</ul>
-
-<h2>Étape 7 : attention aux "récupérateurs de fonds"</h2>
-<p>Dans les semaines qui suivent, vous pourriez être démarché par un "cabinet de récupération de fonds" ou un "avocat" qui promet de récupérer l'argent moyennant une avance. <strong>C'est une deuxième arnaque qui cible les victimes</strong>. Aucun professionnel sérieux ne demande d'avance. Si vous voulez vous faire assister, prenez conseil auprès d'une association reconnue (France Victimes au 116 006, UFC-Que Choisir, Fédération Française des Usagers de la Banque).</p>
-
-<h2>Étape 8 : soutien psychologique</h2>
-<p>Le choc financier et moral est réel. France Victimes (116 006) offre un soutien gratuit. Parlez-en à votre entourage, votre médecin, un psychologue. La honte est une réaction normale mais ne doit pas vous isoler.</p>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Dans quel délai dois-je agir ?", r: "Le plus vite possible. L'opposition bancaire doit être faite dans les heures qui suivent. La plainte doit être déposée dans les 48-72 heures idéalement. Pour les paiements par carte, la contestation peut être faite jusqu'à 70 jours après le débit." },
-    { q: "Ma banque refuse de me rembourser, est-ce normal ?", r: "Non. En cas d'opération non autorisée (spoofing, fraude), la banque doit rembourser sauf négligence grave prouvée. Si elle refuse, saisissez systématiquement le médiateur. 60 % des médiations aboutissent favorablement à la victime." },
-    { q: "Vais-je récupérer l'argent ?", r: "Dans les cas de fraude bancaire (faux conseiller, spoofing), les chances sont réelles. Dans les cas d'arnaque à l'investissement (crypto, forex) où vous avez volontairement transféré l'argent, le recouvrement est très rare mais pas impossible via la justice internationale, sur le long terme." },
+    { q: "Où porter plainte pour une escroquerie ?", r: "Selon service-public.gouv.fr, à la police, à la gendarmerie, ou par courrier auprès du procureur. Pour certaines escroqueries commises en ligne, la plainte peut être déposée en ligne sur le service THESEE." },
+    { q: "Quel est le numéro d'Info Escroqueries ?", r: "Le ministère de la Justice indique le 0 805 805 817, appel gratuit depuis la France, du lundi au vendredi de 9 h à 18 h 30." }
   ],
   related: [
-    { url: "/arnaques-finances/", titre: "Pilier arnaques", resume: "Guide général" },
-    { url: "/arnaques-finances/faux-conseiller-bancaire/", titre: "Faux conseiller bancaire", resume: "Cas spécifique" },
-    { url: "/arnaques-finances/sentimentale/", titre: "Arnaque sentimentale", resume: "Cas spécifique" },
+    { url: "/arnaques-finances/", titre: "Arnaques financières", resume: "Listes noires de l'AMF" }
   ],
 });
 
 const guide18 = makeArnaqueGuide({
   slug: "/arnaques-finances/crypto/",
-  title: "Arnaque crypto : plateforme bidon, pig-butchering, faux trading",
-  h1: "Arnaque crypto : les pièges courants",
-  h1Highlight: "crypto",
-  description: "Arnaques aux cryptomonnaies : faux brokers, pig-butchering, faux rug pull, faux experts. Comment reconnaître et vérifier via la liste noire AMF.",
-  crumbLabel: "Arnaque crypto",
-  lead: "L'arnaque aux cryptomonnaies représente aujourd'hui les plus grosses pertes financières individuelles signalées à l'AMF en France : parfois des centaines de milliers d'euros par victime. Voici les mécanismes les plus répandus et comment les éviter.",
+  title: "Crypto-actifs : liste noire et liste blanche de l'AMF",
+  h1: "Crypto-actifs : liste noire et liste blanche de l'AMF",
+  h1Highlight: "AMF",
+  description: "Crypto-actifs : la liste noire des sites non autorisés et la liste blanche des prestataires, d'après les publications de l'Autorité des marchés financiers.",
+  eyebrow: "Arnaques",
+  crumbLabel: "Crypto-actifs",
+  lead: "L'Autorité des marchés financiers (AMF) publie une liste noire de sites non autorisés à proposer des crypto-actifs et une liste blanche de prestataires autorisés. Cette page reprend ce qu'en disent ses publications.",
   contentHtml: `
-<h2>Les quatre arnaques crypto les plus fréquentes</h2>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h3>1. Faux broker ou fausse plateforme de trading</h3>
-<p>Un site d'apparence professionnelle promet des rendements rapides et élevés en Bitcoin, Ethereum ou altcoin. Les gains sont fictifs (un faux tableau de bord montre votre portefeuille qui grossit). Au retrait, des "frais de déblocage" vous sont demandés. Ils ne débloquent rien. Finalement le contact disparaît.</p>
+<h2>La liste noire</h2>
+<p>L'AMF publie la liste des sites internet proposant illégalement en France des crypto-actifs ou des services sur crypto-actifs. Elle est accessible depuis sa page <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">« Listes noires et mises en garde »</a>.</p>
+<p>L'AMF avertit que ses listes noires ne sont pas exhaustives : un établissement ou une plateforme qui n'y figure pas n'est pas nécessairement fiable pour autant.</p>
 
-<h3>2. Pig-butchering (variante crypto de l'arnaque sentimentale)</h3>
-<p>Une relation en ligne (Tinder, Bumble, WhatsApp) débouche progressivement sur un "conseil d'investissement" en crypto via une plateforme recommandée par la personne. L'arnaqueur vous accompagne, les premiers "gains" sont retirables pour vous rassurer, puis des versements de plus en plus importants sont encouragés. À la fin, la plateforme est inaccessible et la "relation" disparaît.</p>
+<h2>La liste blanche</h2>
+<p>Selon l'AMF, pour proposer en France des services sur crypto-actifs, un intermédiaire doit disposer du statut de prestataire de services sur actifs numériques (PSAN) ou de prestataire de services sur crypto-actifs (PSCA). La <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-blanches" target="_blank" rel="noopener">liste blanche</a> recensant ces professionnels est publiée sur son site.</p>
+<p>L'AMF indique que le régime des PSAN est remplacé, depuis le 30 décembre 2024, par un régime européen qui a créé le statut de PSCA, avec une période de transition pour les PSAN enregistrés ou agréés.</p>
 
-<h3>3. Faux expert crypto sur les réseaux sociaux</h3>
-<p>Un influenceur ou un faux "trader" sur TikTok, Instagram, YouTube promeut un token obscur ou invite à rejoindre un groupe Telegram payant. Dans la plupart des cas, il s'agit soit d'un pump-and-dump (le token est manipulé, l'influenceur vend quand les abonnés achètent), soit d'un faux broker promu contre commission.</p>
-
-<h3>4. Rug pull et faux memecoin</h3>
-<p>Un token viral est créé, les créateurs communiquent intensément pour attirer les acheteurs, puis retirent brutalement toute la liquidité du pool et disparaissent. Le token devient invendable et vaut zéro.</p>
-
-<h2>Comment vérifier avant d'investir</h2>
+<h2>Sources</h2>
 <ul>
-  <li><strong>Vérifiez la plateforme sur la liste noire AMF</strong> : <a href="https://www.amf-france.org/" target="_blank" rel="noopener">amf-france.org</a>, section Listes noires. La section dédiée aux cryptoactifs s'enrichit chaque mois.</li>
-  <li><strong>Vérifiez que l'acteur est enregistré PSAN</strong> (Prestataire de Services sur Actifs Numériques) en France, via la liste positive de l'AMF.</li>
-  <li><strong>Méfiez-vous de tout rendement garanti</strong> en crypto : la volatilité rend impossible une promesse de rendement.</li>
-  <li><strong>Méfiez-vous des "coachs" qui vous guident vers une plateforme spécifique</strong> : le coach gagne à vous faire verser.</li>
+  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">Listes noires et mises en garde</a>, page consultée le 08/12/2026.</li>
+  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-blanches" target="_blank" rel="noopener">Listes blanches</a>.</li>
+  <li>AMF, <a href="https://www.amf-france.org/fr/actualites-publications/actualites/lamf-alerte-les-epargnants-sur-limportance-de-consulter-la-liste-blanche-des-prestataires-de" target="_blank" rel="noopener">« L'AMF alerte les épargnants sur l'importance de consulter la liste blanche des PSAN »</a>.</li>
 </ul>
-
-<h2>Que faire si vous êtes victime</h2>
-<p>Voir le guide détaillé <a href="/arnaques-finances/victime-que-faire/">Victime d'arnaque : les démarches</a>. Spécifiquement pour la crypto :</p>
-<ul>
-  <li><strong>Le traçage est possible</strong> pour les transactions sur blockchain publique (Bitcoin, Ethereum), mais long et coûteux. Les enquêteurs spécialisés existent (gendarmerie C3N).</li>
-  <li><strong>Déposez plainte avec le maximum de preuves</strong> : historique des transactions, adresses de wallet concernées, échanges avec l'escroc.</li>
-  <li><strong>Signalez à l'AMF</strong> et sur <a href="https://signal.conso.gouv.fr" target="_blank" rel="noopener">signal.conso.gouv.fr</a>.</li>
-  <li><strong>Attention aux faux récupérateurs</strong> qui prétendent retracer vos bitcoins contre avance : deuxième arnaque.</li>
-</ul>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Le bitcoin est-il une arnaque ?", r: "Non. Le bitcoin est un actif numérique volatile mais parfaitement légal. L'arnaque n'est pas la cryptomonnaie, mais la manière dont certains acteurs manipulent les épargnants pour qu'ils achètent via eux ou via de fausses plateformes." },
-    { q: "Comment récupérer des cryptomonnaies perdues ?", r: "Techniquement, c'est très difficile. Si les fonds ont transité par une plateforme d'échange régulée, celle-ci peut parfois geler et restituer après décision de justice. Sinon, le dépôt de plainte reste utile mais le recouvrement est rare." },
-    { q: "Quelles plateformes crypto sont sûres en France ?", r: "Les Prestataires de Services sur Actifs Numériques (PSAN) enregistrés auprès de l'AMF. La liste positive est publique sur amf-france.org. Un acteur enregistré PSAN n'est pas une garantie de sécurité ou de gain, mais c'est le minimum réglementaire." },
+    { q: "Une plateforme absente de la liste noire de l'AMF est-elle fiable ?", r: "Pas nécessairement. L'AMF avertit que ses listes noires ne sont pas exhaustives et qu'une plateforme qui n'y figure pas n'est pas nécessairement fiable pour autant." },
+    { q: "Comment savoir si un prestataire crypto est autorisé en France ?", r: "L'AMF publie une liste blanche des prestataires de services sur actifs numériques (PSAN) et des prestataires de services sur crypto-actifs (PSCA) autorisés." }
   ],
   related: [
-    { url: "/arnaques-finances/", titre: "Pilier arnaques", resume: "Guide général" },
-    { url: "/arnaques-finances/sentimentale/", titre: "Arnaque sentimentale", resume: "Variante pig-butchering" },
-    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'arnaque", resume: "Démarches" },
+    { url: "/arnaques-finances/", titre: "Arnaques financières", resume: "Listes noires de l'AMF" },
+    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'une escroquerie", resume: "Démarches officielles" }
   ],
 });
 
 const guide19 = makeArnaqueGuide({
   slug: "/arnaques-finances/verifier-societe-autorisee/",
-  title: "Vérifier qu'une société financière est autorisée avant de placer",
-  h1: "Vérifier qu'une société financière est autorisée",
-  h1Highlight: "autorisée",
-  description: "Comment vérifier qu'une société qui vous propose un placement, un crédit ou de l'assurance est autorisée à exercer en France : REGAFI, GECO, ORIAS.",
-  crumbLabel: "Vérifier une société autorisée",
-  lead: "Avant de confier le moindre euro à une société financière démarchée (placement, crédit, assurance, courtier), vérifiez qu'elle est autorisée à exercer en France. Trois registres publics permettent de le faire gratuitement en moins d'une minute.",
+  title: "Vérifier qu'une société financière est autorisée : Regafi et Orias",
+  h1: "Vérifier une société financière : Regafi et Orias",
+  h1Highlight: "Regafi et Orias",
+  description: "Vérifier qu'une société financière est autorisée en France : les registres Regafi et Orias et les listes noires, d'après l'Autorité des marchés financiers.",
+  eyebrow: "Arnaques",
+  crumbLabel: "Vérifier une autorisation",
+  lead: "L'Autorité des marchés financiers (AMF) indique où vérifier qu'un intermédiaire financier est autorisé à exercer en France. Cette page reprend ses indications.",
   contentHtml: `
-<h2>Les trois registres à utiliser</h2>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h3>REGAFI (ACPR) — banques, sociétés de crédit, assurances</h3>
-<p><strong>Qui</strong> : banques, sociétés de crédit, établissements de paiement, assureurs.<br>
-<strong>Accès</strong> : <a href="https://acpr.banque-france.fr/" target="_blank" rel="noopener">acpr.banque-france.fr</a>, section "REGAFI".<br>
-<strong>Comment vérifier</strong> : entrez le nom de la société. Si elle y apparaît, elle est autorisée. Vérifiez aussi l'adresse et le dirigeant indiqués, qui doivent correspondre à ce que vous a dit le démarcheur.</p>
-
-<h3>GECO (AMF) — gestion d'actifs, fonds, conseils en investissement</h3>
-<p><strong>Qui</strong> : sociétés de gestion, fonds d'investissement, conseillers en investissements financiers (CIF), PSAN (prestataires crypto).<br>
-<strong>Accès</strong> : <a href="https://www.amf-france.org/" target="_blank" rel="noopener">amf-france.org</a>, section "Protéger son épargne".<br>
-<strong>Comment vérifier</strong> : saisissez le nom. L'AMF indique si la société est agréée, enregistrée, ou absente.</p>
-
-<h3>ORIAS — intermédiaires en assurance et finances</h3>
-<p><strong>Qui</strong> : courtiers en assurance, courtiers en crédit, courtiers en opérations de banque, intermédiaires en financement participatif.<br>
-<strong>Accès</strong> : <a href="https://www.orias.fr" target="_blank" rel="noopener">orias.fr</a>.<br>
-<strong>Comment vérifier</strong> : le courtier doit figurer dans l'ORIAS avec le numéro qui lui est attribué. Toute société qui se présente comme courtier sans numéro ORIAS exerce illégalement.</p>
-
-<h2>Signaux complémentaires à vérifier</h2>
+<h2>Les deux registres indiqués par l'AMF</h2>
+<p>La <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/faire-les-verifications" target="_blank" rel="noopener">page « Vérifier une autorisation » de l'AMF</a> renvoie vers :</p>
 <ul>
-  <li><strong>Immatriculation INSEE</strong> : vérifiez sur <a href="https://annuaire-entreprises.data.gouv.fr" target="_blank" rel="noopener">annuaire-entreprises.data.gouv.fr</a> que la société existe légalement, avec son SIREN, sa date de création, sa forme juridique. Attention : avoir un SIREN ne suffit pas pour exercer une activité financière réglementée.</li>
-  <li><strong>Site web</strong> : regardez le certificat SSL, la date de création du domaine (via whois), la cohérence des mentions légales, l'adresse postale réelle. Un site récent (créé il y a quelques semaines) pour une activité financière est suspect.</li>
-  <li><strong>Avis en ligne</strong> : vérifiez Google, Trustpilot, les forums spécialisés. Attention aux faux avis élogieux, souvent générés en masse.</li>
-  <li><strong>Liste noire AMF</strong> : vérifiez en parallèle que la société n'y figure pas (c'est différent de REGAFI/GECO : la liste noire concerne les acteurs <em>non autorisés</em>, REGAFI/GECO les <em>autorisés</em>).</li>
+  <li><a href="https://www.regafi.fr" target="_blank" rel="noopener">Regafi</a>, pour vérifier si un prestataire de services d'investissement est agréé ;</li>
+  <li>l’<a href="https://www.orias.fr" target="_blank" rel="noopener">Orias</a>, pour vérifier si un conseiller en investissements financiers est habilité. Selon l'AMF, l'Orias recense l'ensemble des intermédiaires en assurance, banque et finance.</li>
 </ul>
 
-<h2>Que faire si la société est absente des registres</h2>
-<p>Si une société vous propose un placement, un crédit ou de l'assurance et qu'elle n'apparaît ni sur REGAFI, ni sur GECO, ni sur ORIAS, <strong>elle est très probablement non autorisée et ne doit pas commercialiser son offre en France</strong>.</p>
-<ul>
-  <li><strong>Ne versez aucun euro</strong>.</li>
-  <li><strong>Signalez</strong> à l'AMF (Épargne Info Service : 01 53 45 62 00) ou à l'ACPR selon le type d'offre.</li>
-  <li><strong>Signalez</strong> sur <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">internet-signalement.gouv.fr</a>.</li>
-</ul>
+<h2>Les usurpations d'identité</h2>
+<p>L'AMF appelle à l'attention lors de cette vérification : des escrocs se font passer pour des acteurs inscrits sur Regafi.</p>
 
-<h2>Cas particuliers des sociétés étrangères</h2>
-<p>Une société basée dans un autre pays de l'Union européenne peut commercialiser en France sous le régime de la libre prestation de services (LPS). Elle doit alors être autorisée dans son pays <em>et</em> notifiée en France. Cette notification apparaît également dans REGAFI ou GECO. Une société basée hors UE qui démarche des Français est, dans la quasi-totalité des cas, hors du cadre légal français.</p>
+<h2>Les listes noires</h2>
+<p>L'AMF présente ses <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">listes noires</a> comme un autre outil de vérification. Elle précise qu'une société absente des listes noires doit tout de même disposer des autorisations nécessaires pour exercer en France.</p>
+<p>En cas de doute, l'AMF invite à contacter Épargne Info Service au 01 53 45 62 00.</p>
+
+<h2>Sources</h2>
+<ul>
+  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/faire-les-verifications" target="_blank" rel="noopener">Vérifier une autorisation</a>, page consultée le 08/12/2026.</li>
+  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">Listes noires et mises en garde</a>, page consultée le 08/12/2026.</li>
+</ul>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Une société étrangère peut-elle commercialiser légalement en France ?", r: "Oui, si elle est agréée dans un pays de l'Union européenne et a notifié son activité à l'AMF ou l'ACPR française (libre prestation de services). Hors UE, c'est rarement le cas. Vérifiez toujours la présence dans les registres français." },
-    { q: "La société est dans REGAFI mais me propose un rendement de 8 %, est-ce fiable ?", r: "L'enregistrement REGAFI ne garantit ni le rendement, ni l'absence de risque. C'est une condition nécessaire mais non suffisante. Croisez avec d'autres signaux (ancienneté, notoriété, avis, cohérence du discours). Un rendement garanti élevé reste un drapeau rouge, même pour une société agréée." },
-    { q: "Je soupçonne une société non autorisée, qui prévenir ?", r: "L'AMF ou l'ACPR selon le type d'offre. Signalez aussi sur signal.conso.gouv.fr et internet-signalement.gouv.fr. Même si vous n'avez pas été victime, le signalement aide à constituer un dossier d'enquête." },
+    { q: "Où vérifier qu'un prestataire de services d'investissement est agréé ?", r: "L'AMF renvoie vers le registre Regafi." },
+    { q: "Où vérifier qu'un conseiller en investissements financiers est habilité ?", r: "L'AMF renvoie vers le site de l'Orias." }
   ],
   related: [
-    { url: "/arnaques-finances/", titre: "Pilier arnaques", resume: "Guide général" },
-    { url: "/arnaques-finances/crypto/", titre: "Arnaque crypto", resume: "Variante" },
-    { url: "/arnaques-finances/sentimentale/", titre: "Arnaque sentimentale", resume: "Variante" },
+    { url: "/arnaques-finances/", titre: "Arnaques financières", resume: "Listes noires de l'AMF" },
+    { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'une escroquerie", resume: "Démarches officielles" }
   ],
 });
 
