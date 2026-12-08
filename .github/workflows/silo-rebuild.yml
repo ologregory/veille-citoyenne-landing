@@ -5,7 +5,7 @@ name: Silo SEO — rebuild
 
 on:
   schedule:
-    - cron: '0 */2 * * *'  # toutes les 2h, à l'heure pile
+    - cron: '17 */2 * * *'  # toutes les 2h, à la minute 17 (évite l'heure pile, très chargée)
   workflow_dispatch:       # déclenchement manuel depuis l'onglet Actions
 
 permissions:
@@ -19,6 +19,10 @@ jobs:
   rebuild:
     runs-on: ubuntu-latest
     steps:
+      - name: Délai aléatoire (0 à 2 min)
+        if: github.event_name == 'schedule'
+        run: sleep $((RANDOM % 120))
+
       - name: Checkout branche seo-silo
         uses: actions/checkout@v4
         with:
