@@ -357,14 +357,14 @@ const guide5 = {
   title: "Airbags Takata : comment vérifier son véhicule (stop drive)",
   h1: "Airbags Takata : vérifier son véhicule et stop drive",
   h1Highlight: "stop drive",
-  description: "Airbags Takata : comment vérifier son véhicule avec le numéro VIN, ce que signifie un stop drive et ce que le constructeur doit prendre en charge.",
+  description: "Airbags Takata : comment vérifier son véhicule avec le numéro VIN et ce que disent les sources officielles sur le stop drive et la prise en charge.",
   eyebrow: "Dossier automobile",
   breadcrumb: [
     { name: "Accueil", url: SITE + "/" },
     { name: "Rappels automobiles", url: SITE + "/rappels-automobiles/" },
     { name: "Airbags Takata", url: SITE + "/rappels-automobiles/airbags-takata/" },
   ],
-  lead: "Certains airbags de l'équipementier Takata peuvent éclater en se déclenchant. En France, une partie des véhicules équipés est placée en « stop drive » : le ministère chargé des Transports demande de ne plus les utiliser tant que l'airbag n'est pas remplacé. Voici comment vérifier le vôtre.",
+  lead: "Des airbags de l'équipementier Takata peuvent éclater. En France, une partie des véhicules équipés fait l'objet d'un rappel urgent dit « stop drive » : il est demandé de ne plus utiliser le véhicule tant que l'airbag n'est pas remplacé. Cette page reprend ce que disent les sources officielles, sans rien y ajouter.",
   heroImageUrl: SITE + "/og-image.png",
   heroImageAlt: "Veille Citoyenne — Airbags Takata, stop drive",
   datePublished: NOW,
@@ -372,72 +372,72 @@ const guide5 = {
   contentHtml: `
 <div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources officielles listées en bas de page.</p></div>
 
-<div class="callout"><p><b>L'essentiel</b> : seul le numéro VIN permet de savoir si votre véhicule est concerné. Ni la marque, ni le modèle, ni l'année ne suffisent. La vérification se fait sur la <a href="https://www.ecologie.gouv.fr/rappel-airbag-takata" target="_blank" rel="noopener">page officielle du ministère chargé des Transports</a>, qui renvoie vers l'outil de chaque constructeur. Veille Citoyenne ne peut pas vous dire si vous pouvez rouler : suivez la consigne écrite de votre constructeur.</p></div>
+<div class="callout"><p><b>L'essentiel</b> : la vérification se fait avec le numéro VIN du véhicule, sur le site du constructeur. La <a href="https://www.ecologie.gouv.fr/rappel-airbag-takata" target="_blank" rel="noopener">page officielle du ministère chargé des Transports</a> donne le lien de chaque marque. Veille Citoyenne ne peut pas vous dire si votre véhicule est concerné ni si vous pouvez rouler.</p></div>
 
 <h2>D'où vient le problème</h2>
-<p>Les airbags concernés contiennent du nitrate d'ammonium. Selon le ministère chargé des Transports, les véhicules d'outre-mer sont les plus exposés en raison de la chaleur et de l'humidité, mais ceux de métropole peuvent aussi être touchés.</p>
+<p>Selon une réponse du ministère des Transports publiée au Journal officiel du Sénat le 30 juillet 2026, les airbags Takata contiennent du nitrate d'ammonium, sensible à l'humidité : une exposition longue à des températures et à une humidité suffisamment sévères entraîne une dégradation progressive.</p>
+<p>La page officielle du ministère indique que les véhicules circulant en outre-mer sont plus exposés et que ceux circulant en métropole peuvent également être concernés.</p>
 <p>Dans son communiqué du 8 décembre 2025, le ministère recense en France 46 accidents attribués à l'éclatement de ces airbags, dont 42 en outre-mer et en Nouvelle-Calédonie, et 20 décès, dont 18 en outre-mer.</p>
 
 <h2>Qu'est-ce qu'un stop drive</h2>
-<p>Un stop drive est un rappel urgent : il est demandé au conducteur de <strong>ne plus utiliser le véhicule</strong> jusqu'au remplacement de l'airbag.</p>
-<p>D'après le ministère (communiqué du 8 décembre 2025), sont placés en stop drive :</p>
+<p>La page officielle parle d'un rappel urgent dit « stop drive » : il est demandé de <strong>ne plus utiliser le véhicule</strong> jusqu'au remplacement de l'airbag.</p>
+<p>D'après le communiqué du ministère du 8 décembre 2025, sont en stop drive :</p>
 <ul>
   <li>en <strong>outre-mer et en Corse</strong>, tous les véhicules équipés d'airbags Takata à risque ;</li>
   <li>en <strong>métropole</strong>, les véhicules immatriculés avant 2012 (jusqu'en 2011 inclus).</li>
 </ul>
-<p>Les autres véhicules équipés d'airbags à risque font l'objet d'un rappel sans stop drive. La liste évolue et le ministère invite à la consulter régulièrement : un véhicule plus récent peut lui aussi être placé en stop drive. <strong>Ne déduisez jamais de l'année de votre voiture que vous n'êtes pas concerné : vérifiez avec le VIN.</strong></p>
+<p>Le même communiqué indique que les autres véhicules équipés d'airbags à risque doivent être rappelés d'ici fin 2026, en rappel simple.</p>
+<p>Par ailleurs, dans un communiqué du 24 juin 2025, le ministère indique avoir exigé un stop drive pour l'ensemble des Citroën C3 et DS3 concernées, sans préciser d'année.</p>
 
-<h2>Comment vérifier si votre voiture est concernée</h2>
+<h2>Comment vérifier son véhicule</h2>
+<p>La page officielle du ministère décrit la démarche suivante :</p>
 <ol>
-  <li>Repérez le <strong>numéro VIN</strong> (17 caractères). Le ministère indique où le trouver : sur la carte grise au repère E, sur le tableau de bord côté conducteur, dans le carnet d'entretien ou sur la plaque visible à travers le pare-brise.</li>
-  <li>Ouvrez la <a href="https://www.ecologie.gouv.fr/rappel-airbag-takata" target="_blank" rel="noopener">page officielle « Rappel airbag Takata »</a> et choisissez votre marque : elle propose un lien par constructeur et par territoire.</li>
-  <li>Saisissez le VIN sur la page du constructeur. Le résultat indique si votre véhicule est concerné et s'il est en stop drive.</li>
-  <li>Si votre territoire ne figure pas dans la liste, le ministère indique de contacter le constructeur ou d'écrire à takata.ssmvm@developpement-durable.gouv.fr en précisant le VIN en objet.</li>
+  <li>Trouver le <strong>numéro VIN</strong> (17 caractères) : sur la carte grise à côté de la lettre E, sur le tableau de bord côté conducteur, sur le carnet d'entretien ou de garantie, ou sur la plaque constructeur sur le pare-brise.</li>
+  <li>Se rendre sur le site internet du constructeur : selon la page officielle, toutes les marques ont une page où saisir le VIN. Les liens sont regroupés sur la <a href="https://www.ecologie.gouv.fr/rappel-airbag-takata" target="_blank" rel="noopener">page « Rappel airbag Takata »</a>.</li>
 </ol>
+<p>Le ministère invite à consulter régulièrement la liste des véhicules concernés (communiqué sur l'arrêté du 29 juillet 2025).</p>
 
-<h2>Si votre véhicule est concerné</h2>
-
-<h3>Votre véhicule est en stop drive</h3>
-<p>Le ministère demande de ne plus utiliser le véhicule. Selon la page officielle, le constructeur doit alors :</p>
+<h2>Ce que prévoient les textes pour le propriétaire</h2>
+<p>Selon la page officielle du ministère :</p>
 <ul>
-  <li>remplacer l'airbag <strong>gratuitement</strong>, le coût étant pris en charge à 100 % ;</li>
-  <li>proposer une <strong>réparation à domicile</strong> ou le <strong>remorquage gratuit</strong> du véhicule jusqu'au lieu de réparation ;</li>
-  <li>fournir gratuitement une <strong>solution de transport</strong> (véhicule de courtoisie, location ou équivalent) si le rendez-vous est fixé à plus de 15 jours.</li>
+  <li>l'intervention et le remplacement des airbags sont <strong>gratuits</strong>, pris en charge à 100 % par le constructeur ;</li>
+  <li>le constructeur doit proposer soit la <strong>réparation à domicile</strong>, soit le <strong>transport gratuit</strong> du véhicule ;</li>
+  <li>l'immobilisation du véhicule est inférieure à une demi-journée ;</li>
+  <li>en stop drive, si le rendez-vous est fixé à plus de 15 jours, une <strong>solution de transport gratuite</strong> est due (véhicule de courtoisie, autre moyen de transport ou location financée). À défaut, la page indique que cela peut être signalé au service de surveillance du marché des véhicules et des moteurs, à l'adresse takata.ssmvm@developpement-durable.gouv.fr.</li>
 </ul>
-<p>L'immobilisation pour le remplacement dure moins d'une demi-journée, toujours selon la page officielle.</p>
+<p>Pour un véhicule rappelé sans stop drive, la page officielle demande de contacter au plus vite un réparateur ou garagiste de la marque. Elle ne dit pas si le véhicule peut continuer à rouler et ne fixe aucun délai.</p>
 
-<h3>Votre véhicule est rappelé sans stop drive</h3>
-<p>Prenez rendez-vous sans attendre auprès du réseau de votre marque : le remplacement est gratuit. Suivez la consigne écrite que vous a adressée le constructeur, et revérifiez votre VIN régulièrement, car la liste des véhicules en stop drive évolue.</p>
+<h2>Contrôle technique</h2>
+<p>Depuis le 15 février 2025, le procès-verbal de contrôle technique signale la présence d'airbags Takata défectueux.</p>
+<p>Depuis le 1er janvier 2026, un véhicule équipé d'un airbag Takata classé en stop drive et non réparé est automatiquement placé en contre-visite pour défaillance critique. Il ne peut être validé qu'après réparation par un garagiste de la marque et n'a pas le droit de circuler tant qu'il n'est pas réparé. Pour un rappel sans stop drive, le propriétaire est informé, sans contre-visite (communiqué du 8 décembre 2025).</p>
 
-<h3>Contrôle technique</h3>
-<p>Depuis le 1er janvier 2026, un véhicule équipé d'un airbag Takata classé en stop drive et non réparé est automatiquement placé en contre-visite pour défaillance critique. Il ne peut être validé qu'après réparation par un garage de la marque et n'a pas le droit de circuler tant qu'il n'est pas réparé. Pour un rappel sans stop drive, le propriétaire est informé sur le procès-verbal, sans contre-visite.</p>
-
-<h2>Et pour un véhicule d'occasion</h2>
-<p>Le remplacement de l'airbag est pris en charge à 100 % par le constructeur. Avant d'acheter, vérifiez vous-même le VIN du véhicule sur la page officielle. Le procès-verbal de contrôle technique signale par ailleurs les airbags Takata défectueux.</p>
+<h2>Véhicule d'occasion</h2>
+<p>Les pages officielles consultées ne traitent pas spécifiquement du véhicule acheté d'occasion. Elles indiquent, sans distinction, que le remplacement est gratuit et que la vérification se fait avec le VIN.</p>
 
 <h2>Où en sont les réparations</h2>
-<p>Selon la réponse du ministère chargé des Transports publiée au Journal officiel le 28 juillet 2026, 1,75 million de véhicules ont été réparés entre le 31 mars 2025 et le 1er juin 2026. Au 1er juin 2026, il restait 1,38 million de véhicules à réparer, dont 1 million en stop drive.</p>
+<p>Selon les réponses du ministère des Transports publiées au Journal officiel les 28 et 30 juillet 2026, 1,75 million de véhicules ont été réparés entre le 31 mars 2025 et le 1er juin 2026. Au 1er juin 2026, il restait 1,38 million de véhicules à réparer, dont 1 million avec une mention « stop drive ».</p>
 
 <h2>Sources</h2>
 <ul>
   <li>Ministère chargé des Transports, <a href="https://www.ecologie.gouv.fr/rappel-airbag-takata" target="_blank" rel="noopener">« Rappel airbag Takata »</a>, page mise à jour le 27 octobre 2026.</li>
   <li>Ministère chargé des Transports, <a href="https://www.ecologie.gouv.fr/presse/airbags-takata-automobilistes-appeles-verifier-leur-airbag-attendre-se-rendre-controle" target="_blank" rel="noopener">communiqué du 8 décembre 2025</a>.</li>
   <li>Ministère chargé des Transports, <a href="https://www.ecologie.gouv.fr/presse/airbags-takata-ministere-transports-renforce-obligations-securite-charge-constructeurs" target="_blank" rel="noopener">communiqué sur l'arrêté du 29 juillet 2025</a>.</li>
+  <li>Ministère chargé des Transports, <a href="https://www.ecologie.gouv.fr/presse/airbags-takata-defectueux-nouvelles-mesures" target="_blank" rel="noopener">communiqué du 24 juin 2025</a>.</li>
   <li>Sénat, <a href="https://www.senat.fr/questions/base/2025/qSEQ251207054.html" target="_blank" rel="noopener">question écrite sur les airbags Takata</a>, réponse du ministère des Transports publiée le 30 juillet 2026.</li>
   <li>Assemblée nationale, <a href="https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE12036" target="_blank" rel="noopener">question écrite n° 12036</a>, réponse publiée le 28 juillet 2026.</li>
 </ul>
 <p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Comment savoir si ma voiture est concernée par un rappel Takata ?", r: "Avec le numéro VIN de votre véhicule (17 caractères, repère E de la carte grise), sur la page officielle « Rappel airbag Takata » du ministère chargé des Transports, qui renvoie vers l'outil de chaque constructeur. La marque, le modèle et l'année ne suffisent pas." },
-    { q: "Combien coûte le remplacement de l'airbag Takata ?", r: "Rien pour le propriétaire. Selon le ministère chargé des Transports, le remplacement est pris en charge à 100 % par le constructeur. En stop drive, le constructeur doit aussi proposer la réparation à domicile ou le remorquage gratuit." },
-    { q: "Puis-je continuer à rouler si mon véhicule est en stop drive ?", r: "Non. Le ministère chargé des Transports demande de ne plus utiliser le véhicule jusqu'au remplacement de l'airbag. Depuis le 1er janvier 2026, un véhicule en stop drive non réparé est placé en contre-visite au contrôle technique et n'a pas le droit de circuler tant qu'il n'est pas réparé." },
-    { q: "Et pour une voiture achetée d'occasion ?", r: "Le remplacement de l'airbag est pris en charge à 100 % par le constructeur. Avant d'acheter, vérifiez vous-même le VIN du véhicule sur la page officielle du ministère chargé des Transports." },
+    { q: "Comment savoir si ma voiture est concernée par un rappel Takata ?", r: "Selon le ministère chargé des Transports, avec le numéro VIN du véhicule (17 caractères, à côté de la lettre E sur la carte grise), à saisir sur le site du constructeur. Les liens par marque sont regroupés sur la page officielle « Rappel airbag Takata »." },
+    { q: "Combien coûte le remplacement de l'airbag Takata ?", r: "Selon le ministère chargé des Transports, l'intervention et le remplacement sont gratuits, pris en charge à 100 % par le constructeur. Le constructeur doit proposer soit la réparation à domicile, soit le transport gratuit du véhicule." },
+    { q: "Puis-je continuer à rouler si mon véhicule est en stop drive ?", r: "Le ministère chargé des Transports demande de ne plus utiliser un véhicule en stop drive jusqu'au remplacement de l'airbag. Depuis le 1er janvier 2026, un véhicule en stop drive non réparé est placé en contre-visite au contrôle technique et n'a pas le droit de circuler tant qu'il n'est pas réparé." },
+    { q: "Et pour une voiture achetée d'occasion ?", r: "Les pages officielles consultées ne traitent pas spécifiquement du véhicule d'occasion. Elles indiquent, sans distinction, que le remplacement est gratuit et que la vérification se fait avec le numéro VIN." },
   ],
   related: [
-    { url: "/rappels-automobiles/", titre: "Tous les rappels automobiles", resume: "Liste à jour" },
-    { url: "/rappels-automobiles/citroen/", titre: "Rappels Citroën et DS", resume: "Liste à jour" },
-    { url: "/rappels-automobiles/peugeot/", titre: "Rappels Peugeot", resume: "Liste à jour" },
+    { url: "/rappels-automobiles/", titre: "Tous les rappels automobiles", resume: "Rappels publiés sur RappelConso" },
+    { url: "/rappels-automobiles/citroen/", titre: "Rappels Citroën et DS", resume: "Rappels publiés sur RappelConso" },
+    { url: "/rappels-automobiles/peugeot/", titre: "Rappels Peugeot", resume: "Rappels publiés sur RappelConso" },
   ],
   author: AUTHOR,
 };
