@@ -85,7 +85,6 @@ const guide1 = {
     { url: "/rappels-alimentaires/remboursement-produit-rappele/", titre: "Se faire rembourser", resume: "Procédures enseigne par enseigne" },
     { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Liste à jour en temps réel" },
     { url: "/guides/scanner-code-barres/", titre: "Scanner un produit", resume: "Vérifier en 2 secondes" },
-    { url: "/guides/yuka-vs-veille-citoyenne/", titre: "Yuka vs Veille Citoyenne", resume: "Le comparatif" },
   ],
   author: AUTHOR,
 };
@@ -185,7 +184,7 @@ const guide3 = {
     { name: "Guides", url: SITE + "/guides/" },
     { name: "Scanner un produit", url: SITE + "/guides/scanner-code-barres/" },
   ],
-  lead: "Vous avez un doute sur un produit chez vous ? Le code-barres contient tout ce qu'il faut pour vérifier qu'il n'est pas rappelé. Voici les trois méthodes qui fonctionnent, et leurs limites.",
+  lead: "Vous avez un doute sur un produit chez vous ? Le code-barres contient tout ce qu'il faut pour vérifier qu'il n'est pas rappelé. Voici les deux méthodes qui fonctionnent, et leurs limites.",
   heroImageUrl: SITE + "/og-image.png",
   heroImageAlt: "Veille Citoyenne — Scanner un code-barres pour vérifier un rappel",
   datePublished: NOW,
@@ -208,11 +207,6 @@ const guide3 = {
 <h2>Méthode 2 : rechercher le produit sur rappel.conso.gouv.fr</h2>
 <p>Sans application, vous pouvez taper le nom du produit et la marque sur <a href="https://rappel.conso.gouv.fr/" target="_blank" rel="noopener">rappel.conso.gouv.fr</a>. La recherche renvoie les fiches de rappel associées. C'est fiable mais moins pratique : il faut connaître le libellé exact du produit, et on perd le lien direct code-barres.</p>
 <p>Cette méthode marche bien si vous avez identifié un rappel dans l'actualité et que vous voulez vérifier si votre pot/boîte/sachet est concerné. Elle est plus laborieuse pour une vérification de routine.</p>
-
-<h2>Méthode 3 : les apps généralistes qui NE vérifient PAS les rappels</h2>
-<p>Yuka, OpenFoodFacts, ScanUp, Siga... ces applications scannent le même code-barres mais répondent à une autre question : "ce produit est-il bon pour la santé selon tels critères nutritionnels ?". Elles n'interrogent <strong>pas</strong> la base RappelConso et ne vous diront <strong>pas</strong> qu'un produit est rappelé.</p>
-<p>Un produit peut avoir un excellent score Yuka et être rappelé en même temps pour contamination. L'inverse est vrai aussi. Ce sont deux évaluations indépendantes.</p>
-<div class="callout"><p><b>À retenir</b> : pour vérifier un rappel, il faut un outil branché sur RappelConso. Les applications nutritionnelles ne jouent pas ce rôle, même quand elles ont la fonction scan.</p></div>
 
 <h2>Que faire si le scan renvoie un rappel</h2>
 <p>Le résultat positif donne la fiche officielle : marque, lot, motif, conduite à tenir, lien vers la fiche RappelConso. Trois actions :</p>
@@ -239,112 +233,14 @@ const guide3 = {
 </ul>
 `,
   faq: [
-    { q: "Yuka vérifie-t-il les rappels ?", r: "Non. Yuka évalue la qualité nutritionnelle et la présence d'additifs selon ses propres critères. L'application ne consulte pas la base RappelConso et ne vous dira pas qu'un produit est rappelé. Pour la vérification des rappels, utilisez Veille Citoyenne ou le site rappel.conso.gouv.fr." },
     { q: "Le scan fonctionne-t-il sans connexion internet ?", r: "Non, le scan a besoin d'une connexion pour interroger la base RappelConso en temps réel. L'app Veille Citoyenne garde en cache les derniers rappels pour un fonctionnement partiel hors ligne, mais la fraîcheur n'est garantie qu'en ligne." },
     { q: "Et pour les médicaments ? Le code-barres marche-t-il ?", r: "Oui, les boîtes de médicaments ont un code-barres GTIN ou un Data Matrix. L'app Veille Citoyenne interroge aussi la base ANSM pour détecter les rappels de lots de médicaments et les ruptures d'approvisionnement." },
     { q: "Je scanne, le produit n'est pas rappelé. Est-ce que je peux consommer en toute sécurité ?", r: "Oui, sous réserve que le produit soit en bon état visuel et dans ses dates (DLC/DDM). Un scan négatif à un instant T signifie qu'aucun rappel actif ne concerne ce GTIN. Un nouveau rappel pourrait tomber plus tard : d'où l'intérêt des notifications push qui vous préviennent sans attendre que vous rescanniez." },
   ],
   related: [
-    { url: "/guides/yuka-vs-veille-citoyenne/", titre: "Yuka vs Veille Citoyenne", resume: "Le comparatif" },
     { url: "/rappels-alimentaires/produit-rappele-consomme-que-faire/", titre: "J'ai mangé un produit rappelé", resume: "Marche à suivre" },
     { url: "/rappels-alimentaires/remboursement-produit-rappele/", titre: "Se faire rembourser", resume: "Procédures" },
     { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Liste à jour" },
-  ],
-  author: AUTHOR,
-};
-
-// ============================================================================
-// GUIDE 4 — Yuka vs Veille Citoyenne : comparatif factuel
-// ============================================================================
-const guide4 = {
-  slugPage: "/guides/yuka-vs-veille-citoyenne/",
-  title: "Yuka vs Veille Citoyenne : quelle application pour quels besoins",
-  h1: "Yuka vs Veille Citoyenne : le comparatif",
-  h1Highlight: "comparatif",
-  description: "Yuka et Veille Citoyenne scannent toutes deux des codes-barres, mais répondent à des questions différentes. Comparatif factuel des deux applications.",
-  eyebrow: "Comparatif",
-  breadcrumb: [
-    { name: "Accueil", url: SITE + "/" },
-    { name: "Guides", url: SITE + "/guides/" },
-    { name: "Yuka vs Veille Citoyenne", url: SITE + "/guides/yuka-vs-veille-citoyenne/" },
-  ],
-  lead: "Les deux applications scannent le même code-barres, mais elles ne répondent pas à la même question. Yuka évalue la qualité nutritionnelle. Veille Citoyenne vérifie si un produit est officiellement rappelé. Comparatif détaillé.",
-  heroImageUrl: SITE + "/og-image.png",
-  heroImageAlt: "Veille Citoyenne — Comparatif Yuka vs Veille Citoyenne",
-  datePublished: NOW,
-  dateModified: NOW,
-  contentHtml: `
-<h2>Ce que chaque application fait</h2>
-<p><strong>Yuka</strong> est une application d'évaluation nutritionnelle. Elle scanne un produit alimentaire ou un cosmétique et renvoie un score de 0 à 100 basé sur trois critères pondérés : qualité nutritionnelle (Nutri-Score, 60 % de la note), présence d'additifs (30 %) et dimension biologique (10 %). Elle propose aussi des alternatives mieux notées.</p>
-<p><strong>Veille Citoyenne</strong> est une application d'alerte citoyenne basée sur les sources officielles. Elle agrège 17 flux officiels français et européens (RappelConso, ANSM, AMF, BODACC, Safety Gate, Hub'Eau, Vigicrues, Météo France, Atmo France, VigiEau, Odissé, Prix Carburants, et d'autres) pour vous alerter en temps réel quand un sujet que vous suivez est concerné : rappel produit, rupture de médicament, arnaque signalée, eau non conforme, pic de pollution, vigilance météo.</p>
-
-<h2>Questions auxquelles chacune répond</h2>
-
-<h3>Avec Yuka vous savez</h3>
-<ul>
-  <li>Si un aliment a un bon profil nutritionnel selon le Nutri-Score.</li>
-  <li>S'il contient des additifs considérés comme "à risque" par leur équipe éditoriale.</li>
-  <li>Si un cosmétique contient des substances évaluées comme controversées (perturbateurs endocriniens, allergènes).</li>
-  <li>Quelle alternative choisir pour un meilleur score.</li>
-</ul>
-
-<h3>Avec Veille Citoyenne vous savez</h3>
-<ul>
-  <li>Si un produit est <strong>officiellement rappelé</strong> par RappelConso (DGCCRF), sur la base du code-barres et du lot.</li>
-  <li>Si un médicament de votre armoire est en <strong>rupture d'approvisionnement</strong> ou rappelé (base ANSM).</li>
-  <li>Si une société financière est signalée par <strong>l'AMF comme arnaque</strong> (liste noire officielle).</li>
-  <li>Si <strong>votre commune</strong> a une alerte eau non conforme, un pic de pollution de l'air, une vigilance météo, une restriction sécheresse.</li>
-  <li>Si une entreprise est en <strong>liquidation judiciaire</strong> (BODACC).</li>
-</ul>
-
-<h2>Points où les deux se complètent, pas où elles se concurrencent</h2>
-<p>Un produit peut avoir un excellent score Yuka et être rappelé en même temps pour contamination bactérienne. L'inverse est vrai aussi : un produit avec un mauvais Nutri-Score n'est pas rappelé pour autant. Les deux évaluations couvrent des dimensions indépendantes :</p>
-<ul>
-  <li><strong>Qualité habituelle</strong> du produit (Yuka) : vrai en permanence, dépend de la recette.</li>
-  <li><strong>État du lot</strong> (Veille Citoyenne) : vrai à l'instant T, dépend des contrôles.</li>
-</ul>
-<p>Pour une famille qui veut à la fois bien manger et éviter les dangers avérés, les deux apps sont utilisables simultanément. Elles ne scannent pas la même chose, elles répondent chacune à un moitié du problème.</p>
-
-<h2>Tableau comparatif</h2>
-<table style="width:100%;border-collapse:collapse;margin:20px 0;font-size:.98rem">
-  <thead>
-    <tr style="background:var(--primary-soft);color:var(--ink)">
-      <th style="text-align:left;padding:14px 10px;border-radius:12px 0 0 0">Critère</th>
-      <th style="text-align:left;padding:14px 10px">Yuka</th>
-      <th style="text-align:left;padding:14px 10px;border-radius:0 12px 0 0">Veille Citoyenne</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr style="border-bottom:1px solid var(--line)"><td style="padding:12px 10px"><b>Ce qu'elle scanne</b></td><td style="padding:12px 10px">Aliments, cosmétiques</td><td style="padding:12px 10px">Aliments, médicaments, et plus largement produits non alimentaires</td></tr>
-    <tr style="border-bottom:1px solid var(--line)"><td style="padding:12px 10px"><b>Source principale</b></td><td style="padding:12px 10px">OpenFoodFacts (community) + base Yuka interne</td><td style="padding:12px 10px">RappelConso + ANSM + AMF + BODACC + 13 autres sources officielles</td></tr>
-    <tr style="border-bottom:1px solid var(--line)"><td style="padding:12px 10px"><b>Alertes en temps réel</b></td><td style="padding:12px 10px">Non</td><td style="padding:12px 10px">Oui, notifications push dès qu'un sujet suivi est concerné</td></tr>
-    <tr style="border-bottom:1px solid var(--line)"><td style="padding:12px 10px"><b>Rappels officiels</b></td><td style="padding:12px 10px">Non traités</td><td style="padding:12px 10px">Oui, c'est le cœur du produit</td></tr>
-    <tr style="border-bottom:1px solid var(--line)"><td style="padding:12px 10px"><b>Domaines couverts</b></td><td style="padding:12px 10px">Alimentation, cosmétiques</td><td style="padding:12px 10px">Alimentation, santé, finance, environnement, habitat, automobile</td></tr>
-    <tr style="border-bottom:1px solid var(--line)"><td style="padding:12px 10px"><b>Local (commune, département)</b></td><td style="padding:12px 10px">Non</td><td style="padding:12px 10px">Oui (eau, air, carburant, sécheresse, météo, grippe)</td></tr>
-    <tr><td style="padding:12px 10px"><b>Modèle économique</b></td><td style="padding:12px 10px">Freemium (Pro à partir de 15 €/an)</td><td style="padding:12px 10px">Freemium (Premium à 3,99 €/mois ou 35,88 €/an)</td></tr>
-  </tbody>
-</table>
-
-<h2>Dans quel cas choisir l'une plutôt que l'autre</h2>
-<p><strong>Yuka est plus adaptée</strong> si votre préoccupation principale est de choisir des produits avec un bon profil nutritionnel ou avec moins d'additifs. C'est un outil d'aide à l'achat en rayon, pas un outil d'alerte.</p>
-<p><strong>Veille Citoyenne est plus adaptée</strong> si vous voulez être prévenu dès qu'un produit déjà chez vous devient dangereux (rappel), si vous avez un proche médicamenteux dépendant de disponibilité (ruptures), si vous êtes épargnant et voulez vérifier des courtiers, si vous êtes propriétaire et voulez vérifier un artisan, ou si vous surveillez la qualité de l'eau ou de l'air chez vous.</p>
-<p>Les deux ne s'excluent pas : utiliser Yuka en rayon et Veille Citoyenne en veille passive est une combinaison cohérente pour une famille attentive.</p>
-
-<h2>Ce que Veille Citoyenne apporte en plus du scan</h2>
-<p>Au-delà du scan ponctuel, l'app envoie une notification instantanée dès qu'un produit du type que vous suivez est rappelé. Vous n'avez pas besoin de rescan : si vous avez acheté du lait infantile X il y a trois semaines et qu'il est rappelé demain, l'app vous le dit sans que vous fassiez quoi que ce soit.</p>
-<p>Les 17 sources officielles couvrent une largeur que les scanners ne peuvent pas atteindre : pénurie d'amoxicilline, alerte nouvelle arnaque AMF, dépassement PFAS dans votre commune, vigilance crue sur votre département. Ce n'est pas un scanner nutritionnel qui peut couvrir ça, c'est un agrégateur d'alertes.</p>
-`,
-  faq: [
-    { q: "Yuka détecte-t-il les rappels de produits ?", r: "Non. Yuka évalue la qualité nutritionnelle et la présence d'additifs. L'application ne consulte pas RappelConso et ne vous dira pas qu'un produit est officiellement rappelé pour contamination, allergène non déclaré ou corps étranger." },
-    { q: "Veille Citoyenne note-t-elle aussi la qualité nutritionnelle ?", r: "Non. Veille Citoyenne se concentre sur les alertes officielles émises par les autorités (DGCCRF, ANSM, AMF, etc.). Pour la qualité nutritionnelle, le Nutri-Score ou Yuka restent les références." },
-    { q: "Puis-je utiliser les deux applications en parallèle ?", r: "Oui, elles sont complémentaires. Yuka vous aide à choisir en rayon, Veille Citoyenne vous alerte si un produit déjà acheté devient dangereux. Elles ne scannent pas pour la même raison." },
-    { q: "Veille Citoyenne couvre-t-elle aussi les cosmétiques ?", r: "Oui, les cosmétiques sont couverts via RappelConso (catégorie Hygiène-Beauté) et via le système européen Safety Gate. Les rappels cosmétiques récents (crèmes solaires, déodorants, produits capillaires) sont inclus." },
-  ],
-  related: [
-    { url: "/guides/scanner-code-barres/", titre: "Scanner un produit", resume: "Comment ça marche" },
-    { url: "/rappels-alimentaires/", titre: "Rappels alimentaires", resume: "Liste à jour" },
-    { url: "/rappels-alimentaires/produit-rappele-consomme-que-faire/", titre: "J'ai mangé un produit rappelé", resume: "Que faire" },
-    { url: "/rappels-alimentaires/remboursement-produit-rappele/", titre: "Se faire rembourser", resume: "Procédures" },
   ],
   author: AUTHOR,
 };
@@ -676,7 +572,6 @@ const guide8 = {
   related: [
     { url: "/rappels-alimentaires/produit-rappele-consomme-que-faire/", titre: "J'ai mangé un produit rappelé", resume: "Guide pratique" },
     { url: "/guides/scanner-code-barres/", titre: "Scanner un produit", resume: "Vérifier un rappel" },
-    { url: "/guides/yuka-vs-veille-citoyenne/", titre: "Yuka vs Veille Citoyenne", resume: "Comparatif" },
   ],
   author: AUTHOR,
 };
@@ -743,7 +638,6 @@ const guide9 = {
   ],
   related: [
     { url: "/guides/scanner-code-barres/", titre: "Scanner un produit", resume: "Vérification ponctuelle" },
-    { url: "/guides/yuka-vs-veille-citoyenne/", titre: "Yuka vs Veille Citoyenne", resume: "Comparatif" },
     { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Pilier général" },
   ],
   author: AUTHOR,
@@ -1781,7 +1675,7 @@ const guide25 = {
 };
 
 // === Main ===
-const guides = [guide1, guide2, guide3, guide4, guide5, guide6, guide7, guide8, guide9, guide10, guide11, guide12, guide13, guide14, guide15, guide16, guide17, guide18, guide19, guide20, guide21, guide22, guide23, guide24, guide25];
+const guides = [guide1, guide2, guide3, guide5, guide6, guide7, guide8, guide9, guide10, guide11, guide12, guide13, guide14, guide15, guide16, guide17, guide18, guide19, guide20, guide21, guide22, guide23, guide24, guide25];
 let total = 0;
 for (const g of guides) {
   const outDir = REPO_ROOT + g.slugPage.replace(/^\//, "");
