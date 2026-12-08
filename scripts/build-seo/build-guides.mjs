@@ -1234,222 +1234,157 @@ const guide19 = makeArnaqueGuide({
 // ============================================================================
 
 const guide20 = {
-  slugPage: "/epidemies/grippe-cette-semaine/",
-  title: "Grippe en France cette semaine : bulletin épidémiologique",
-  h1: "Grippe en France cette semaine",
-  h1Highlight: "cette semaine",
-  description: "Point sur la circulation de la grippe en France cette semaine : niveau épidémique, régions les plus touchées, symptômes à surveiller, conseils de prévention.",
+  slugPage: "/epidemies/grippe/",
+  title: "Grippe : où trouver les données officielles de surveillance",
+  h1: "Grippe : les données officielles de surveillance",
+  h1Highlight: "officielles",
+  description: "Grippe : le bulletin hebdomadaire de Santé publique France, les données Odissé par département, et ce qu'affiche l'application Veille Citoyenne.",
   eyebrow: "Épidémies",
-  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Épidémies", url: SITE + "/epidemies/" }, { name: "Grippe cette semaine", url: SITE + "/epidemies/grippe-cette-semaine/" }],
-  lead: "Santé Publique France publie chaque semaine un bulletin sur la circulation des virus respiratoires en France (grippe, bronchiolite, Covid). Voici où consulter les données et comment les interpréter.",
-  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Grippe cette semaine",
-  datePublished: NOW, dateModified: NOW,
+  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Grippe", url: SITE + "/epidemies/grippe/" }],
+  lead: "Santé publique France publie chaque semaine un bulletin sur les infections respiratoires aiguës, dont la grippe, et met ses indicateurs à disposition sur sa plateforme Odissé. Cette page indique où les trouver et ce qu'affiche l'application Veille Citoyenne.",
+  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Grippe, données de surveillance",
+  datePublished: NOW, dateModified: "2026-12-08T15:00:00+01:00",
   contentHtml: `
-<div class="callout"><p><b>Page à mise à jour hebdomadaire</b> — Les chiffres et la phase épidémique évoluent chaque semaine. Consultez le dernier bulletin officiel sur <a href="https://www.santepubliquefrance.fr/" target="_blank" rel="noopener">santepubliquefrance.fr</a> pour le point à jour.</p></div>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h2>Comment lire le bulletin grippe</h2>
-<p>Chaque semaine, Santé Publique France publie le <strong>Bulletin Infections Respiratoires Aiguës</strong> qui synthétise :</p>
+<div class="callout"><p><b>À savoir</b> : Veille Citoyenne n'est pas un professionnel de santé et ne donne aucun conseil médical. Cette page renvoie vers les publications des autorités, sans les commenter.</p></div>
+
+<h2>Le bulletin de Santé publique France</h2>
+<p>Santé publique France publie chaque semaine un bulletin national « Infections respiratoires aiguës », qui couvre la grippe, la bronchiolite et le Covid-19, ainsi que des bulletins régionaux. Exemple : le <a href="https://www.santepubliquefrance.fr/sites/default/files/2026-11/bullnat_ira_20261118.pdf" target="_blank" rel="noopener">bulletin de la semaine 46, publié le 18 novembre 2026</a>. Ce bulletin renvoie vers la plateforme Odissé pour l'ensemble des indicateurs.</p>
+<p>La situation de la grippe pour la semaine en cours se lit dans le dernier bulletin publié, pas sur cette page.</p>
+
+<h2>Les données Odissé</h2>
+<p>Sur <a href="https://odisse.santepubliquefrance.fr" target="_blank" rel="noopener">Odissé</a>, le jeu <a href="https://odisse.santepubliquefrance.fr/explore/dataset/grippe-passages-aux-urgences-et-actes-sos-medecins-departement/information/" target="_blank" rel="noopener">« Grippe : passages aux urgences et actes SOS Médecins (département) »</a> rassemble les indicateurs de surveillance des passages aux urgences (réseau OSCOUR) et des consultations SOS Médecins pour grippe ou syndrome grippal, issus du système SurSaUD.</p>
+
+<h2>Ce qu'affiche l'application Veille Citoyenne</h2>
+<p>Pour le département choisi, l'application lit sur Odissé le taux de passages aux urgences pour grippe, tous âges confondus, pour la dernière semaine disponible, et le compare à la semaine précédente.</p>
+<p>Elle affiche ensuite un niveau qu'elle calcule elle-même :</p>
 <ul>
-  <li><strong>Le niveau épidémique</strong> en France entière et par région : pré-épidémique, épidémique, post-épidémique.</li>
-  <li><strong>Les indicateurs de recours aux soins</strong> : taux d'incidence des consultations pour syndrome grippal, passages aux urgences, hospitalisations, admissions en soins critiques, décès.</li>
-  <li><strong>Les virus circulants</strong> : grippe A (H1N1, H3N2), grippe B, Covid-19, VRS (bronchiolite).</li>
+  <li>« Activité normale » ;</li>
+  <li>« Activité élevée » : la valeur atteint le 75e centile des 52 dernières semaines du département ;</li>
+  <li>« Épidémie en cours » : la valeur atteint le 90e centile des 52 dernières semaines du département et dépasse un seuil fixe ;</li>
+  <li>« À surveiller » : le niveau est normal, mais la valeur a augmenté de plus de 30 % en une semaine.</li>
 </ul>
+<p><strong>Ces niveaux sont calculés par l'application. Ce ne sont pas les phases épidémiques publiées par Santé publique France.</strong> Les données sont conservées 24 heures avant d'être relues.</p>
 
-<h2>Les 4 phases de l'épidémie</h2>
+<h2>Sources</h2>
 <ul>
-  <li><strong>Pré-épidémique</strong> : circulation de virus mais peu de cas. Vaccination préventive encore utile.</li>
-  <li><strong>Épidémie</strong> : dépassement des seuils d'alerte dans plusieurs régions. Pic attendu dans les semaines qui viennent.</li>
-  <li><strong>Post-épidémique</strong> : décrue, mais virus encore présent. Cas individuels possibles.</li>
-  <li><strong>Hors saison</strong> : circulation sporadique faible, surtout en été.</li>
+  <li>Santé publique France, <a href="https://www.santepubliquefrance.fr/sites/default/files/2026-11/bullnat_ira_20261118.pdf" target="_blank" rel="noopener">bulletin « Infections respiratoires aiguës », semaine 46, publié le 18 novembre 2026</a> (PDF).</li>
+  <li>Santé publique France, plateforme Odissé, <a href="https://odisse.santepubliquefrance.fr/explore/dataset/grippe-passages-aux-urgences-et-actes-sos-medecins-departement/information/" target="_blank" rel="noopener">fiche du jeu de données grippe par département</a>, consultée le 08/12/2026.</li>
 </ul>
-
-<h2>Symptômes de la grippe</h2>
-<ul>
-  <li>Début brutal (quelques heures).</li>
-  <li>Fièvre forte (souvent au-dessus de 38,5 °C) avec frissons.</li>
-  <li>Courbatures, maux de tête intenses, grande fatigue.</li>
-  <li>Toux sèche, mal de gorge.</li>
-  <li>Durée typique : 5 à 7 jours pour les symptômes aigus, suivis d'une fatigue qui peut persister 1 à 2 semaines.</li>
-</ul>
-
-<h2>Quand consulter</h2>
-<p>Consultez votre médecin ou le 15 si :</p>
-<ul>
-  <li>Difficulté respiratoire, essoufflement anormal.</li>
-  <li>Douleur thoracique.</li>
-  <li>Fièvre élevée persistante au-delà de 3 jours.</li>
-  <li>Signes de déshydratation.</li>
-  <li>Aggravation brutale de l'état général, surtout chez les personnes à risque : plus de 65 ans, femmes enceintes, immunodéprimés, affections chroniques (diabète, insuffisance cardiaque, BPCO).</li>
-  <li>Chez le nourrisson ou l'enfant : fièvre très élevée, refus de boire, somnolence anormale, difficulté respiratoire.</li>
-</ul>
-
-<h2>Prévention</h2>
-<ul>
-  <li><strong>Vaccination</strong> : la campagne annuelle commence à l'automne et est particulièrement recommandée pour les personnes à risque et les soignants.</li>
-  <li><strong>Gestes barrières</strong> : lavage des mains, mouchoirs à usage unique, port du masque en période épidémique si vous êtes symptomatique ou en contact avec une personne fragile.</li>
-  <li><strong>Aération</strong> des pièces plusieurs fois par jour.</li>
-  <li><strong>Limiter les contacts</strong> avec les personnes fragiles si vous êtes malade.</li>
-</ul>
-
-<h2>Être prévenu de l'évolution</h2>
-<p>L'application Veille Citoyenne, via la source <strong>Odissé</strong> de Santé Publique France, envoie une notification hebdomadaire sur l'évolution des virus respiratoires, et une alerte dès qu'une région passe en phase épidémique. Les parents d'enfants en bas âge peuvent configurer un suivi spécifique pour la bronchiolite.</p>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "La grippe est-elle grave ?", r: "Pour une personne en bonne santé, généralement non — elle dure 5 à 7 jours et guérit spontanément. Pour les personnes à risque (plus de 65 ans, immunodéprimés, pathologies chroniques, femmes enceintes), elle peut provoquer des complications graves (pneumonie, décompensation d'une maladie chronique). Plusieurs milliers de décès lui sont attribués chaque année en France." },
-    { q: "Dois-je me faire vacciner ?", r: "La vaccination est particulièrement recommandée pour les personnes à risque et les soignants. Pour les autres, c'est un choix individuel qui protège aussi les proches fragiles. Le vaccin ne provoque pas la grippe mais peut donner des effets secondaires mineurs (fièvre modérée, courbatures)." },
-    { q: "Comment savoir si c'est une grippe ou un simple rhume ?", r: "La grippe débute brutalement avec une fièvre élevée et des courbatures intenses. Le rhume commence progressivement avec le nez qui coule, sans forte fièvre. En cas de doute, consultez : seul un médecin peut trancher, et pour certains cas un test rapide est disponible." },
+    { q: "Où trouver la situation de la grippe cette semaine ?", r: "Dans le dernier bulletin « Infections respiratoires aiguës » de Santé publique France, publié chaque semaine, et sur sa plateforme Odissé." },
+    { q: "Les niveaux affichés par l'application sont-ils ceux de Santé publique France ?", r: "Non. L'application calcule ses propres niveaux à partir du taux de passages aux urgences publié sur Odissé pour votre département. Ce ne sont pas les phases épidémiques publiées par Santé publique France." },
   ],
   related: [
-    { url: "/epidemies/bronchiolite-nourrisson/", titre: "Bronchiolite du nourrisson", resume: "Signes à surveiller" },
-    { url: "/epidemies/pollen-allergie/", titre: "Pollen et allergie", resume: "Carte en direct" },
-    { url: "/guides/activer-notifications-rappels/", titre: "Activer les notifications", resume: "Guide app" },
+    { url: "/epidemies/bronchiolite-nourrisson/", titre: "Bronchiolite", resume: "Données de surveillance" },
+    { url: "/epidemies/pollen-allergie/", titre: "Pollens", resume: "Indice pollen" },
   ],
   author: AUTHOR,
 };
 
 const guide21 = {
   slugPage: "/epidemies/bronchiolite-nourrisson/",
-  title: "Bronchiolite du nourrisson : signes, conduite à tenir, urgences",
-  h1: "Bronchiolite du nourrisson : les signes à surveiller",
-  h1Highlight: "nourrisson",
-  description: "Bronchiolite du nourrisson : virus VRS, symptômes, signes de gravité, quand aller aux urgences, nouveaux traitements préventifs (Beyfortus, nirsévimab).",
+  title: "Bronchiolite du nourrisson : où trouver les données officielles",
+  h1: "Bronchiolite du nourrisson : les données officielles",
+  h1Highlight: "officielles",
+  description: "Bronchiolite du nourrisson : le bulletin hebdomadaire de Santé publique France, les données Odissé par département, et ce qu'affiche l'application Veille Citoyenne.",
   eyebrow: "Épidémies",
-  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Épidémies", url: SITE + "/epidemies/" }, { name: "Bronchiolite", url: SITE + "/epidemies/bronchiolite-nourrisson/" }],
-  lead: "La bronchiolite est une infection respiratoire virale qui touche massivement les nourrissons chaque hiver en France. Dans la majorité des cas elle est bénigne, mais certains signes doivent amener à consulter rapidement. Voici ce qu'il faut surveiller.",
-  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Bronchiolite du nourrisson",
-  datePublished: NOW, dateModified: NOW,
+  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Bronchiolite", url: SITE + "/epidemies/bronchiolite-nourrisson/" }],
+  lead: "Santé publique France suit la bronchiolite chez les enfants de moins d'un an dans son bulletin hebdomadaire sur les infections respiratoires aiguës, et met ses indicateurs à disposition sur sa plateforme Odissé. Cette page indique où les trouver et ce qu'affiche l'application Veille Citoyenne.",
+  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Bronchiolite, données de surveillance",
+  datePublished: NOW, dateModified: "2026-12-08T15:00:00+01:00",
   contentHtml: `
-<h2>Le virus VRS, cause principale</h2>
-<p>La bronchiolite est le plus souvent due au <strong>virus respiratoire syncytial (VRS)</strong>, très contagieux, qui circule surtout de novembre à février. L'infection se fait par gouttelettes (toux, éternuement) ou par contact (mains, surfaces). Elle enflamme les petites bronches (les bronchioles), ce qui provoque une gêne respiratoire chez le très jeune enfant.</p>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h2>Les symptômes</h2>
-<p>La bronchiolite commence souvent par un simple rhume, puis évolue en 2-3 jours vers :</p>
+<div class="callout"><p><b>À savoir</b> : Veille Citoyenne n'est pas un professionnel de santé et ne donne aucun conseil médical. Cette page renvoie vers les publications des autorités, sans les commenter.</p></div>
+
+<h2>Le bulletin de Santé publique France</h2>
+<p>Santé publique France publie chaque semaine un bulletin national « Infections respiratoires aiguës », qui couvre la grippe, la bronchiolite et le Covid-19, ainsi que des bulletins régionaux. Exemple : le <a href="https://www.santepubliquefrance.fr/sites/default/files/2026-11/bullnat_ira_20261118.pdf" target="_blank" rel="noopener">bulletin de la semaine 46, publié le 18 novembre 2026</a>. Ce bulletin renvoie vers la plateforme Odissé pour l'ensemble des indicateurs.</p>
+<p>La situation de la bronchiolite pour la semaine en cours se lit dans le dernier bulletin publié, pas sur cette page.</p>
+
+<h2>Les données Odissé</h2>
+<p>Les indicateurs de passages aux urgences et d'actes SOS Médecins pour bronchiolite sont publiés par département sur la plateforme <a href="https://odisse.santepubliquefrance.fr" target="_blank" rel="noopener">Odissé</a> de Santé publique France.</p>
+
+<h2>Ce qu'affiche l'application Veille Citoyenne</h2>
+<p>Pour le département choisi, l'application lit sur Odissé le taux de passages aux urgences pour bronchiolite, pour la classe d'âge « 0 an », pour la dernière semaine disponible, et le compare à la semaine précédente.</p>
+<p>Elle affiche ensuite un niveau qu'elle calcule elle-même :</p>
 <ul>
-  <li><strong>Toux</strong> souvent sèche puis grasse.</li>
-  <li><strong>Respiration sifflante</strong>, parfois audible à distance.</li>
-  <li><strong>Difficulté à respirer</strong> : nourrisson qui respire vite, qui tire sur ses côtes à chaque inspiration.</li>
-  <li><strong>Difficulté à s'alimenter</strong> : il boit moins, s'arrête souvent pour respirer pendant la tétée ou le biberon.</li>
-  <li><strong>Fièvre modérée</strong> en général (moins de 39 °C).</li>
+  <li>« Activité normale » ;</li>
+  <li>« Activité élevée » : la valeur atteint le 75e centile des 52 dernières semaines du département ;</li>
+  <li>« Épidémie en cours » : la valeur atteint le 90e centile des 52 dernières semaines du département et dépasse un seuil fixe ;</li>
+  <li>« À surveiller » : le niveau est normal, mais la valeur a augmenté de plus de 30 % en une semaine.</li>
 </ul>
+<p><strong>Ces niveaux sont calculés par l'application. Ce ne sont pas les phases épidémiques publiées par Santé publique France.</strong> Les données sont conservées 24 heures avant d'être relues.</p>
 
-<h2>Les 5 signes qui doivent amener aux urgences</h2>
-<div class="warning"><p><b>Allez aux urgences ou appelez le 15 sans attendre si vous observez :</b></p></div>
-<ol>
-  <li><strong>Difficulté respiratoire importante</strong> : le nourrisson creuse ses côtes, son thorax ou son cou à chaque respiration ("tirage").</li>
-  <li><strong>Teint gris, pâleur anormale, bleuissement des lèvres ou autour de la bouche</strong>.</li>
-  <li><strong>Respiration anormalement rapide</strong> (plus de 60/minute chez le nourrisson) ou au contraire <strong>pauses respiratoires</strong>.</li>
-  <li><strong>Impossibilité de boire ou de s'alimenter</strong>, ou vomissements répétés.</li>
-  <li><strong>Somnolence anormale</strong> ou au contraire agitation intense.</li>
-</ol>
-<p>Ces signes sont d'autant plus graves que l'enfant est petit (moins de 3 mois) ou prématuré.</p>
-
-<h2>Que faire à la maison pour une forme légère</h2>
+<h2>Sources</h2>
 <ul>
-  <li><strong>Désobstruction nasale</strong> : nettoyage régulier du nez au sérum physiologique, particulièrement avant les repas et avant le coucher. C'est la mesure la plus utile.</li>
-  <li><strong>Hydratation</strong> : proposer des tétées ou des biberons plus fréquents et plus petits.</li>
-  <li><strong>Position</strong> : légèrement surélevée dans le lit.</li>
-  <li><strong>Ambiance</strong> : chambre pas trop chauffée (19 °C), aérée plusieurs fois par jour, pas de tabac.</li>
-  <li><strong>Antibiotiques</strong> : inutiles (c'est un virus). Les sirops contre la toux sont déconseillés chez le nourrisson.</li>
+  <li>Santé publique France, <a href="https://www.santepubliquefrance.fr/sites/default/files/2026-11/bullnat_ira_20261118.pdf" target="_blank" rel="noopener">bulletin « Infections respiratoires aiguës », semaine 46, publié le 18 novembre 2026</a> (PDF).</li>
+  <li>Santé publique France, plateforme <a href="https://odisse.santepubliquefrance.fr" target="_blank" rel="noopener">Odissé</a>, consultée le 08/12/2026.</li>
 </ul>
-
-<h2>Les traitements préventifs récents</h2>
-<p>Depuis la saison 2023-2024, un traitement préventif par anticorps monoclonal — <strong>Beyfortus (nirsévimab)</strong> — est proposé à tous les nourrissons entrant dans leur premier hiver. Une seule injection protège toute la saison. L'efficacité est élevée (>70% de réduction des hospitalisations pour bronchiolite).</p>
-<p>Un <strong>vaccin maternel</strong> (Abrysvo) est aussi disponible pour les femmes enceintes à partir du 7e mois de grossesse : il transfère des anticorps protecteurs au bébé.</p>
-<p>Demandez à votre médecin ou votre pédiatre lequel est adapté à votre situation.</p>
-
-<h2>Prévention au quotidien</h2>
-<ul>
-  <li>Se laver les mains avant de manipuler le bébé.</li>
-  <li>Éviter le contact avec des personnes enrhumées, en particulier les jeunes enfants qui sont très contagieux.</li>
-  <li>Ne pas fumer dans son entourage (le tabagisme passif aggrave les bronchiolites).</li>
-  <li>Allaiter si possible : le lait maternel apporte des défenses immunitaires.</li>
-  <li>Éviter les lieux très fréquentés (centres commerciaux, transports) pendant le pic épidémique.</li>
-</ul>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "La bronchiolite est-elle contagieuse ?", r: "Oui, très. Le virus se transmet par les gouttelettes et par contact. Les adultes et grands enfants peuvent être porteurs avec peu de symptômes (simple rhume) tout en contaminant les nourrissons." },
-    { q: "Mon bébé a eu une bronchiolite : peut-il en avoir une seconde cette saison ?", r: "Oui, c'est possible. L'immunité acquise n'est pas totale, surtout chez les très jeunes enfants. Les gestes de prévention restent utiles." },
-    { q: "Le Beyfortus est-il recommandé pour tous les nourrissons ?", r: "La Haute Autorité de Santé le recommande pour tous les nourrissons nés après le 1er février de l'année en cours, entrant dans leur premier hiver. Les prématurés et nourrissons à risque sont prioritaires. Discutez-en avec votre pédiatre." },
+    { q: "Où trouver la situation de la bronchiolite cette semaine ?", r: "Dans le dernier bulletin « Infections respiratoires aiguës » de Santé publique France, publié chaque semaine, et sur sa plateforme Odissé." },
+    { q: "Les niveaux affichés par l'application sont-ils ceux de Santé publique France ?", r: "Non. L'application calcule ses propres niveaux à partir du taux de passages aux urgences publié sur Odissé pour votre département. Ce ne sont pas les phases épidémiques publiées par Santé publique France." },
   ],
   related: [
-    { url: "/epidemies/grippe-cette-semaine/", titre: "Grippe cette semaine", resume: "Bulletin hebdo" },
-    { url: "/rappels-bebe-enfant/", titre: "Rappels bébé & enfant", resume: "Pilier général" },
-    { url: "/guides/activer-notifications-rappels/", titre: "Activer les notifications", resume: "Guide app" },
+    { url: "/epidemies/grippe/", titre: "Grippe", resume: "Données de surveillance" },
+    { url: "/epidemies/pollen-allergie/", titre: "Pollens", resume: "Indice pollen" },
   ],
   author: AUTHOR,
 };
 
 const guide22 = {
   slugPage: "/epidemies/pollen-allergie/",
-  title: "Pollen et allergie : carte en direct des niveaux de risque",
-  h1: "Pollen et allergie : les niveaux de risque",
-  h1Highlight: "allergie",
-  description: "Carte des pollens en France : graminées, bouleau, ambroisie, cyprès, olivier. Comment réduire l'exposition, traitements de fond et traitements de crise.",
-  eyebrow: "Épidémies",
-  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Épidémies", url: SITE + "/epidemies/" }, { name: "Pollen & allergie", url: SITE + "/epidemies/pollen-allergie/" }],
-  lead: "Environ 30 % de la population française est allergique à au moins un pollen. Le Réseau National de Surveillance Aérobiologique (RNSA) publie en direct la carte des risques par département et par pollen. Voici comment anticiper et agir.",
-  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Pollen et allergie",
-  datePublished: NOW, dateModified: NOW,
+  title: "Pollens : où trouver l'indice pollen officiel",
+  h1: "Pollens : où trouver l'indice pollen",
+  h1Highlight: "indice pollen",
+  description: "Pollens : l'indice pollen d'Atmo France, ce qu'il couvre, et ce qu'affiche l'application Veille Citoyenne.",
+  eyebrow: "Pollens",
+  breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Pollens", url: SITE + "/epidemies/pollen-allergie/" }],
+  lead: "Depuis avril 2025, l'information sur les pollens dans l'air est diffusée par Atmo France, sous la forme d'un indice pollen. Cette page indique ce que couvre cet indice et ce qu'affiche l'application Veille Citoyenne.",
+  heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — Indice pollen",
+  datePublished: NOW, dateModified: "2026-12-08T15:00:00+01:00",
   contentHtml: `
-<h2>Les principaux pollens allergisants en France</h2>
+<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
+
+<div class="callout"><p><b>À savoir</b> : Veille Citoyenne n'est pas un professionnel de santé et ne donne aucun conseil médical. Cette page renvoie vers les publications des autorités, sans les commenter.</p></div>
+
+<h2>Qui publie l'information sur les pollens</h2>
+<p>Le Réseau national de surveillance aérobiologique (RNSA), qui assurait jusque-là la surveillance des pollens, a été placé en liquidation judiciaire le 26 mars 2025 (communiqué d'Atmo France du 18 septembre 2025).</p>
+<p>Atmo France, la fédération des associations agréées de surveillance de la qualité de l'air, diffuse un indice pollen depuis le 2 avril 2025.</p>
+
+<h2>Ce que couvre l'indice pollen</h2>
+<p>D'après la <a href="https://www.data.gouv.fr/datasets/indice-pollen" target="_blank" rel="noopener">fiche du jeu de données « Indice pollen »</a> sur data.gouv.fr :</p>
 <ul>
-  <li><strong>Cyprès et cèdre</strong> (janvier à mars) : surtout dans le sud-est et le pourtour méditerranéen.</li>
-  <li><strong>Bouleau</strong> (mars à mai) : moitié nord de la France, très allergisant.</li>
-  <li><strong>Graminées</strong> (mai à juillet) : partout en France, allergie la plus répandue.</li>
-  <li><strong>Olivier</strong> (avril à juin) : pourtour méditerranéen.</li>
-  <li><strong>Ambroisie</strong> (août à octobre) : Rhône-Alpes-Auvergne principalement, mais en extension géographique.</li>
+  <li>l'indice est disponible à l'échelle de la commune, pour la France métropolitaine et la Corse ;</li>
+  <li>il porte sur trois jours : le jour même, le lendemain et le surlendemain ;</li>
+  <li>il est publié chaque jour à 13 h ;</li>
+  <li>il couvre six pollens : ambroisie, armoise, aulne, bouleau, graminées, olivier.</li>
 </ul>
 
-<h2>Consulter la carte en direct</h2>
-<p>Le <a href="https://www.pollens.fr/" target="_blank" rel="noopener">Réseau National de Surveillance Aérobiologique (RNSA)</a> publie la carte France des risques polliniques. Pour chaque département et chaque pollen, le risque est noté de 0 (nul) à 5 (très élevé). La carte est mise à jour hebdomadairement, et quotidiennement en période de pic.</p>
+<h2>Ce qu'affiche l'application Veille Citoyenne</h2>
+<p>L'application lit l'indice pollen d'Atmo France pour la commune que vous avez choisie.</p>
 
-<h2>Les symptômes d'allergie pollinique</h2>
+<h2>Sources</h2>
 <ul>
-  <li>Éternuements en salves.</li>
-  <li>Nez qui coule (rhinorrhée) claire, abondante.</li>
-  <li>Nez bouché.</li>
-  <li>Démangeaisons du nez, de la gorge, des yeux, du palais.</li>
-  <li>Yeux rouges, qui pleurent (conjonctivite allergique).</li>
-  <li>Fatigue générale.</li>
-  <li>Toux sèche, parfois gêne respiratoire ou crise d'asthme chez les sujets prédisposés.</li>
+  <li>Atmo France, <a href="https://www.atmo-france.org/sites/federation/files/medias/documents/2025-09/20250918_communication_pollens_VF_0.pdf" target="_blank" rel="noopener">communiqué du 18 septembre 2025 sur la surveillance des pollens</a> (PDF).</li>
+  <li>Atmo France, <a href="https://www.atmo-france.org/sites/federation/files/medias/documents/2026-05/ATMO_rapport2025_VF.pdf" target="_blank" rel="noopener">rapport d'activité 2025</a> (PDF).</li>
+  <li>Que Choisir, <a href="https://www.quechoisir.org/actualite-allergies-bientot-un-nouvel-indice-pollen-n165380/" target="_blank" rel="noopener">article sur le lancement de l'indice pollen au 2 avril 2025</a>.</li>
+  <li>data.gouv.fr, <a href="https://www.data.gouv.fr/datasets/indice-pollen" target="_blank" rel="noopener">jeu de données « Indice pollen » d'Atmo France</a>, dernière mise à jour affichée : 23 octobre 2026. Données sous licence ODbL. Source des données : Atmo France et les associations agréées de surveillance de la qualité de l'air.</li>
 </ul>
-
-<h2>Réduire son exposition</h2>
-<ul>
-  <li><strong>Fermer les fenêtres</strong> aux heures de pic (milieu de journée pour les graminées, matin pour le bouleau).</li>
-  <li><strong>Aérer tôt le matin ou en soirée</strong> par temps sec, après la pluie.</li>
-  <li><strong>Se rincer les cheveux</strong> et se changer en rentrant du dehors.</li>
-  <li><strong>Lunettes de soleil</strong> à l'extérieur : protègent les yeux des pollens.</li>
-  <li><strong>Éviter le linge à sécher dehors</strong> en période de pic.</li>
-  <li><strong>Éviter les activités intenses en plein air</strong> en pic pollinique.</li>
-  <li><strong>Voiture</strong> : fenêtres fermées, climatisation avec filtre pollen (à faire remplacer régulièrement).</li>
-</ul>
-
-<h2>Les traitements</h2>
-<p>Trois niveaux de prise en charge, à discuter avec votre médecin ou allergologue :</p>
-<ul>
-  <li><strong>Traitements de crise</strong> : antihistaminiques oraux (cétirizine, loratadine, desloratadine), collyres antiallergiques, sprays nasaux (corticoïdes locaux, antihistaminiques, chromoglicate). Disponibles en pharmacie (certains sans ordonnance).</li>
-  <li><strong>Traitements de fond</strong> : pris régulièrement pendant la saison pour les allergies récurrentes modérées à sévères.</li>
-  <li><strong>Désensibilisation (immunothérapie allergénique)</strong> : traitement sur 3 à 5 ans qui vise à faire tolérer l'allergène. Efficace sur pollens de graminées, bouleau, acariens. Prescription allergologue.</li>
-</ul>
-
-<h2>Signes qui doivent amener à consulter rapidement</h2>
-<ul>
-  <li>Crise d'asthme (gêne respiratoire sifflante, essoufflement au repos).</li>
-  <li>Œdème du visage, gonflement des lèvres ou de la langue.</li>
-  <li>Difficulté à avaler ou à respirer.</li>
-  <li>Fièvre associée aux symptômes allergiques (signe d'une surinfection).</li>
-</ul>
+<p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Mes allergies ont empiré ces dernières années, est-ce normal ?", r: "Oui, c'est un constat général. Plusieurs facteurs : extension géographique des espèces pollinisantes (ambroisie, cyprès), rallongement de la saison pollinique (changement climatique), pollution atmosphérique qui rend les pollens plus allergisants. Environ 30 % de la population française est désormais touchée." },
-    { q: "Dois-je faire une désensibilisation ?", r: "Elle est à envisager si vos allergies sont récurrentes, sévères, altèrent votre qualité de vie ou si vous avez tendance à développer un asthme. La désensibilisation est efficace surtout sur les pollens de graminées, de bouleau et les acariens, et sur une personne jeune." },
-    { q: "Les antihistaminiques en vente libre sont-ils efficaces ?", r: "Oui pour la majorité des allergies modérées. Les antihistaminiques de 2e génération (cétirizine, loratadine) sont peu sédatifs et bien tolérés. Pour les formes plus sévères, consultez un médecin : des corticoïdes nasaux ou une prise en charge allergologique peuvent être nécessaires." },
+    { q: "Qui publie l'indice pollen en France ?", r: "Atmo France, la fédération des associations agréées de surveillance de la qualité de l'air, diffuse un indice pollen depuis le 2 avril 2025." },
+    { q: "Quels pollens sont couverts par l'indice ?", r: "Selon la fiche du jeu de données publiée sur data.gouv.fr : ambroisie, armoise, aulne, bouleau, graminées et olivier." },
   ],
   related: [
-    { url: "/epidemies/grippe-cette-semaine/", titre: "Grippe cette semaine", resume: "Bulletin hebdo" },
-    { url: "/epidemies/bronchiolite-nourrisson/", titre: "Bronchiolite du nourrisson", resume: "Signes à surveiller" },
-    { url: "/guides/activer-notifications-rappels/", titre: "Activer les notifications", resume: "Guide app" },
+    { url: "/epidemies/grippe/", titre: "Grippe", resume: "Données de surveillance" },
+    { url: "/epidemies/bronchiolite-nourrisson/", titre: "Bronchiolite", resume: "Données de surveillance" },
   ],
   author: AUTHOR,
 };

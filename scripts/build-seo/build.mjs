@@ -35,7 +35,7 @@ const GUIDES_STATIQUES = [
   { url: "/arnaques-finances/crypto/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
   { url: "/arnaques-finances/verifier-societe-autorisee/", lastmod: "2026-12-07", changefreq: "monthly", priority: "0.8" },
   // Guides Odissé
-  { url: "/epidemies/grippe-cette-semaine/", lastmod: "2026-12-07", changefreq: "weekly", priority: "0.9" },
+  { url: "/epidemies/grippe/", lastmod: "2026-12-07", changefreq: "weekly", priority: "0.9" },
   { url: "/epidemies/bronchiolite-nourrisson/", lastmod: "2026-12-07", changefreq: "weekly", priority: "0.9" },
   { url: "/epidemies/pollen-allergie/", lastmod: "2026-12-07", changefreq: "weekly", priority: "0.8" },
   // Guides médicaments
