@@ -103,8 +103,8 @@ export function renderPageListe({
   const dernierRappel = alertes[0]?.date_publication;
   const dernierRelatif = dernierRappel ? tempsRelatif(dernierRappel) : "";
   const moisAnnee = new Date().toLocaleDateString("fr-FR", { month: "long", year: "numeric" });
-  const title = `${titreSujet} : liste à jour (${moisAnnee})`;
-  const description = `${nbAlertes} rappels de ${sujet} en cours en France. Marques, lots et motifs, d'après RappelConso. Mis à jour chaque jour.`;
+  const title = `${titreSujet} : fiches RappelConso des 90 derniers jours (${moisAnnee})`;
+  const description = `${nbAlertes} fiches de rappel publiées sur RappelConso au cours des 90 derniers jours pour : ${sujet}. Sélection automatique, la fiche officielle fait foi.`;
 
   // Schemas JSON-LD empilés
   const schemas = [
@@ -324,9 +324,9 @@ ${GTM_BODY}
 
   ${nbAlertes === 0 ? `
   <div class="block" id="liste">
-    <h2>Aucun rappel actif actuellement</h2>
-    <p>Aucun rappel ne concerne ${esc(sujet)} dans les 90 derniers jours. Nous recommandons d'activer les notifications de l'application pour être prévenu en temps réel dès qu'un nouveau rappel est publié par RappelConso.</p>
-    <p>En attendant, vous pouvez consulter l'historique complet sur <a href="https://rappel.conso.gouv.fr/" target="_blank" rel="noopener">rappel.conso.gouv.fr</a>.</p>
+    <h2>Aucune fiche sur les 90 derniers jours</h2>
+    <p>La sélection automatique n'a retenu aucune fiche RappelConso pour ${esc(sujet)} sur les 90 derniers jours. Cela ne garantit pas l'absence de rappel.</p>
+    <p>L'ensemble des fiches est consultable sur <a href="https://rappel.conso.gouv.fr/" target="_blank" rel="noopener">rappel.conso.gouv.fr</a>.</p>
   </div>
   ` : `
   <div class="block" id="liste">
@@ -339,14 +339,14 @@ ${GTM_BODY}
 
   <div class="block">
     <div class="endcta">
-      <h3>Soyez prévenu dès le prochain rappel</h3>
-      <p>L'application vous alerte quand un produit que vous achetez est rappelé, et vérifie un produit en scannant son code-barres.</p>
+      <h3>Les rappels dans l'application</h3>
+      <p>L'application Veille Citoyenne affiche les fiches publiées sur RappelConso et permet de chercher un produit en scannant son code-barres.</p>
       <a class="btn-ink" href="/#telecharger" onclick="dataLayer.push({event:'cta_download_click',page:location.pathname,position:'endcta'})">Télécharger l'application</a>
     </div>
   </div>
 
   <div class="block">
-    <p class="source">Source : <a href="https://rappel.conso.gouv.fr/" target="_blank" rel="noopener">RappelConso</a>, le site officiel des rappels de produits. Veille Citoyenne reprend ces avis sans les modifier.</p>
+    <p class="source">Source : <a href="https://rappel.conso.gouv.fr/" target="_blank" rel="noopener">RappelConso</a>, le site public des rappels de produits. Seule la fiche publiée sur RappelConso fait foi.</p>
     <div class="signature">
       <div class="sig-av">V</div>
       <div class="sig-meta">
