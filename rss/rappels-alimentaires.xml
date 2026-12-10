@@ -6,8 +6,48 @@
   <atom:link href="https://veillecitoyenne.fr/rss/rappels-alimentaires.xml" rel="self" type="application/rss+xml"/>
   <description>Rappels officiels de rappels alimentaires en France, agrégés depuis RappelConso. Mise à jour en continu.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Wed, 09 Dec 2026 14:56:34 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 06:17:55 GMT</lastBuildDate>
   <generator>Veille Citoyenne</generator>
+  <item>
+    <title>Legumes cuisines — Les garçons bouchers</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24341/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0112/</guid>
+    <pubDate>Wed, 09 Dec 2026 16:02:00 GMT</pubDate>
+    <dc:date>2026-12-09T16:02:00+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Défaut de fabrication, défaut d&apos;étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement. Lot : tous les lots. Vendu chez : Les garçons bouchers.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/9a5a1821-2077-4193-b75e-0191c10ecdd7.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Ballotine belle époque / de dinde</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24321/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0086/</guid>
+    <pubDate>Wed, 09 Dec 2026 15:45:55 GMT</pubDate>
+    <dc:date>2026-12-09T15:45:55+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Listeria monocytogenes (agent responsable de la listériose). Lot : vendu entre le 17/11/2026 et le 3/12/2026. Vendu chez : E.leclerc océane.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/298eff06-ed02-48a8-ba8e-de0ea22649cf.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Plat prepare — Les garçons bouchers</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24339/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0110/</guid>
+    <pubDate>Wed, 09 Dec 2026 15:28:30 GMT</pubDate>
+    <dc:date>2026-12-09T15:28:30+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Défaut de fabrication, défaut d&apos;étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement. Lot : tous les lots. Vendu chez : Les garçons bouchers.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/955f2a50-daa0-4aa7-9a56-863d5c1cd505.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Terrine, pate et tartinable — Les garçons bouchers</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24340/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0111/</guid>
+    <pubDate>Wed, 09 Dec 2026 15:27:21 GMT</pubDate>
+    <dc:date>2026-12-09T15:27:21+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Défaut de fabrication, défaut d&apos;étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement. Lot : tous les lots. Vendu chez : Les garçons bouchers.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/7565e21d-c022-4945-839e-f491426a9657.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Plat cuisine — Les garçons bouchers</title>
     <link>https://rappel.conso.gouv.fr/fiche-rappel/24337/interne</link>
@@ -127,16 +167,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Blessures. Lot : tous les lots. Vendu chez : Carrefour.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/07d9049c-9b0d-45b4-8531-a0c7786b8b41.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Ballotine belle époque / de dinde</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24314/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0086/</guid>
-    <pubDate>Tue, 08 Dec 2026 09:50:49 GMT</pubDate>
-    <dc:date>2026-12-08T09:50:49+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Listeria monocytogenes (agent responsable de la listériose). Lot : vendu entre le 17/11/2026 et le 3/12/2026. Vendu chez : E.leclerc océane.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/79febe27-6f8f-48a0-b2c5-f7eff7291d5c.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Emincés de poulet saveur kebab 2 x 90g — Isla mondial</title>
@@ -477,36 +507,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Voir document joint.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/188209cd-6e24-4080-8eaf-9724147e3a68.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Rillettes de volailles — La ferme de la faubonnière</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24261/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0034/</guid>
-    <pubDate>Fri, 04 Dec 2026 10:06:50 GMT</pubDate>
-    <dc:date>2026-12-04T10:06:50+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Voir document joint.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/3e251745-64c3-46f4-ad40-8fc6baa11f49.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Salade équilibre aux lentilles vertes et tofu — Carte nature</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24276/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0049/</guid>
-    <pubDate>Fri, 04 Dec 2026 08:32:37 GMT</pubDate>
-    <dc:date>2026-12-04T08:32:37+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Listeria monocytogenes (agent responsable de la listériose). Lot : k316b (DLC 10/12/2026). Vendu chez : Vitafrais, relais vert, boutique léa nature.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/d75a44bf-8c73-4e03-91f4-8e37c288ab78.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Crevettes roses cuites 40/60</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24274/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0047/</guid>
-    <pubDate>Fri, 04 Dec 2026 08:08:08 GMT</pubDate>
-    <dc:date>2026-12-04T08:08:08+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Listeria monocytogenes (agent responsable de la listériose). Lot : vendues entre le 25/11 et le 29/11 (DLC 27/11/2026). Vendu chez : Carrrefour hyper champs sur marne uniquement.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/96eaa2b7-00ea-4205-8bfe-0f51f020f89d.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
