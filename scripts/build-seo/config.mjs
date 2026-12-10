@@ -17,7 +17,7 @@ const SILOS = [
     titreSujet: "Rappels de produits alimentaires",
     heroImageAlt: "Veille Citoyenne — Rappels de produits alimentaires en cours",
     filtre: (a) => a.domaine === "alimentation",
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -38,26 +38,26 @@ const SILOS = [
     titreSujet: "Rappels de produits bébé & enfant",
     heroImageAlt: "Veille Citoyenne — Rappels de produits bébé et enfant",
     filtre: (a) => a.domaine === "bebe" || contient(a.categorie_raw, ["bébés-enfants"]),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
     ],
     related: [
       { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
-      { url: "/rappels-maison-hygiene-mode/", titre: "Rappels maison & hygiène", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-maison-hygiene-mode/", titre: "Rappels non alimentaires", resume: "Rappels publiés sur RappelConso" },
     ],
   },
   {
     key: "pilier-maison-hygiene-mode",
     slug: "/rappels-maison-hygiene-mode/",
     isPilier: true,
-    silo: { label: "Rappels maison, hygiène & mode", slug: "/rappels-maison-hygiene-mode/", parentLabel: "Rappels maison, hygiène & mode", parentSlug: "/rappels-maison-hygiene-mode/" },
+    silo: { label: "Rappels non alimentaires", slug: "/rappels-maison-hygiene-mode/", parentLabel: "Rappels non alimentaires", parentSlug: "/rappels-maison-hygiene-mode/" },
     sujet: "produits non alimentaires",
     titreSujet: "Rappels de produits non alimentaires",
-    heroImageAlt: "Veille Citoyenne — Rappels maison, hygiène et mode",
+    heroImageAlt: "Veille Citoyenne — Rappels de produits non alimentaires",
     filtre: (a) => ["maison", "hygiene", "mode"].includes(a.domaine),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -74,11 +74,11 @@ const SILOS = [
     isEnseigne: true,
     enseigne: "Leclerc",
     silo: { label: "Rappels alimentaires", slug: "/rappels-alimentaires/", parentLabel: "Rappels alimentaires", parentSlug: "/rappels-alimentaires/" },
-    sujet: "produits chez Leclerc",
-    titreSujet: "Rappels produits Leclerc",
+    sujet: "produits alimentaires chez Leclerc",
+    titreSujet: "Rappels de produits alimentaires chez Leclerc",
     heroImageAlt: "Veille Citoyenne — Rappels produits chez Leclerc",
-    filtre: (a) => contient(a.distributeurs_raw, ["leclerc"]),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    filtre: (a) => a.domaine === "alimentation" && contient(a.distributeurs_raw, ["leclerc"]),
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -95,11 +95,11 @@ const SILOS = [
     isEnseigne: true,
     enseigne: "Carrefour",
     silo: { label: "Rappels alimentaires", slug: "/rappels-alimentaires/", parentLabel: "Rappels alimentaires", parentSlug: "/rappels-alimentaires/" },
-    sujet: "produits chez Carrefour",
-    titreSujet: "Rappels produits Carrefour",
+    sujet: "produits alimentaires chez Carrefour",
+    titreSujet: "Rappels de produits alimentaires chez Carrefour",
     heroImageAlt: "Veille Citoyenne — Rappels produits chez Carrefour",
-    filtre: (a) => contient(a.distributeurs_raw, ["carrefour"]),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    filtre: (a) => a.domaine === "alimentation" && contient(a.distributeurs_raw, ["carrefour"]),
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -120,7 +120,7 @@ const SILOS = [
     titreSujet: "Rappels produits Auchan",
     heroImageAlt: "Veille Citoyenne — Rappels produits chez Auchan",
     filtre: (a) => contient(a.distributeurs_raw, ["auchan"]) || contient(a.marque_raw, ["pouce", "mmm!", "auchan", "chrono vinoble", "cosmia"]),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -141,7 +141,7 @@ const SILOS = [
     titreSujet: "Rappels produits Intermarché",
     heroImageAlt: "Veille Citoyenne — Rappels produits chez Intermarché",
     filtre: (a) => contient(a.distributeurs_raw, ["intermarche", "intermarché", "netto"]) || contient(a.marque_raw, ["monique ranou", "pâturages", "paturages", "chabrior", "fiorini", "top budget", "jean roze", "eco+", "netto"]),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -162,7 +162,7 @@ const SILOS = [
     titreSujet: "Rappels produits Super U",
     heroImageAlt: "Veille Citoyenne — Rappels produits chez Super U",
     filtre: (a) => contient(a.distributeurs_raw, ["super u", "hyper u", "u express", "systeme u", "système u"]) || contient(a.marque_raw, ["u bio", "u tout petits", "u mat&lou", "u saveurs", "u cuisin", "u responsable"]),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -183,7 +183,7 @@ const SILOS = [
     titreSujet: "Rappels produits Aldi",
     heroImageAlt: "Veille Citoyenne — Rappels produits chez Aldi",
     filtre: (a) => contient(a.distributeurs_raw, ["aldi"]) || contient(a.marque_raw, ["mcennedy", "milsa", "specially selected", "le boucher", "mamia", "almat", "powertec", "crelando"]),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -204,7 +204,7 @@ const SILOS = [
     titreSujet: "Rappels produits Picard",
     heroImageAlt: "Veille Citoyenne — Rappels produits chez Picard",
     filtre: (a) => contient(a.distributeurs_raw, ["picard"]) || contient(a.marque_raw, ["picard"]),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -231,7 +231,7 @@ const SILOS = [
       "favorina", "formil", "lupilu", "cien", "esmara", "crivit", "silvercrest",
       "livarno", "parkside", "ernesto", "freeway", "lidl",
     ]),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -252,7 +252,7 @@ const SILOS = [
     titreSujet: "Rappels constructeur automobile",
     heroImageAlt: "Veille Citoyenne — Rappels automobiles en cours",
     filtre: (a) => a.domaine === "auto",
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -274,7 +274,7 @@ const SILOS = [
     titreSujet: "Rappels Renault",
     heroImageAlt: "Veille Citoyenne — Rappels des véhicules Renault",
     filtre: (a) => a.domaine === "auto" && (contient(a.marque_raw, ["renault"]) || contient(a.produit, ["renault "])),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -295,7 +295,7 @@ const SILOS = [
     titreSujet: "Rappels Peugeot",
     heroImageAlt: "Veille Citoyenne — Rappels des véhicules Peugeot",
     filtre: (a) => a.domaine === "auto" && (contient(a.marque_raw, ["peugeot"]) || contient(a.produit, ["peugeot "])),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -317,7 +317,7 @@ const SILOS = [
     titreSujet: "Rappels Citroën",
     heroImageAlt: "Veille Citoyenne — Rappels des véhicules Citroën",
     filtre: (a) => a.domaine === "auto" && (contient(a.marque_raw, ["citroen", "citroën", "ds"]) || contient(a.produit, ["citroen ", "citroën ", "ds3", "ds4", "ds7"])),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -339,7 +339,7 @@ const SILOS = [
     titreSujet: "Rappels Tesla",
     heroImageAlt: "Veille Citoyenne — Rappels des véhicules Tesla",
     filtre: (a) => a.domaine === "auto" && (contient(a.marque_raw, ["tesla"]) || contient(a.produit, ["tesla ", "model s", "model 3", "model x", "model y", "cybertruck"])),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -361,7 +361,7 @@ const SILOS = [
     titreSujet: "Rappels Buitoni",
     heroImageAlt: "Veille Citoyenne — Rappels des produits Buitoni",
     filtre: (a) => contient(a.marque_raw, ["buitoni"]) || contient(a.produit, ["buitoni"]),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -382,7 +382,7 @@ const SILOS = [
     titreSujet: "Rappels Kinder et Ferrero",
     heroImageAlt: "Veille Citoyenne — Rappels des produits Kinder et Ferrero",
     filtre: (a) => contient(a.marque_raw, ["kinder", "ferrero", "nutella"]) || contient(a.produit, ["kinder", "ferrero rocher", "nutella", "tic tac", "mon chéri"]),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -403,7 +403,7 @@ const SILOS = [
     titreSujet: "Rappels Perrier et Nestlé Waters",
     heroImageAlt: "Veille Citoyenne — Rappels Perrier et Nestlé Waters",
     filtre: (a) => contient(a.marque_raw, ["perrier", "vittel", "contrex", "hepar", "nestlé waters", "nestle waters"]) || contient(a.produit, ["perrier", "vittel", "contrex", "hépar", "hepar"]),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -425,7 +425,7 @@ const SILOS = [
     titreSujet: "Rappels Lactalis (Président, Lactel, Galbani…)",
     heroImageAlt: "Veille Citoyenne — Rappels des produits du groupe Lactalis",
     filtre: (a) => contient(a.marque_raw, ["lactalis", "président", "president", "lactel", "galbani", "societe", "société fromagère", "salakis", "bridélice", "bridelice", "la laitière", "la laitiere", "rians", "bresse bleu"]) || contient(a.produit, ["lactel", "galbani"]),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -447,7 +447,7 @@ const SILOS = [
     titreSujet: "Rappels Herta",
     heroImageAlt: "Veille Citoyenne — Rappels des produits Herta",
     filtre: (a) => contient(a.marque_raw, ["herta"]) || contient(a.produit, ["herta "]),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -468,7 +468,7 @@ const SILOS = [
     titreSujet: "Rappels Picot (laits infantiles)",
     heroImageAlt: "Veille Citoyenne — Rappels des laits infantiles Picot",
     filtre: (a) => contient(a.marque_raw, ["picot"]) || contient(a.produit, ["picot "]),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -489,7 +489,7 @@ const SILOS = [
     titreSujet: "Rappels Guigoz (laits infantiles)",
     heroImageAlt: "Veille Citoyenne — Rappels des laits infantiles Guigoz",
     filtre: (a) => contient(a.marque_raw, ["guigoz"]) || contient(a.produit, ["guigoz "]),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -513,7 +513,7 @@ const SILOS = [
       contient(a.sous_categorie, ["fromage"]) ||
       contient(a.produit, ["fromage", "reblochon", "camembert", "brie", "roquefort", "chèvre", "chevre", "mozzarella", "comté", "comte", "cantal", "gruyère", "gruyere", "emmental", "raclette", "tomme"])
     ),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement par mots-clés : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },

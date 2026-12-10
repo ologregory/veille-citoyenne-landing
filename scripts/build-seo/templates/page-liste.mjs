@@ -308,7 +308,7 @@ ${GTM_BODY}
     <span>${esc(titreSujet)}</span>
   </div>
   <div class="eyebrow">${esc(silo.parentLabel)}</div>
-  <h1>${esc(titreSujet.replace(sujet, ""))}<span class="vio">${esc(sujet)}</span></h1>
+  <h1>${titreSujet.includes(sujet) ? `${esc(titreSujet.replace(sujet, ""))}<span class="vio">${esc(sujet)}</span>` : esc(titreSujet)}</h1>
   <p class="lead">${esc(intro)}</p>
   ${dernierRelatif ? `<div class="fresh-chip">Dernier rappel ajouté il y a ${esc(dernierRelatif)}<a class="rss-link" href="${esc(rssUrl)}" title="S'abonner au flux RSS">RSS</a></div>` : ""}
 </header>
