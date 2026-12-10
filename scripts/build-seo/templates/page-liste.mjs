@@ -51,9 +51,10 @@ function tempsRelatif(dateIso, maintenant = new Date()) {
   return `${Math.round(diffJ / 30)} mois`;
 }
 
+// Jour lu directement dans la chaîne (AAAA-MM-JJ), sans conversion de fuseau.
 function dateFr(dateIso) {
-  const d = new Date(dateIso);
-  return `${String(d.getDate()).padStart(2, "0")}/${String(d.getMonth() + 1).padStart(2, "0")}/${d.getFullYear()}`;
+  const m = String(dateIso ?? "").match(/^(\d{4})-(\d{2})-(\d{2})/);
+  return m ? `${m[3]}/${m[2]}/${m[1]}` : "";
 }
 
 // JSON-LD ProductRecall par alerte (schema.org/ProductRecall)

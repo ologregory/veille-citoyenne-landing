@@ -84,7 +84,9 @@ async function buildSilo(silo, allAlertes) {
   const latestAlerteDate = alertes[0]?.date_publication;
   // date_publication est déjà un horodatage complet : on le normalise, sans rien y ajouter.
   const tAlerte = latestAlerteDate ? new Date(latestAlerteDate) : null;
-  const latestAlerteIso = tAlerte && !Number.isNaN(tAlerte.getTime()) ? tAlerte.toISOString().replace(/\.\d{3}Z$/, "+00:00") : null;
+  // Jour seul (AAAA-MM-JJ) : l'heure fournie par la source est étiquetée UTC mais semble être l'heure de Paris.
+  const mJour = String(latestAlerteDate ?? "").match(/^\d{4}-\d{2}-\d{2}/);
+  const latestAlerteIso = tAlerte && !Number.isNaN(tAlerte.getTime()) && mJour ? mJour[0] : null;
   // dateModified = date de la fiche la plus récente, jamais l'heure du build (sinon fausse fraîcheur). Absente s'il n'y a aucune fiche.
   const dateModified = latestAlerteIso;
 
