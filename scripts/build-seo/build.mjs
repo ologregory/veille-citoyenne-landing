@@ -61,25 +61,32 @@ function datePublishedFor(filePath) {
   return new Date().toISOString().replace(/\.\d{3}Z$/, "+00:00");
 }
 
+// Pages retenues pour une première publication. Sur ces pages : pas de fiche Safety Gate
+// (leur date est une date de mise à jour, pas de publication) et liens internes limités à ces pages.
+const PAGES_SURES = ["/rappels-alimentaires/", "/rappels-bebe-enfant/", "/rappels-maison-hygiene-mode/", "/rappels-alimentaires/leclerc/", "/rappels-alimentaires/carrefour/"];
+const estSafetyGate = (a) => String(a.lien_fiche ?? "").includes("/rapex");
+
 async function buildSilo(silo, allAlertes) {
   const { key, slug, titreSujet } = silo;
-  const alertes = allAlertes.filter(silo.filtre);
+  const pageSure = PAGES_SURES.includes(slug);
+  const alertes = allAlertes.filter(silo.filtre).filter((a) => !pageSure || !estSafetyGate(a));
+  const related = pageSure ? silo.related.filter((r) => PAGES_SURES.includes(r.url)) : silo.related;
   info(`\n→ Silo "${key}" (${slug}) : ${alertes.length} rappels trouvés`);
 
   const urlPage = SITE + slug;
   const heroPath = slug + "hero.png";
   const heroImageUrl = SITE + heroPath;
-  const rssSlug = "/rss/rappels-alimentaires.xml"; // 1 RSS silo alimentaire pour l'instant, les enseignes et fromages y pointent aussi
-  const rssUrl = SITE + rssSlug;
+  const rssUrl = null; // lien RSS retiré des pages listes : le flux unique est alimentaire et n'est pas publié
 
   // Dates : published = date du fichier s'il existe, modified = dernière alerte ou now
   const htmlPath = REPO_ROOT + slug.replace(/^\//, "") + "index.html";
   const indexRel = slug.replace(/^\//, "") + "index.html";
-  const datePublished = datePublishedFor(indexRel);
   const latestAlerteDate = alertes[0]?.date_publication;
-  const nowIso = new Date().toISOString().replace(/\.\d{3}Z$/, "+00:00");
-  const latestAlerteIso = latestAlerteDate ? `${latestAlerteDate}T08:00:00+01:00` : nowIso;
-  const dateModified = latestAlerteIso > datePublished ? latestAlerteIso : datePublished;
+  // date_publication est déjà un horodatage complet : on le normalise, sans rien y ajouter.
+  const tAlerte = latestAlerteDate ? new Date(latestAlerteDate) : null;
+  const latestAlerteIso = tAlerte && !Number.isNaN(tAlerte.getTime()) ? tAlerte.toISOString().replace(/\.\d{3}Z$/, "+00:00") : null;
+  // dateModified = date de la fiche la plus récente, jamais l'heure du build (sinon fausse fraîcheur). Absente s'il n'y a aucune fiche.
+  const dateModified = latestAlerteIso;
 
   // Hero : prend la première alerte (la plus récente) avec photo ; sinon placeholder
   let photoDataUrl = null;
@@ -106,7 +113,7 @@ async function buildSilo(silo, allAlertes) {
   } : {
     produit: titreSujet,
     marque: "",
-    risque: "Aucun rappel en cours",
+    risque: "Aucune fiche sur 90 jours",
     lot: "",
     dateFr: new Date().toLocaleDateString("fr-FR"),
     siloLabel: siloHeroLabel,
@@ -132,11 +139,10 @@ async function buildSilo(silo, allAlertes) {
     heroImageUrl,
     heroImageAlt: silo.heroImageAlt,
     urlPage,
-    datePublished,
     dateModified,
     rssUrl,
     faq: silo.faq,
-    related: silo.related,
+    related,
   });
 
   // Écriture

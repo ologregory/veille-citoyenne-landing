@@ -15,7 +15,7 @@ const SILOS = [
     silo: { label: "Rappels alimentaires", slug: "/rappels-alimentaires/", parentLabel: "Rappels alimentaires", parentSlug: "/rappels-alimentaires/" },
     sujet: "produits alimentaires",
     titreSujet: "Rappels de produits alimentaires",
-    heroImageAlt: "Veille Citoyenne — Rappels de produits alimentaires en cours",
+    heroImageAlt: "Veille Citoyenne — Rappels de produits alimentaires",
     filtre: (a) => a.domaine === "alimentation",
     intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
@@ -44,18 +44,18 @@ const SILOS = [
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
     ],
     related: [
-      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
-      { url: "/rappels-maison-hygiene-mode/", titre: "Rappels non alimentaires", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/", titre: "Rappels de produits alimentaires", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-maison-hygiene-mode/", titre: "Rappels maison, hygiène, mode, loisirs", resume: "Rappels publiés sur RappelConso" },
     ],
   },
   {
     key: "pilier-maison-hygiene-mode",
     slug: "/rappels-maison-hygiene-mode/",
     isPilier: true,
-    silo: { label: "Rappels non alimentaires", slug: "/rappels-maison-hygiene-mode/", parentLabel: "Rappels non alimentaires", parentSlug: "/rappels-maison-hygiene-mode/" },
-    sujet: "produits non alimentaires",
-    titreSujet: "Rappels de produits non alimentaires",
-    heroImageAlt: "Veille Citoyenne — Rappels de produits non alimentaires",
+    silo: { label: "Rappels maison, hygiène, mode, loisirs", slug: "/rappels-maison-hygiene-mode/", parentLabel: "Rappels maison, hygiène, mode, loisirs", parentSlug: "/rappels-maison-hygiene-mode/" },
+    sujet: "maison, hygiène, mode, sport et loisirs",
+    titreSujet: "Rappels de produits : maison, hygiène, mode, sport et loisirs",
+    heroImageAlt: "Veille Citoyenne — Rappels de produits : maison, hygiène, mode, sport et loisirs",
     filtre: (a) => ["maison", "hygiene", "mode"].includes(a.domaine),
     intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
@@ -86,7 +86,7 @@ const SILOS = [
     related: [
       { url: "/rappels-alimentaires/carrefour/", titre: "Rappels chez Carrefour", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/lidl/", titre: "Rappels chez Lidl", resume: "Rappels publiés sur RappelConso" },
-      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/", titre: "Rappels de produits alimentaires", resume: "Rappels publiés sur RappelConso" },
     ],
   },
   {
@@ -98,7 +98,7 @@ const SILOS = [
     sujet: "produits alimentaires chez Carrefour",
     titreSujet: "Rappels de produits alimentaires chez Carrefour",
     heroImageAlt: "Veille Citoyenne — Rappels produits chez Carrefour",
-    filtre: (a) => a.domaine === "alimentation" && contient(a.distributeurs_raw, ["carrefour"]),
+    filtre: (a) => a.domaine === "alimentation" && contient(a.distributeurs_raw, ["carrefour", "carrrefour"]),
     intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
@@ -107,7 +107,7 @@ const SILOS = [
     related: [
       { url: "/rappels-alimentaires/leclerc/", titre: "Rappels chez Leclerc", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/lidl/", titre: "Rappels chez Lidl", resume: "Rappels publiés sur RappelConso" },
-      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/", titre: "Rappels de produits alimentaires", resume: "Rappels publiés sur RappelConso" },
     ],
   },
   {
@@ -128,7 +128,7 @@ const SILOS = [
     related: [
       { url: "/rappels-alimentaires/leclerc/", titre: "Rappels chez Leclerc", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/carrefour/", titre: "Rappels chez Carrefour", resume: "Rappels publiés sur RappelConso" },
-      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/", titre: "Rappels de produits alimentaires", resume: "Rappels publiés sur RappelConso" },
     ],
   },
   {
@@ -149,7 +149,7 @@ const SILOS = [
     related: [
       { url: "/rappels-alimentaires/carrefour/", titre: "Rappels chez Carrefour", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/leclerc/", titre: "Rappels chez Leclerc", resume: "Rappels publiés sur RappelConso" },
-      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/", titre: "Rappels de produits alimentaires", resume: "Rappels publiés sur RappelConso" },
     ],
   },
   {
@@ -170,7 +170,7 @@ const SILOS = [
     related: [
       { url: "/rappels-alimentaires/leclerc/", titre: "Rappels chez Leclerc", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/intermarche/", titre: "Rappels chez Intermarché", resume: "Rappels publiés sur RappelConso" },
-      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/", titre: "Rappels de produits alimentaires", resume: "Rappels publiés sur RappelConso" },
     ],
   },
   {
@@ -191,7 +191,7 @@ const SILOS = [
     related: [
       { url: "/rappels-alimentaires/lidl/", titre: "Rappels chez Lidl", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/leclerc/", titre: "Rappels chez Leclerc", resume: "Rappels publiés sur RappelConso" },
-      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/", titre: "Rappels de produits alimentaires", resume: "Rappels publiés sur RappelConso" },
     ],
   },
   {
@@ -210,7 +210,7 @@ const SILOS = [
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
     ],
     related: [
-      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/", titre: "Rappels de produits alimentaires", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/fromages/", titre: "Rappels de fromages", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/kinder/", titre: "Rappels Kinder et Ferrero", resume: "Rappels publiés sur RappelConso" },
     ],
@@ -239,7 +239,7 @@ const SILOS = [
     related: [
       { url: "/rappels-alimentaires/leclerc/", titre: "Rappels chez Leclerc", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/carrefour/", titre: "Rappels chez Carrefour", resume: "Rappels publiés sur RappelConso" },
-      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/", titre: "Rappels de produits alimentaires", resume: "Rappels publiés sur RappelConso" },
     ],
   },
   // --- Silo automobile (Phase 1) ---
@@ -368,7 +368,7 @@ const SILOS = [
     ],
     related: [
       { url: "/rappels-alimentaires/kinder/", titre: "Rappels Kinder", resume: "Rappels publiés sur RappelConso" },
-      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/", titre: "Rappels de produits alimentaires", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/fromages/", titre: "Rappels de fromages", resume: "Rappels publiés sur RappelConso" },
     ],
   },
@@ -389,7 +389,7 @@ const SILOS = [
     ],
     related: [
       { url: "/rappels-alimentaires/buitoni/", titre: "Rappels Buitoni", resume: "Rappels publiés sur RappelConso" },
-      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/", titre: "Rappels de produits alimentaires", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-bebe-enfant/", titre: "Rappels bébé & enfant", resume: "Rappels publiés sur RappelConso" },
     ],
   },
@@ -411,7 +411,7 @@ const SILOS = [
     related: [
       { url: "/rappels-alimentaires/buitoni/", titre: "Rappels Buitoni", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/kinder/", titre: "Rappels Kinder et Ferrero", resume: "Rappels publiés sur RappelConso" },
-      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/", titre: "Rappels de produits alimentaires", resume: "Rappels publiés sur RappelConso" },
     ],
   },
   // --- Marques alim supplémentaires (Phase 1) ---
@@ -434,7 +434,7 @@ const SILOS = [
       { url: "/rappels-alimentaires/fromages/", titre: "Rappels de fromages", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/buitoni/", titre: "Rappels Buitoni", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/kinder/", titre: "Rappels Kinder et Ferrero", resume: "Rappels publiés sur RappelConso" },
-      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/", titre: "Rappels de produits alimentaires", resume: "Rappels publiés sur RappelConso" },
     ],
   },
   {
@@ -455,7 +455,7 @@ const SILOS = [
     related: [
       { url: "/rappels-alimentaires/lactalis/", titre: "Rappels Lactalis", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/buitoni/", titre: "Rappels Buitoni", resume: "Rappels publiés sur RappelConso" },
-      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/", titre: "Rappels de produits alimentaires", resume: "Rappels publiés sur RappelConso" },
     ],
   },
   {
@@ -519,7 +519,7 @@ const SILOS = [
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
     ],
     related: [
-      { url: "/rappels-alimentaires/", titre: "Tous les rappels alimentaires", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/", titre: "Rappels de produits alimentaires", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/leclerc/", titre: "Rappels chez Leclerc", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/carrefour/", titre: "Rappels chez Carrefour", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/lidl/", titre: "Rappels chez Lidl", resume: "Rappels publiés sur RappelConso" },

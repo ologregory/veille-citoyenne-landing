@@ -28,8 +28,12 @@ document.addEventListener('googletagmanager_removed', function() {
 });
 </script>`;
 
-const GTM_BODY = `<!-- GTM (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WLG9ST8N" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>`;
+// Pas d'iframe GTM <noscript> : elle se chargerait sans consentement (les pages de main n'en ont pas).
+const GTM_BODY = "";
+
+// Valeurs de remplissage saisies dans les fiches ("None", "Aucun", "/"...) : traitées comme vides.
+const VIDES = new Set(["", "none", "aucun", "aucune", "sans", "sans marque", "/", "-", "néant", "neant", "nc", "n/a"]);
+const utile = (s) => (VIDES.has(String(s ?? "").trim().toLowerCase()) ? "" : String(s).trim());
 
 // Échappe le HTML pour les valeurs texte
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#x27;" }[c]));
@@ -91,7 +95,7 @@ export function renderPageListe({
   rssUrl,     // URL absolue du flux RSS silo
   faq,        // tableau { q, r }
   related,    // tableau { url, titre, resume }
-  author = { name: "Rédaction Veille Citoyenne", url: "https://veillecitoyenne.fr/qui-sommes-nous.html" },
+  author = { name: "Veille Citoyenne", url: "https://veillecitoyenne.fr/qui-sommes-nous.html" },
 }) {
   const nbAlertes = alertes.length;
   // Pagination : on affiche au plus 100 rappels sur la page (les plus récents).
@@ -99,9 +103,8 @@ export function renderPageListe({
   const MAX_AFFICHES = 100;
   const alertesAffichees = alertes.slice(0, MAX_AFFICHES);
   const trop = alertes.length > MAX_AFFICHES;
-  const nbGraves = alertes.filter((a) => a.criticite === "critique").length;
   const dernierRappel = alertes[0]?.date_publication;
-  const dernierRelatif = dernierRappel ? tempsRelatif(dernierRappel) : "";
+  const estPilier = `https://veillecitoyenne.fr${silo.parentSlug}` === urlPage;
   const moisAnnee = new Date().toLocaleDateString("fr-FR", { month: "long", year: "numeric" });
   const title = `${titreSujet} : fiches RappelConso des 90 derniers jours (${moisAnnee})`;
   const description = `${nbAlertes} fiches de rappel publiées sur RappelConso au cours des 90 derniers jours pour : ${sujet}. Sélection automatique, la fiche officielle fait foi.`;
@@ -113,8 +116,8 @@ export function renderPageListe({
       "@type": "BreadcrumbList",
       "itemListElement": [
         { "@type": "ListItem", position: 1, name: "Accueil", item: "https://veillecitoyenne.fr/" },
-        { "@type": "ListItem", position: 2, name: silo.parentLabel, item: `https://veillecitoyenne.fr${silo.parentSlug}` },
-        { "@type": "ListItem", position: 3, name: titreSujet, item: urlPage },
+        ...(estPilier ? [] : [{ "@type": "ListItem", position: 2, name: silo.parentLabel, item: `https://veillecitoyenne.fr${silo.parentSlug}` }]),
+        { "@type": "ListItem", position: estPilier ? 2 : 3, name: titreSujet, item: urlPage },
       ],
     },
     {
@@ -124,10 +127,9 @@ export function renderPageListe({
       "description": description,
       "url": urlPage,
       "inLanguage": "fr-FR",
-      "datePublished": datePublished,
-      "dateModified": dateModified,
+      ...(dateModified ? { "dateModified": dateModified } : {}),
       "isPartOf": { "@type": "WebSite", "name": "Veille Citoyenne", "url": "https://veillecitoyenne.fr/" },
-      "author": { "@type": "Person", "name": author.name, "url": author.url },
+      "author": { "@type": "Organization", "name": author.name, "url": author.url },
       "publisher": { "@type": "Organization", "name": "Veille Citoyenne", "url": "https://veillecitoyenne.fr/" },
       "image": heroImageUrl,
       "mainEntity": {
@@ -150,7 +152,6 @@ export function renderPageListe({
         acceptedAnswer: { "@type": "Answer", text: f.r },
       })),
     },
-    ...alertesAffichees.slice(0, 5).map((a) => jsonLdRecall(a, urlPage)),
   ];
 
   const schemasHtml = schemas.map((s) => `<script type="application/ld+json">${JSON.stringify(s, null, 0)}</script>`).join("\n");
@@ -160,10 +161,10 @@ export function renderPageListe({
       <li class="alert" id="rappel-${esc(a.fiche)}">
         <div class="txt">
           <h3>${esc(a.produit)}</h3>
-          ${a.marque ? `<div class="marque">${esc(a.marque)}</div>` : ""}
-          <div class="meta">Lot ${esc(a.lot)}</div>
+          ${utile(a.marque) ? `<div class="marque">${esc(utile(a.marque))}</div>` : ""}
+          ${utile(a.lot) ? `<div class="meta">Lot ${esc(utile(a.lot))}</div>` : ""}
           <div class="risk"><span class="pill">Risque</span><b>${esc(a.risques)}</b></div>
-          ${a.distributeurs ? `<div class="meta">Vendu chez : ${esc(a.distributeurs)}</div>` : ""}
+          ${utile(a.distributeurs) ? `<div class="meta">Vendu chez : ${esc(utile(a.distributeurs))}</div>` : ""}
           <div class="meta">Publié le ${dateFr(a.date_publication)}</div>
           <a class="more" href="${esc(a.lien_fiche)}" target="_blank" rel="noopener" data-gtm="fiche_officielle_click">Voir la fiche officielle &rsaquo;</a>
         </div>
@@ -181,7 +182,7 @@ ${CMP_HEAD}
 <meta name="description" content="${esc(description)}">
 <meta name="author" content="${esc(author.name)}">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="Veille Citoyenne">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
@@ -191,14 +192,11 @@ ${CMP_HEAD}
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="${esc(heroImageAlt)}">
 <meta property="og:locale" content="fr_FR">
-<meta property="article:published_time" content="${datePublished}">
-<meta property="article:modified_time" content="${dateModified}">
-<meta property="article:author" content="${esc(author.name)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(description)}">
 <meta name="twitter:image" content="${esc(heroImageUrl)}">
-<link rel="alternate" type="application/rss+xml" title="${esc(silo.parentLabel)} — Veille Citoyenne" href="${esc(rssUrl)}">
+${rssUrl ? `<link rel="alternate" type="application/rss+xml" title="${esc(silo.parentLabel)} — Veille Citoyenne" href="${esc(rssUrl)}">` : ""}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -222,7 +220,7 @@ ${CMP_HEAD}
   .nav-links a:not(.nav-cta):hover{color:var(--ink)}
   .nav-cta{font-weight:600;border-bottom:1.5px solid var(--primary);padding-bottom:2px;color:var(--ink)}
   @media(max-width:820px){.nav-links a:not(.nav-cta){display:none}}
-  .page-hero{padding:80px 0 50px}
+  .page-hero{padding:80px 26px 50px}
   .crumb{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;color:var(--muted);margin-bottom:26px;font-weight:500;flex-wrap:wrap}
   .crumb a:hover{color:var(--primary)}
   .crumb .arr{color:var(--primary)}
@@ -234,7 +232,7 @@ ${CMP_HEAD}
   .fresh-chip::before{content:"";width:8px;height:8px;border-radius:50%;background:#2CB54A;box-shadow:0 0 0 0 rgba(44,181,74,.6);animation:pulse 2s infinite}
   @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(44,181,74,.6)}70%{box-shadow:0 0 0 10px rgba(44,181,74,0)}100%{box-shadow:0 0 0 0 rgba(44,181,74,0)}}
   .rss-link{display:inline-flex;align-items:center;gap:6px;margin-left:10px;color:#F48C06;font-size:.82rem;font-weight:600;vertical-align:middle}
-  .content{padding:20px 0 90px}
+  .content{padding:20px 26px 90px}
   .content .block{padding:30px 0;border-top:1px solid var(--line)}
   .content .block:first-child{border-top:none}
   .content h2{font-size:1.5rem;margin-bottom:14px;letter-spacing:-.02em}
@@ -258,8 +256,8 @@ ${CMP_HEAD}
   .foot-col a{display:block;color:rgba(255,255,255,.8);font-size:.92rem;padding:6px 0;transition:padding-left .25s,color .25s}
   .foot-col a:hover{color:#fff;padding-left:5px}
   .foot-bottom{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:26px;border-top:1px solid rgba(255,255,255,.25);font-size:.78rem;color:rgba(255,255,255,.7);letter-spacing:.03em}
-  @media(max-width:760px){section,.content{padding-left:0;padding-right:0}.foot-top{grid-template-columns:1fr;gap:30px;margin-bottom:40px;text-align:center}.foot-tag{margin:0 auto;text-align:center}.foot-col a{text-align:center}.foot-bottom{flex-direction:column;gap:8px;text-align:center}.endcta{padding:32px 24px}}
-  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:6px 0 4px}
+  @media(max-width:760px){section{padding-left:0;padding-right:0}.foot-top{grid-template-columns:1fr;gap:30px;margin-bottom:40px;text-align:center}.foot-tag{margin:0 auto;text-align:center}.foot-col a{text-align:center}.foot-bottom{flex-direction:column;gap:8px;text-align:center}.endcta{padding:32px 24px}}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:6px 0 4px}
   .stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
   .stat b{display:block;font-family:var(--display);font-size:1.5rem;letter-spacing:-.02em}
   .stat span{font-size:.84rem;color:var(--muted)}
@@ -304,21 +302,19 @@ ${GTM_BODY}
 <header class="page-hero wrap">
   <div class="crumb">
     <a href="/">Accueil</a> <span class="arr">&rsaquo;</span>
-    <a href="${esc(silo.parentSlug)}">${esc(silo.parentLabel)}</a> <span class="arr">&rsaquo;</span>
+    ${estPilier ? "" : `<a href="${esc(silo.parentSlug)}">${esc(silo.parentLabel)}</a> <span class="arr">&rsaquo;</span>`}
     <span>${esc(titreSujet)}</span>
   </div>
   <div class="eyebrow">${esc(silo.parentLabel)}</div>
   <h1>${titreSujet.includes(sujet) ? `${esc(titreSujet.replace(sujet, ""))}<span class="vio">${esc(sujet)}</span>` : esc(titreSujet)}</h1>
   <p class="lead">${esc(intro)}</p>
-  ${dernierRelatif ? `<div class="fresh-chip">Dernier rappel ajouté il y a ${esc(dernierRelatif)}<a class="rss-link" href="${esc(rssUrl)}" title="S'abonner au flux RSS">RSS</a></div>` : ""}
 </header>
 
 <main class="content wrap">
   <div class="block">
     <div class="stats">
-      <div class="stat"><b>${nbAlertes}</b><span>rappels sur 90 jours</span></div>
-      <div class="stat"><b>${nbGraves}</b><span>pour un risque grave</span></div>
-      <div class="stat"><b>${dernierRappel ? dateFr(dernierRappel) : "—"}</b><span>dernier rappel publié</span></div>
+      <div class="stat"><b>${nbAlertes}</b><span>fiches sur 90 jours</span></div>
+      <div class="stat"><b>${dernierRappel ? dateFr(dernierRappel) : "-"}</b><span>date de la fiche la plus récente</span></div>
     </div>
   </div>
 
@@ -330,8 +326,8 @@ ${GTM_BODY}
   </div>
   ` : `
   <div class="block" id="liste">
-    <h2>${trop ? `${MAX_AFFICHES} derniers rappels` : `Derniers ${esc(sujet)} rappelés`}</h2>
-    ${trop ? `<p style="font-size:.95rem;color:var(--muted);margin-bottom:12px">Les ${MAX_AFFICHES} rappels les plus récents sont affichés ci-dessous (sur un total de ${nbAlertes} sur 90 jours). L'historique complet est disponible sur <a href="https://rappel.conso.gouv.fr/" target="_blank" rel="noopener">rappel.conso.gouv.fr</a>.</p>` : ""}
+    <h2>${trop ? `Les ${MAX_AFFICHES} fiches les plus récentes` : `Fiches des 90 derniers jours`}</h2>
+    ${trop ? `<p style="font-size:.95rem;color:var(--muted);margin-bottom:12px">Les ${MAX_AFFICHES} fiches les plus récentes sont affichées ci-dessous, sur ${nbAlertes} retenues sur 90 jours. Les fiches sont consultables sur <a href="https://rappel.conso.gouv.fr/" target="_blank" rel="noopener">rappel.conso.gouv.fr</a>.</p>` : ""}
     <ul class="alerts">${alertesHtml}
     </ul>
   </div>
@@ -350,8 +346,8 @@ ${GTM_BODY}
     <div class="signature">
       <div class="sig-av">V</div>
       <div class="sig-meta">
-        <b><a href="${esc(author.url)}">${esc(author.name)}</a></b>
-        <span>Mis à jour le ${dateFr(dateModified)} · publié le ${dateFr(datePublished)}</span>
+        <b><a href="${esc(author.url)}">Rédaction Veille Citoyenne</a></b>
+        <span>Page générée automatiquement à partir de RappelConso${dernierRappel ? ` · fiche la plus récente : ${dateFr(dernierRappel)}` : ""}</span>
       </div>
     </div>
   </div>
@@ -361,12 +357,12 @@ ${GTM_BODY}
     ${faq.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.r)}</p></details>`).join("")}
   </div>
 
-  <div class="block">
+  ${related.length ? `<div class="block">
     <h2>À voir aussi</h2>
     <div class="related">
       ${related.map((r) => `<a href="${esc(r.url)}">${esc(r.titre)}<small>${esc(r.resume)}</small></a>`).join("")}
     </div>
-  </div>
+  </div>` : ""}
 </main>
 
 <footer>

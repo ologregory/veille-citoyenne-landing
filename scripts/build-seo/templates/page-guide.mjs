@@ -17,7 +17,7 @@ document.addEventListener('googletagmanager_added', function() { gtag('consent',
 document.addEventListener('googletagmanager_removed', function() { gtag('consent', 'update', {'ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied','analytics_storage':'denied'}); });
 </script>`;
 
-const GTM_BODY = `<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WLG9ST8N" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>`;
+const GTM_BODY = ""; // pas d'iframe GTM <noscript> : chargement hors consentement
 
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#x27;" }[c]));
 
