@@ -6,8 +6,28 @@
   <atom:link href="https://veillecitoyenne.fr/rss/rappels-alimentaires.xml" rel="self" type="application/rss+xml"/>
   <description>Rappels officiels de rappels alimentaires en France, agrégés depuis RappelConso. Mise à jour en continu.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Fri, 11 Dec 2026 18:15:08 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 09:45:31 GMT</lastBuildDate>
   <generator>Veille Citoyenne</generator>
+  <item>
+    <title>Tortilla — Toque du chef</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24389/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0157/</guid>
+    <pubDate>Sat, 12 Dec 2026 07:47:03 GMT</pubDate>
+    <dc:date>2026-12-12T07:47:03+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots. Vendu chez : Tous les supermarchés lidl en france.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/d87329e0-28d9-4048-80ed-c4019c30528d.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Auchan la cocina en espana tortilla chorizo 500g — Auchan</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24388/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0156/</guid>
+    <pubDate>Fri, 11 Dec 2026 23:28:44 GMT</pubDate>
+    <dc:date>2026-12-11T23:28:44+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : 01171 (DLC 02/02/2027). Vendu chez : Auchan.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/128cef44-fcf3-440f-b18e-b565e2af189c.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Nouilles — Lustucru</title>
     <link>https://rappel.conso.gouv.fr/fiche-rappel/24383/interne</link>
@@ -487,26 +507,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Suffocation. Lot : 105ao26004. Vendu chez : Bernard bimbiloterie sarl, pajeal sarl, coti jouets sarl, aniel eric.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/22bdf0c4-100b-4adf-a9b2-5e64911b1cbf.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Chaise haute — Tex baby</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24318/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0090/</guid>
-    <pubDate>Tue, 08 Dec 2026 09:56:13 GMT</pubDate>
-    <dc:date>2026-12-08T09:56:13+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Blessures. Lot : tous les lots. Vendu chez : Carrefour.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/07d9049c-9b0d-45b4-8531-a0c7786b8b41.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Emincés de poulet saveur kebab 2 x 90g — Isla mondial</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24315/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0087/</guid>
-    <pubDate>Tue, 08 Dec 2026 08:19:48 GMT</pubDate>
-    <dc:date>2026-12-08T08:19:48+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Autre risque. Lot : 26334074 (DLC 29/01/2027). Vendu chez : Carrefour, leclerc, groupe intermarché.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/4445744f-f07c-48fc-a587-841412246443.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
