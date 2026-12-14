@@ -63,7 +63,7 @@ function datePublishedFor(filePath) {
 
 // Pages retenues pour une première publication. Sur ces pages : pas de fiche Safety Gate
 // (leur date est une date de mise à jour, pas de publication) et liens internes limités à ces pages.
-const PAGES_SURES = ["/rappels-alimentaires/", "/rappels-bebe-enfant/", "/rappels-maison-hygiene-mode/", "/rappels-alimentaires/leclerc/", "/rappels-alimentaires/carrefour/"];
+const PAGES_SURES = ["/rappels-alimentaires/", "/rappels-bebe-enfant/", "/rappels-maison-hygiene-mode/", "/rappels-alimentaires/leclerc/", "/rappels-alimentaires/carrefour/", "/rappels-alimentaires/auchan/", "/rappels-alimentaires/intermarche/", "/rappels-alimentaires/super-u/", "/rappels-alimentaires/aldi/", "/rappels-alimentaires/picard/", "/rappels-alimentaires/lidl/"];
 const estSafetyGate = (a) => String(a.lien_fiche ?? "").includes("/rapex");
 
 async function buildSilo(silo, allAlertes) {
