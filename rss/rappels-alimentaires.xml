@@ -6,8 +6,18 @@
   <atom:link href="https://veillecitoyenne.fr/rss/rappels-alimentaires.xml" rel="self" type="application/rss+xml"/>
   <description>Rappels officiels de rappels alimentaires en France, agrégés depuis RappelConso. Mise à jour en continu.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Mon, 14 Dec 2026 11:14:10 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 13:24:43 GMT</lastBuildDate>
   <generator>Veille Citoyenne</generator>
+  <item>
+    <title>Chiffonnade de poulet - l&apos;original - casher — Beneli</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24394/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0162/</guid>
+    <pubDate>Mon, 14 Dec 2026 13:02:05 GMT</pubDate>
+    <dc:date>2026-12-14T13:02:05+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Listeria monocytogenes (agent responsable de la listériose). Lot : 9776000335 (DLC 10/01/2027). Vendu chez : Rhd, magasin de proximité.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/e293bcaf-f89f-4227-9fbc-8a00b6486470.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Poisson a soupe rouge 3kg med — Rigaill</title>
     <link>https://rappel.conso.gouv.fr/fiche-rappel/24392/interne</link>
@@ -497,16 +507,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Listeria monocytogenes (agent responsable de la listériose). Lot : 00120112 et 201120112 (DLC 13/12/2026). Vendu chez : Auchan - carrefour - intermarché - leclerc.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/77e72161-4c2e-449d-bb5b-04f29594bbbd.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Ours en peluche avec nœud</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24330/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0101/</guid>
-    <pubDate>Wed, 09 Dec 2026 11:58:13 GMT</pubDate>
-    <dc:date>2026-12-09T11:58:13+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Étouffement. Lot : c1591-3. Vendu chez : Magasins cideal &amp; fêtes : saint-andré, 337 chemin lefaguyes, z.c la cocoteraie, 97440.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/4cc3efe7-d6f7-48f8-88cf-9a98db53c072.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
