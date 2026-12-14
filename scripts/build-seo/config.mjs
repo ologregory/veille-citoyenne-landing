@@ -5,8 +5,8 @@
 // Helpers de filtrage
 const txt = (s) => String(s ?? "").toLowerCase();
 const contient = (s, mots) => mots.some((m) => txt(s).includes(m));
-// Normalisation : minuscules, sans accents, espaces simples (insécables compris).
-const norm = (s) => String(s ?? "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[\s\u00a0]+/g, " ").trim();
+// Normalisation : séparateur "¤" de la source remplacé par une virgule, minuscules, sans accents, espaces simples.
+const norm = (s) => String(s ?? "").replace(/\s*¤\s*/g, ", ").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[\s\u00a0]+/g, " ").trim();
 // Mot entier (évite "picard" dans "picardie", "aldi" dans "garibaldi", "leclercq" pour "leclerc"). Mots à écrire sans accent.
 const motEntier = (s, mots) => mots.some((m) => new RegExp("(^|[^a-z0-9])" + m + "([^a-z0-9]|$)").test(norm(s)));
 // Magasins U : "super u", "hyper u", "u express", "systeme u", "magasins u", "cooperative u", "enseigne u", "marche u",
