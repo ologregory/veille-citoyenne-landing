@@ -32,7 +32,9 @@ document.addEventListener('googletagmanager_removed', function() {
 const GTM_BODY = "";
 
 // Valeurs de remplissage saisies dans les fiches ("None", "Aucun", "/"...) : traitées comme vides.
-const VIDES = new Set(["", "none", "aucun", "aucune", "sans", "sans marque", "/", "-", "néant", "neant", "nc", "n/a"]);
+// Les risques arrivent séparés par "|" sans espace : on met une virgule pour permettre le retour à la ligne.
+const risquesLisibles = (s) => String(s ?? "").split("|").map((x) => x.trim()).filter(Boolean).join(", ");
+const VIDES = new Set(["", "none", "sans marques", "aucun", "aucune", "sans", "sans marque", "/", "-", "néant", "neant", "nc", "n/a"]);
 const utile = (s) => (VIDES.has(String(s ?? "").trim().toLowerCase()) ? "" : String(s).trim());
 
 // Échappe le HTML pour les valeurs texte
@@ -163,13 +165,13 @@ export function renderPageListe({
         <div class="txt">
           <h3>${esc(a.produit)}</h3>
           ${utile(a.marque) ? `<div class="marque">${esc(utile(a.marque))}</div>` : ""}
-          ${utile(a.lot) ? `<div class="meta">Lot ${esc(utile(a.lot))}</div>` : ""}
-          <div class="risk"><span class="pill">Risque</span><b>${esc(a.risques)}</b></div>
+          ${utile(a.lot) ? `<div class="meta">Lot : ${esc(utile(a.lot))}</div>` : ""}
+          <div class="risk"><span class="pill">Risque</span><b>${esc(risquesLisibles(a.risques))}</b></div>
           ${utile(a.distributeurs) ? `<div class="meta">Vendu chez : ${esc(utile(a.distributeurs))}</div>` : ""}
-          <div class="meta">Publié le ${dateFr(a.date_publication)}</div>
+          <div class="meta">Date de la fiche : ${dateFr(a.date_publication)}</div>
           <a class="more" href="${esc(a.lien_fiche)}" target="_blank" rel="noopener" data-gtm="fiche_officielle_click">Voir la fiche officielle &rsaquo;</a>
         </div>
-        ${a.photos?.[0] ? `<img class="ph" src="${esc(a.photos[0])}" alt="Photo officielle : ${esc(a.produit)}" loading="lazy" width="96" height="96">` : ""}
+        ${a.photos?.[0] ? `<img class="ph" src="${esc(a.photos[0])}" alt="Photo de la fiche RappelConso : ${esc(a.produit)}" loading="lazy" width="96" height="96">` : ""}
       </li>`).join("");
 
   return `<!DOCTYPE html>
@@ -269,6 +271,7 @@ ${rssUrl ? `<link rel="alternate" type="application/rss+xml" title="${esc(silo.p
   .alert .risk{display:flex;align-items:center;gap:8px;margin:8px 0;font-size:.95rem;color:#1B2B5E}
   .pill{flex-shrink:0;background:#D93A3A;color:#fff;font-weight:700;font-size:.74rem;border-radius:999px;padding:3px 10px}
   .alert .ph{flex:0 0 96px;width:96px;height:96px;object-fit:contain;background:#fff;border:2px solid #E4E6F0;border-radius:14px}
+  .alert h3,.alert .risk b{overflow-wrap:anywhere}
   .alert h3{font-size:1.08rem;letter-spacing:-.01em;line-height:1.3;margin-bottom:6px}
   .alert .meta{font-size:.86rem;color:var(--muted);margin-bottom:3px;overflow-wrap:anywhere}
   .alert a.more{display:inline-block;margin-top:10px;font-size:.9rem;font-weight:600;color:var(--primary)}
@@ -337,7 +340,7 @@ ${GTM_BODY}
   <div class="block">
     <div class="endcta">
       <h3>Les rappels dans l'application</h3>
-      <p>L'application Veille Citoyenne affiche les fiches publiées sur RappelConso et permet de chercher un produit en scannant son code-barres.</p>
+      <p>L'application Veille Citoyenne affiche les fiches publiées sur RappelConso et permet, en version Premium, de chercher un produit en scannant son code-barres.</p>
       <a class="btn-ink" href="/#telecharger" onclick="dataLayer.push({event:'cta_download_click',page:location.pathname,position:'endcta'})">Télécharger l'application</a>
     </div>
   </div>
@@ -371,7 +374,7 @@ ${GTM_BODY}
     <div class="foot-top">
       <div>
         <div class="foot-brand">Veille Citoyenne</div>
-        <p class="foot-tag">L'application qui rend les alertes officielles visibles et accessibles &agrave; tous. Sans donn&eacute;e, sans publicit&eacute;.</p>
+        <p class="foot-tag">L'application qui rend les alertes officielles visibles et accessibles &agrave; tous. Aucune donn&eacute;e revendue, sans publicit&eacute;.</p>
       </div>
       <div class="foot-col"><h4>Informations</h4><a href="/qui-sommes-nous.html">Qui sommes-nous</a><a href="/mission.html">Notre mission</a><a href="/comment-ca-marche.html">Comment &ccedil;a marche</a><a href="/#contact">Nous contacter</a></div>
       <div class="foot-col"><h4>Application</h4><a href="/#telecharger">T&eacute;l&eacute;charger</a><a href="/#fonctionnalites">Fonctionnalit&eacute;s</a><a href="/#tarifs">Tarifs</a><a href="/#faq">FAQ</a></div>

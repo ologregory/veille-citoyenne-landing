@@ -45,19 +45,19 @@ const SILOS = [
     ],
     related: [
       { url: "/rappels-alimentaires/", titre: "Rappels de produits alimentaires", resume: "Rappels publiés sur RappelConso" },
-      { url: "/rappels-maison-hygiene-mode/", titre: "Rappels maison, hygiène, mode, loisirs", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-maison-hygiene-mode/", titre: "Rappels maison, hygiène, mode, sport et loisirs", resume: "Rappels publiés sur RappelConso" },
     ],
   },
   {
     key: "pilier-maison-hygiene-mode",
     slug: "/rappels-maison-hygiene-mode/",
     isPilier: true,
-    silo: { label: "Rappels maison, hygiène, mode, loisirs", slug: "/rappels-maison-hygiene-mode/", parentLabel: "Rappels maison, hygiène, mode, loisirs", parentSlug: "/rappels-maison-hygiene-mode/" },
+    silo: { label: "Rappels maison, hygiène, mode, sport et loisirs", slug: "/rappels-maison-hygiene-mode/", parentLabel: "Rappels maison, hygiène, mode, sport et loisirs", parentSlug: "/rappels-maison-hygiene-mode/" },
     sujet: "maison, hygiène, mode, sport et loisirs",
     titreSujet: "Rappels de produits : maison, hygiène, mode, sport et loisirs",
     heroImageAlt: "Veille Citoyenne — Rappels de produits : maison, hygiène, mode, sport et loisirs",
     filtre: (a) => ["maison", "hygiene", "mode"].includes(a.domaine),
-    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
+    intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi. Catégories RappelConso retenues ici : maison-habitat, appareils électriques, équipements de communication, hygiène-beauté, vêtements, sports-loisirs.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
       { q: "D'où viennent ces informations ?", r: "Des fiches publiées sur RappelConso. Selon service-public.gouv.fr, RappelConso est un site public mis en place par la DGCCRF, et les entreprises ont l'obligation légale d'y déclarer tout rappel." },
@@ -76,7 +76,7 @@ const SILOS = [
     silo: { label: "Rappels alimentaires", slug: "/rappels-alimentaires/", parentLabel: "Rappels alimentaires", parentSlug: "/rappels-alimentaires/" },
     sujet: "produits alimentaires chez Leclerc",
     titreSujet: "Rappels de produits alimentaires chez Leclerc",
-    heroImageAlt: "Veille Citoyenne — Rappels produits chez Leclerc",
+    heroImageAlt: "Veille Citoyenne — Rappels de produits alimentaires chez Leclerc",
     filtre: (a) => a.domaine === "alimentation" && contient(a.distributeurs_raw, ["leclerc"]),
     intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
@@ -97,7 +97,7 @@ const SILOS = [
     silo: { label: "Rappels alimentaires", slug: "/rappels-alimentaires/", parentLabel: "Rappels alimentaires", parentSlug: "/rappels-alimentaires/" },
     sujet: "produits alimentaires chez Carrefour",
     titreSujet: "Rappels de produits alimentaires chez Carrefour",
-    heroImageAlt: "Veille Citoyenne — Rappels produits chez Carrefour",
+    heroImageAlt: "Veille Citoyenne — Rappels de produits alimentaires chez Carrefour",
     filtre: (a) => a.domaine === "alimentation" && contient(a.distributeurs_raw, ["carrefour", "carrrefour"]),
     intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [

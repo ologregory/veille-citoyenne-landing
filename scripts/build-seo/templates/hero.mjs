@@ -103,7 +103,7 @@ function heroTree({ produit, marque, risque, dateFr, lot, siloLabel, photoDataUr
       fontSize: 18, color: "#E8E9FB",
     }},
       el("div", { style: { display: "flex" } }, siloLabel),
-      el("div", { style: { display: "flex" } }, "RappelConso · publié le " + dateFr),
+      el("div", { style: { display: "flex" } }, "RappelConso · fiche du " + dateFr),
     ),
   );
 }

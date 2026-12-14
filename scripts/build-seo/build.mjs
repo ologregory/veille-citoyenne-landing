@@ -107,9 +107,9 @@ async function buildSilo(silo, allAlertes) {
   const heroData = heroSource ? {
     produit: heroSource.produit || "Rappel produit",
     marque: heroSource.marque,
-    risque: heroSource.risques || "Risque signalé",
+    risque: String(heroSource.risques || "Risque signalé").split("|").map((x) => x.trim()).filter(Boolean).join(", "),
     lot: (heroSource.lot || "").split(" ")[0],
-    dateFr: heroSource.date_publication ? new Date(heroSource.date_publication).toLocaleDateString("fr-FR") : "",
+    dateFr: String(heroSource.date_publication ?? "").replace(/^(\d{4})-(\d{2})-(\d{2}).*$/, "$3/$2/$1"),
     siloLabel: siloHeroLabel,
     photoDataUrl,
   } : {
