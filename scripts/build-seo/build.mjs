@@ -108,7 +108,7 @@ async function buildSilo(silo, allAlertes) {
     produit: heroSource.produit || "Rappel produit",
     marque: heroSource.marque,
     risque: String(heroSource.risques || "Risque signalé").split("|").map((x) => x.trim()).filter(Boolean).join(", "),
-    lot: (heroSource.lot || "").split(" ")[0],
+    lot: /\s/.test(String(heroSource.lot ?? "").trim()) ? "" : String(heroSource.lot ?? "").trim(), // plusieurs lots ou texte libre : rien plutôt qu'un seul lot
     dateFr: String(heroSource.date_publication ?? "").replace(/^(\d{4})-(\d{2})-(\d{2}).*$/, "$3/$2/$1"),
     siloLabel: siloHeroLabel,
     photoDataUrl,

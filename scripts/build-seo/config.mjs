@@ -5,8 +5,14 @@
 // Helpers de filtrage
 const txt = (s) => String(s ?? "").toLowerCase();
 const contient = (s, mots) => mots.some((m) => txt(s).includes(m));
-// Mot entier (évite "picard" dans "picardie", "aldi" dans "garibaldi").
-const motEntier = (s, mots) => mots.some((m) => new RegExp("(^|[^a-zà-ÿ0-9])" + m.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "([^a-zà-ÿ0-9]|$)").test(txt(s)));
+// Normalisation : minuscules, sans accents, espaces simples (insécables compris).
+const norm = (s) => String(s ?? "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[\s\u00a0]+/g, " ").trim();
+// Mot entier (évite "picard" dans "picardie", "aldi" dans "garibaldi", "leclercq" pour "leclerc"). Mots à écrire sans accent.
+const motEntier = (s, mots) => mots.some((m) => new RegExp("(^|[^a-z0-9])" + m + "([^a-z0-9]|$)").test(norm(s)));
+// Magasins U : "super u", "hyper u", "u express", "systeme u", "magasins u", "cooperative u", "enseigne u", "marche u",
+// formes collées ("superu", "systemu") et "u" seul entre deux séparateurs d'une liste d'enseignes.
+const RE_U = /(^|[^a-z0-9])((super|hyper|marche|magasins?|enseigne|cooperative|systeme|system|supermarches?|supers) ?-?u|u ?-?express|superu|hyperu|systemu|uexpress)([^a-z0-9]|$)|(^|[,;\/]) ?u ?($|[,;\/])/;
+const magasinsU = (s) => RE_U.test(norm(s));
 
 const SILOS = [
   // --- 3 piliers "liste auto" ---
@@ -27,6 +33,12 @@ const SILOS = [
     related: [
       { url: "/rappels-alimentaires/leclerc/", titre: "Rappels alimentaires chez Leclerc", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-alimentaires/carrefour/", titre: "Rappels alimentaires chez Carrefour", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/intermarche/", titre: "Rappels alimentaires chez Intermarché", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/auchan/", titre: "Rappels alimentaires chez Auchan", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/super-u/", titre: "Rappels alimentaires dans les magasins U", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/aldi/", titre: "Rappels alimentaires chez Aldi", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/lidl/", titre: "Rappels alimentaires chez Lidl", resume: "Rappels publiés sur RappelConso" },
+      { url: "/rappels-alimentaires/picard/", titre: "Rappels alimentaires chez Picard", resume: "Rappels publiés sur RappelConso" },
       { url: "/rappels-bebe-enfant/", titre: "Rappels bébé & enfant", resume: "Rappels publiés sur RappelConso" },
     ],
   },
@@ -78,7 +90,7 @@ const SILOS = [
     sujet: "produits alimentaires chez Leclerc",
     titreSujet: "Rappels de produits alimentaires chez Leclerc",
     heroImageAlt: "Veille Citoyenne — Rappels de produits alimentaires chez Leclerc",
-    filtre: (a) => a.domaine === "alimentation" && contient(a.distributeurs_raw, ["leclerc"]),
+    filtre: (a) => a.domaine === "alimentation" && motEntier(a.distributeurs_raw, ["leclerc"]),
     intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
@@ -99,7 +111,7 @@ const SILOS = [
     sujet: "produits alimentaires chez Carrefour",
     titreSujet: "Rappels de produits alimentaires chez Carrefour",
     heroImageAlt: "Veille Citoyenne — Rappels de produits alimentaires chez Carrefour",
-    filtre: (a) => a.domaine === "alimentation" && contient(a.distributeurs_raw, ["carrefour", "carrrefour"]),
+    filtre: (a) => a.domaine === "alimentation" && motEntier(a.distributeurs_raw, ["carrefour", "carrrefour"]),
     intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
@@ -120,7 +132,7 @@ const SILOS = [
     sujet: "produits alimentaires chez Auchan",
     titreSujet: "Rappels de produits alimentaires chez Auchan",
     heroImageAlt: "Veille Citoyenne — Rappels de produits alimentaires chez Auchan",
-    filtre: (a) => a.domaine === "alimentation" && motEntier(a.distributeurs_raw, ["auchan"]),
+    filtre: (a) => a.domaine === "alimentation" && motEntier(a.distributeurs_raw, ["auchan", "auchans"]),
     intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
@@ -141,7 +153,7 @@ const SILOS = [
     sujet: "produits alimentaires chez Intermarché",
     titreSujet: "Rappels de produits alimentaires chez Intermarché",
     heroImageAlt: "Veille Citoyenne — Rappels de produits alimentaires chez Intermarché",
-    filtre: (a) => a.domaine === "alimentation" && motEntier(a.distributeurs_raw, ["intermarche", "intermarché"]),
+    filtre: (a) => a.domaine === "alimentation" && motEntier(a.distributeurs_raw, ["intermarche", "intermarches", "inter marche", "inter-marche", "itm"]),
     intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
@@ -157,12 +169,12 @@ const SILOS = [
     key: "enseigne-super-u",
     slug: "/rappels-alimentaires/super-u/",
     isEnseigne: true,
-    enseigne: "Super U",
+    enseigne: "Magasins U",
     silo: { label: "Rappels alimentaires", slug: "/rappels-alimentaires/", parentLabel: "Rappels alimentaires", parentSlug: "/rappels-alimentaires/" },
-    sujet: "produits alimentaires chez Super U",
-    titreSujet: "Rappels de produits alimentaires chez Super U",
-    heroImageAlt: "Veille Citoyenne — Rappels de produits alimentaires chez Super U",
-    filtre: (a) => a.domaine === "alimentation" && motEntier(a.distributeurs_raw, ["super u", "hyper u", "u express", "systeme u", "système u"]),
+    sujet: "produits alimentaires dans les magasins U",
+    titreSujet: "Rappels de produits alimentaires dans les magasins U",
+    heroImageAlt: "Veille Citoyenne — Rappels de produits alimentaires dans les magasins U",
+    filtre: (a) => a.domaine === "alimentation" && magasinsU(a.distributeurs_raw),
     intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [
       { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr (page du 27 octobre 2025) indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." },
@@ -224,8 +236,6 @@ const SILOS = [
     sujet: "produits alimentaires chez Lidl",
     titreSujet: "Rappels de produits alimentaires chez Lidl",
     heroImageAlt: "Veille Citoyenne — Rappels de produits alimentaires chez Lidl",
-    // Lidl distribue massivement sous marques de distributeur (MDD) exclusives.
-    // Un rappel sur ces MDD est un rappel Lidl, même si "Lidl" n'est pas dans distributeurs.
     filtre: (a) => a.domaine === "alimentation" && motEntier(a.distributeurs_raw, ["lidl"]),
     intro: "Cette page liste des fiches de rappel publiées sur RappelConso, le site public des rappels de produits. Les fiches sont sélectionnées automatiquement : certaines peuvent manquer, d'autres peuvent être retenues à tort. Seule la fiche publiée sur rappel.conso.gouv.fr fait foi.",
     faq: [

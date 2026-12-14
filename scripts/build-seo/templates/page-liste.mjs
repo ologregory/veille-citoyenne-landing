@@ -109,8 +109,11 @@ export function renderPageListe({
   const dernierRappel = alertes[0]?.date_publication;
   const estPilier = `https://veillecitoyenne.fr${silo.parentSlug}` === urlPage;
   const moisAnnee = new Date().toLocaleDateString("fr-FR", { month: "long", year: "numeric" });
-  const title = `${titreSujet} : fiches RappelConso des 90 derniers jours (${moisAnnee})`;
-  const description = `${nbAlertes} fiches de rappel publiées sur RappelConso au cours des 90 derniers jours pour : ${sujet}. Sélection automatique, la fiche officielle fait foi.`;
+  const title = `${titreSujet} : fiches RappelConso sur 90 jours (${moisAnnee})`;
+  // Jour de la sélection, à l'heure de Paris : rend la fenêtre de 90 jours vraie même si la page n'est pas régénérée.
+  const jourSelection = new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris" }).format(new Date());
+  const nFiches = `${nbAlertes} ${nbAlertes > 1 ? "fiches retenues" : "fiche retenue"}`;
+  const description = `${nFiches} parmi les rappels RappelConso des 90 jours précédant le ${jourSelection} pour : ${sujet}. Sélection automatique, la fiche officielle fait foi.`;
 
   // Schemas JSON-LD empilés
   const schemas = [
@@ -317,7 +320,7 @@ ${GTM_BODY}
 <main class="content wrap">
   <div class="block">
     <div class="stats">
-      <div class="stat"><b>${nbAlertes}</b><span>fiches sur 90 jours</span></div>
+      <div class="stat"><b>${nbAlertes}</b><span>${nbAlertes > 1 ? "fiches retenues" : "fiche retenue"} sur 90 jours</span></div>
       <div class="stat"><b>${dernierRappel ? dateFr(dernierRappel) : "-"}</b><span>date de la fiche la plus récente</span></div>
     </div>
   </div>
@@ -330,7 +333,7 @@ ${GTM_BODY}
   </div>
   ` : `
   <div class="block" id="liste">
-    <h2>${trop ? `Les ${MAX_AFFICHES} fiches les plus récentes` : `Fiches des 90 derniers jours`}</h2>
+    <h2>${trop ? `Les ${MAX_AFFICHES} fiches les plus récentes` : `Fiches retenues sur 90 jours`}</h2>
     ${trop ? `<p style="font-size:.95rem;color:var(--muted);margin-bottom:12px">Les ${MAX_AFFICHES} fiches les plus récentes sont affichées ci-dessous, sur ${nbAlertes} retenues sur 90 jours. Les fiches sont consultables sur <a href="https://rappel.conso.gouv.fr/" target="_blank" rel="noopener">rappel.conso.gouv.fr</a>.</p>` : ""}
     <ul class="alerts">${alertesHtml}
     </ul>
@@ -351,7 +354,7 @@ ${GTM_BODY}
       <div class="sig-av">V</div>
       <div class="sig-meta">
         <b><a href="${esc(author.url)}">Rédaction Veille Citoyenne</a></b>
-        <span>Page générée automatiquement à partir de RappelConso${dernierRappel ? ` · fiche la plus récente : ${dateFr(dernierRappel)}` : ""}</span>
+        <span>Page générée automatiquement à partir de RappelConso · sélection arrêtée au ${jourSelection}${dernierRappel ? ` · fiche la plus récente : ${dateFr(dernierRappel)}` : ""}</span>
       </div>
     </div>
   </div>
