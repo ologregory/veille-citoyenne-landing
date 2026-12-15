@@ -17,14 +17,14 @@ const guide1 = {
   title: "Produit rappelé : ce qu'indiquent les sources officielles",
   h1: "Produit rappelé : ce qu'indiquent les sources officielles",
   h1Highlight: "sources officielles",
-  description: "Produit rappelé en votre possession ou déjà consommé : les étapes indiquées par service-public.gouv.fr, avec les sources.",
+  description: "Produit rappelé en votre possession : les étapes indiquées par service-public.gouv.fr, avec les sources.",
   eyebrow: "Rappels",
   breadcrumb: [
     { name: "Accueil", url: SITE + "/" },
     { name: "Rappels alimentaires", url: SITE + "/rappels-alimentaires/" },
     { name: "Produit rappelé", url: SITE + "/rappels-alimentaires/produit-rappele-consomme-que-faire/" },
   ],
-  lead: "Service-public.gouv.fr indique la marche à suivre lorsqu'on possède un produit rappelé. Cette page la reprend telle quelle. Elle ne donne aucun conseil médical.",
+  lead: "Service-public.gouv.fr indique la marche à suivre lorsqu'on possède un produit rappelé. Cette page en reprend les étapes. Elle ne donne aucun conseil médical.",
   heroImageUrl: SITE + "/og-image.png",
   heroImageAlt: "Veille Citoyenne",
   datePublished: NOW,
@@ -54,7 +54,7 @@ const guide1 = {
 <p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé, de conserver les preuves d'achat et d'informer son entourage." }
+    { q: "Que faire si l'on possède un produit rappelé ?", r: "Service-public.gouv.fr indique de ne plus l'utiliser, de vérifier les informations sur rappel.conso.gouv.fr, de suivre les instructions du rappel, de surveiller son état de santé en cas d'exposition ou de symptômes inhabituels, de conserver les preuves d'achat et d'informer son entourage." }
   ],
   related: [
     { url: "/rappels-alimentaires/remboursement-produit-rappele/", titre: "Remboursement d'un produit rappelé", resume: "Ce que disent les sources officielles" },
@@ -71,14 +71,14 @@ const guide2 = {
   title: "Remboursement d'un produit rappelé : ce que disent les sources officielles",
   h1: "Remboursement d'un produit rappelé : les sources officielles",
   h1Highlight: "Remboursement",
-  description: "Remboursement ou échange d'un produit rappelé : ce qu'indiquent le ministère de l'Économie, l'Institut national de la consommation et service-public.gouv.fr.",
+  description: "Remboursement ou échange d'un produit rappelé : ce qu'indiquent l'Institut national de la consommation et service-public.gouv.fr.",
   eyebrow: "Rappels",
   breadcrumb: [
     { name: "Accueil", url: SITE + "/" },
     { name: "Rappels alimentaires", url: SITE + "/rappels-alimentaires/" },
     { name: "Remboursement", url: SITE + "/rappels-alimentaires/remboursement-produit-rappele/" },
   ],
-  lead: "Les modalités de remboursement d'un produit rappelé figurent dans chaque fiche de rappel. Cette page reprend ce qu'en disent les sources officielles, sans rien y ajouter.",
+  lead: "Pour les modalités de remboursement d'un produit rappelé, l'Institut national de la consommation renvoie à la fiche de rappel. Cette page reprend ce qu'en disent les sources consultées, sans rien y ajouter.",
   heroImageUrl: SITE + "/og-image.png",
   heroImageAlt: "Veille Citoyenne",
   datePublished: NOW,
@@ -88,22 +88,18 @@ const guide2 = {
 
 <h2>Ce qu'indiquent les sources</h2>
 <p>Selon l’<a href="https://www.inc-conso.fr/content/rappels-de-produits-comment-ca-marche" target="_blank" rel="noopener">Institut national de la consommation</a>, la personne qui a acheté un produit concerné par un rappel doit soit le détruire, soit le retourner en magasin afin d'obtenir un remboursement ou un échange.</p>
-<p>La <a href="https://www.economie.gouv.fr/cedef/fiches-pratiques/retrait-rappel-produits-dangereux" target="_blank" rel="noopener">fiche pratique du ministère de l'Économie</a>, datée du 30 mars 2026, cite parmi les suites possibles le retour du produit en magasin pour remboursement et la destruction du produit selon les instructions fournies.</p>
 
 <h2>Les modalités propres à chaque rappel</h2>
 <p>L'Institut national de la consommation renvoie à la rubrique « Informations pratiques concernant le rappel » de la fiche publiée sur <a href="https://rappel.conso.gouv.fr" target="_blank" rel="noopener">RappelConso</a>.</p>
 
 <h2>Les preuves d'achat</h2>
-<p>Service-public.gouv.fr indique de conserver les preuves d'achat (ticket de caisse, emballage, photos). Le ministère de l'Économie précise qu'elles pourront servir en cas de réclamation ou de suivi.</p>
-<p>Les sources consultées n'indiquent ni délai, ni règle générale sur le remboursement sans ticket de caisse. Cette page n'en indique pas non plus.</p>
+<p>Service-public.gouv.fr indique de conserver les preuves d'achat (ticket de caisse, emballage, photos).</p>
+<p>Les deux sources consultées n'indiquent ni délai, ni règle générale sur le remboursement sans ticket de caisse. Cette page n'en indique pas non plus.</p>
 
-<h2>En cas de litige</h2>
-<p>Le ministère de l'Économie indique que des associations de consommateurs agréées peuvent apporter leur aide.</p>
 
 <h2>Sources</h2>
 <ul>
   <li>Institut national de la consommation, <a href="https://www.inc-conso.fr/content/rappels-de-produits-comment-ca-marche" target="_blank" rel="noopener">« Rappels de produits, comment ça marche ? »</a>, page consultée le 08/12/2026.</li>
-  <li>Ministère de l'Économie, <a href="https://www.economie.gouv.fr/cedef/fiches-pratiques/retrait-rappel-produits-dangereux" target="_blank" rel="noopener">fiche pratique sur le retrait et le rappel de produits dangereux</a>, datée du 30 mars 2026.</li>
   <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A18561" target="_blank" rel="noopener">« RappelConso recense les rappels de produits dangereux ou défectueux »</a>, publié le 27 octobre 2025.</li>
 </ul>
 <p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
@@ -132,7 +128,7 @@ const guide3 = {
     { name: "Accueil", url: SITE + "/" },
     { name: "Scanner un produit", url: SITE + "/guides/scanner-code-barres/" },
   ],
-  lead: "L'application Veille Citoyenne lit un code-barres avec la caméra et le cherche dans les rappels publiés en France sur RappelConso, puis dans les alertes européennes Safety Gate récentes lorsque leur code-barres est renseigné. Cette page décrit ce fonctionnement et ses limites.",
+  lead: "L'application Veille Citoyenne lit un code-barres avec la caméra et le cherche dans les rappels publiés en France sur RappelConso, puis dans le dernier rapport hebdomadaire Safety Gate lorsque le code-barres y est renseigné. Cette page décrit ce fonctionnement et ses limites.",
   heroImageUrl: SITE + "/og-image.png",
   heroImageAlt: "Veille Citoyenne",
   datePublished: NOW,
@@ -141,18 +137,20 @@ const guide3 = {
 <div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
 <h2>Les données utilisées</h2>
-<p>La DGCCRF met à disposition sur <a href="https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits" target="_blank" rel="noopener">data.gouv.fr</a> la liste des fiches de rappel publiées sur RappelConso, avec les codes-barres (GTIN) des produits. L'application construit son index de codes-barres à partir de ces données.</p>
+<p>La DGCCRF met à disposition sur <a href="https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits" target="_blank" rel="noopener">data.gouv.fr</a> la liste des fiches de rappel publiées sur RappelConso, avec les codes-barres (GTIN) des produits. L'application construit son index à partir des codes-barres valides de ces données.</p>
 
 <h2>Le fonctionnement dans l'application</h2>
-<p>L'écran de scan demande l'accès à la caméra, lit le code-barres et le cherche dans cet index. Si le code figure dans une fiche de rappel, l'application ouvre la fiche la plus récente.</p>
-<p>Si le code ne figure pas dans l'index RappelConso, l'application le cherche aussi dans les alertes européennes Safety Gate qu'elle a chargées récemment. Cette seconde recherche ne porte pas sur l'historique complet de Safety Gate et ne fonctionne que pour les alertes dont le code-barres est renseigné.</p>
+<p>L'écran de scan demande l'accès à la caméra, lit le code-barres et le cherche dans cet index. Si le code figure dans une fiche de rappel, l'application l'indique et propose d'ouvrir la fiche la plus récente.</p>
+<p>Le scan fait partie de la version Premium de l'application, ou de l'essai de 14 jours.</p>
+<p>Si le code ne figure pas dans l'index RappelConso, l'application le cherche aussi dans le dernier rapport hebdomadaire Safety Gate qu'elle a chargé. Cette seconde recherche ne porte pas sur l'historique de Safety Gate et ne fonctionne que pour les alertes dont le code-barres est renseigné.</p>
 
 <h2>Les limites</h2>
 <p>Lorsque rien n'est trouvé, l'application affiche « Aucun rappel pour ce code-barres » et précise qu'un produit rappelé peut porter un code-barres différent de celui déclaré dans le rappel.</p>
+<p>Pour un produit vendu au poids, dont le code-barres varie selon le poids, l'application affiche « Produit non vérifiable par scan ».</p>
 <p>L'absence de résultat ne garantit donc pas qu'un produit n'est pas rappelé.</p>
 
 <h2>Sans application</h2>
-<p>Le site officiel <a href="https://rappel.conso.gouv.fr" target="_blank" rel="noopener">rappel.conso.gouv.fr</a> publie une fiche pour chaque rappel. Selon service-public.gouv.fr, on y vérifie notamment la photo, le numéro de lot, la marque et le distributeur.</p>
+<p>Selon service-public.gouv.fr, on vérifie sur <a href="https://rappel.conso.gouv.fr" target="_blank" rel="noopener">rappel.conso.gouv.fr</a> la photo, le numéro de lot, la marque et le distributeur.</p>
 
 <h2>Sources</h2>
 <ul>
@@ -504,14 +502,17 @@ const guide9 = {
 <p>Pour envoyer des notifications, l'application demande l'autorisation du navigateur. Sans cette autorisation, aucune notification n'est envoyée.</p>
 
 <h2>La fréquence</h2>
-<p>L'application vérifie les nouveautés toutes les 30 minutes. Il ne s'agit pas de temps réel.</p>
+<p>Côté serveur, l'application vérifie les nouveautés toutes les 30 minutes. Il ne s'agit pas de temps réel.</p>
+
+<h2>Jusqu'au 5 janvier 2027</h2>
+<p>Du 1er décembre 2026 au 5 janvier 2027 inclus, l'application traite tous les utilisateurs comme des utilisateurs Premium. La distinction ci-dessous s'applique en dehors de cette période.</p>
 
 <h2>En version gratuite</h2>
-<p>Les notifications portent sur les rappels de produits publiés sur RappelConso. Les rappels classés au niveau le plus grave par l'application sont toujours envoyés. Les autres ne le sont que pour les catégories choisies dans l'application.</p>
+<p>Les notifications portent sur les rappels de produits publiés sur RappelConso. Si des catégories sont choisies dans l'application, seuls des rappels de ces catégories peuvent être envoyés. Si aucune catégorie n'est choisie, seuls les rappels que l'application classe au niveau le plus grave sont envoyés.</p>
 
-<h2>En version premium ou pendant l'essai de 14 jours</h2>
-<p>D'autres sources peuvent être activées une à une : médicaments (ANSM), liste noire de l'AMF, BODACC, Safety Gate, vigilance Météo-France, Vigicrues, qualité de l'air (Atmo) et pollens.</p>
-<p>Un bilan est aussi envoyé une fois par jour, en une seule notification.</p>
+<h2>En version Premium ou pendant l'essai de 14 jours</h2>
+<p>D'autres sources peuvent être activées une à une : médicaments (ANSM), liste noire de l'AMF, BODACC, Safety Gate, vigilance Météo-France, Vigicrues et qualité de l'air (Atmo).</p>
+<p>Un bilan est aussi envoyé une fois par jour, en une seule notification. Les pollens n'ont pas de notification propre : ils figurent dans ce bilan.</p>
 
 <h2>Les limites</h2>
 <p>Une notification dépend de la publication de l'information par la source officielle et de l'autorisation donnée au navigateur. L'absence de notification ne garantit pas l'absence de rappel ou d'alerte.</p>
@@ -557,7 +558,7 @@ const guide10 = {
 <p>Les conclusions de conformité sont établies au niveau de chaque prélèvement.</p>
 
 <h2>Dans l'application Veille Citoyenne</h2>
-<p>L'application interroge Hub'Eau à partir du nom de la commune et affiche les analyses des douze derniers mois du réseau de distribution trouvé. La mise à jour étant mensuelle, il ne s'agit pas de données en temps réel.</p>
+<p>L'application interroge Hub'Eau à partir du nom de la commune. Elle retient le premier réseau de distribution renvoyé pour ce nom et affiche le prélèvement le plus récent parmi les résultats des douze derniers mois. Cet écran fait partie de la version Premium de l'application, ou de l'essai de 14 jours. La mise à jour étant mensuelle, il ne s'agit pas de données en temps réel.</p>
 
 <h2>Sources</h2>
 <ul>

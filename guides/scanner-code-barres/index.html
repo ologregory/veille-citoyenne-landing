@@ -134,7 +134,7 @@ document.addEventListener('googletagmanager_removed', function() { gtag('consent
   </div>
   <div class="eyebrow">Guide</div>
   <h1>Scanner un <span class="vio">code-barres</span> pour chercher un rappel</h1>
-  <p class="lead">L&#x27;application Veille Citoyenne lit un code-barres avec la caméra et le cherche dans les rappels publiés en France sur RappelConso, puis dans les alertes européennes Safety Gate récentes lorsque leur code-barres est renseigné. Cette page décrit ce fonctionnement et ses limites.</p>
+  <p class="lead">L&#x27;application Veille Citoyenne lit un code-barres avec la caméra et le cherche dans les rappels publiés en France sur RappelConso, puis dans le dernier rapport hebdomadaire Safety Gate lorsque le code-barres y est renseigné. Cette page décrit ce fonctionnement et ses limites.</p>
 </header>
 
 <main class="content wrap">
@@ -142,18 +142,20 @@ document.addEventListener('googletagmanager_removed', function() { gtag('consent
 <div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
 <h2>Les données utilisées</h2>
-<p>La DGCCRF met à disposition sur <a href="https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits" target="_blank" rel="noopener">data.gouv.fr</a> la liste des fiches de rappel publiées sur RappelConso, avec les codes-barres (GTIN) des produits. L'application construit son index de codes-barres à partir de ces données.</p>
+<p>La DGCCRF met à disposition sur <a href="https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits" target="_blank" rel="noopener">data.gouv.fr</a> la liste des fiches de rappel publiées sur RappelConso, avec les codes-barres (GTIN) des produits. L'application construit son index à partir des codes-barres valides de ces données.</p>
 
 <h2>Le fonctionnement dans l'application</h2>
-<p>L'écran de scan demande l'accès à la caméra, lit le code-barres et le cherche dans cet index. Si le code figure dans une fiche de rappel, l'application ouvre la fiche la plus récente.</p>
-<p>Si le code ne figure pas dans l'index RappelConso, l'application le cherche aussi dans les alertes européennes Safety Gate qu'elle a chargées récemment. Cette seconde recherche ne porte pas sur l'historique complet de Safety Gate et ne fonctionne que pour les alertes dont le code-barres est renseigné.</p>
+<p>L'écran de scan demande l'accès à la caméra, lit le code-barres et le cherche dans cet index. Si le code figure dans une fiche de rappel, l'application l'indique et propose d'ouvrir la fiche la plus récente.</p>
+<p>Le scan fait partie de la version Premium de l'application, ou de l'essai de 14 jours.</p>
+<p>Si le code ne figure pas dans l'index RappelConso, l'application le cherche aussi dans le dernier rapport hebdomadaire Safety Gate qu'elle a chargé. Cette seconde recherche ne porte pas sur l'historique de Safety Gate et ne fonctionne que pour les alertes dont le code-barres est renseigné.</p>
 
 <h2>Les limites</h2>
 <p>Lorsque rien n'est trouvé, l'application affiche « Aucun rappel pour ce code-barres » et précise qu'un produit rappelé peut porter un code-barres différent de celui déclaré dans le rappel.</p>
+<p>Pour un produit vendu au poids, dont le code-barres varie selon le poids, l'application affiche « Produit non vérifiable par scan ».</p>
 <p>L'absence de résultat ne garantit donc pas qu'un produit n'est pas rappelé.</p>
 
 <h2>Sans application</h2>
-<p>Le site officiel <a href="https://rappel.conso.gouv.fr" target="_blank" rel="noopener">rappel.conso.gouv.fr</a> publie une fiche pour chaque rappel. Selon service-public.gouv.fr, on y vérifie notamment la photo, le numéro de lot, la marque et le distributeur.</p>
+<p>Selon service-public.gouv.fr, on vérifie sur <a href="https://rappel.conso.gouv.fr" target="_blank" rel="noopener">rappel.conso.gouv.fr</a> la photo, le numéro de lot, la marque et le distributeur.</p>
 
 <h2>Sources</h2>
 <ul>
