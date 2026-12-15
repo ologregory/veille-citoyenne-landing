@@ -1,0 +1,12 @@
+# Pages du silo publiées sur main (un dossier par ligne). Seuls index.html et hero.png de ces dossiers sont copiés.
+rappels-alimentaires
+rappels-alimentaires/leclerc
+rappels-alimentaires/carrefour
+rappels-alimentaires/auchan
+rappels-alimentaires/intermarche
+rappels-alimentaires/super-u
+rappels-alimentaires/aldi
+rappels-alimentaires/picard
+rappels-alimentaires/lidl
+rappels-bebe-enfant
+rappels-maison-hygiene-mode
