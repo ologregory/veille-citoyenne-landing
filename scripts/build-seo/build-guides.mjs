@@ -541,8 +541,7 @@ const guide10 = {
   eyebrow: "Eau",
   breadcrumb: [
     { name: "Accueil", url: SITE + "/" },
-    { name: "Qualité de l'eau", url: SITE + "/qualite-eau-robinet/" },
-    { name: "Ma commune", url: SITE + "/qualite-eau-robinet/ma-commune/" },
+    { name: "Eau du robinet de ma commune", url: SITE + "/qualite-eau-robinet/ma-commune/" },
   ],
   lead: "Hub'Eau diffuse les résultats du contrôle sanitaire de l'eau distribuée, commune par commune. Cette page décrit ces données et la façon dont l'application Veille Citoyenne les affiche.",
   heroImageUrl: SITE + "/og-image.png",
@@ -570,9 +569,7 @@ const guide10 = {
   faq: [
     { q: "À quelle fréquence les données Hub'Eau sur l'eau potable sont-elles mises à jour ?", r: "La page de l'API indique une mise à jour mensuelle." }
   ],
-  related: [
-    { url: "/qualite-eau-robinet/", titre: "Qualité de l'eau du robinet", resume: "Données Hub'Eau" }
-  ],
+  related: [],
   author: AUTHOR,
 };
 

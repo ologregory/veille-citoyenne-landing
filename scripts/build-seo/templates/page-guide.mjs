@@ -41,14 +41,15 @@ export function renderPageGuide({
 }) {
   const SITE = "https://veillecitoyenne.fr";
   const urlPage = SITE + slugPage;
-  const dateFr = (iso) => { const d = new Date(iso); return `${String(d.getDate()).padStart(2, "0")}/${String(d.getMonth() + 1).padStart(2, "0")}/${d.getFullYear()}`; };
+  // Jour lu dans la chaîne (AAAA-MM-JJ), sans conversion de fuseau.
+  const dateFr = (iso) => { const m = String(iso ?? "").match(/^(\d{4})-(\d{2})-(\d{2})/); return m ? `${m[3]}/${m[2]}/${m[1]}` : ""; };
 
   const schemas = [
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: breadcrumb.map((b, i) => ({ "@type": "ListItem", position: i + 1, name: b.name, item: b.url })) },
     {
       "@context": "https://schema.org", "@type": "Article", headline: title, description, url: urlPage,
-      datePublished, dateModified, inLanguage: "fr-FR",
-      author: { "@type": "Person", name: author.name, url: author.url },
+      dateModified, inLanguage: "fr-FR",
+      author: { "@type": "Organization", name: "Veille Citoyenne", url: author.url },
       publisher: { "@type": "Organization", name: "Veille Citoyenne", url: SITE + "/" },
       image: heroImageUrl, mainEntityOfPage: urlPage,
     },
@@ -64,18 +65,15 @@ ${CMP_HEAD}
 <title>${esc(title)}</title>
 <link rel="canonical" href="${esc(urlPage)}">
 <meta name="description" content="${esc(description)}">
-<meta name="author" content="${esc(author.name)}">
+<meta name="author" content="Veille Citoyenne">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta property="og:type" content="article">
+<meta property="og:type" content="website">
 <meta property="og:site_name" content="Veille Citoyenne">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${esc(urlPage)}">
 <meta property="og:image" content="${esc(heroImageUrl)}">
 <meta property="og:locale" content="fr_FR">
-<meta property="article:published_time" content="${datePublished}">
-<meta property="article:modified_time" content="${dateModified}">
-<meta property="article:author" content="${esc(author.name)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(description)}">
@@ -103,7 +101,7 @@ ${CMP_HEAD}
   .nav-links a:not(.nav-cta):hover{color:var(--ink)}
   .nav-cta{font-weight:600;border-bottom:1.5px solid var(--primary);padding-bottom:2px;color:var(--ink)}
   @media(max-width:820px){.nav-links a:not(.nav-cta){display:none}}
-  .page-hero{padding:72px 0 36px}
+  .page-hero{padding:72px 26px 36px}
   .crumb{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;color:var(--muted);margin-bottom:22px;font-weight:500;flex-wrap:wrap}
   .crumb a:hover{color:var(--primary)}
   .crumb .arr{color:var(--primary)}
@@ -111,7 +109,7 @@ ${CMP_HEAD}
   .page-hero h1{font-size:clamp(2rem,5.6vw,3.2rem);font-weight:700;letter-spacing:-.03em}
   .page-hero h1 .vio{color:var(--primary)}
   .page-hero .lead{font-size:1.14rem;color:var(--muted);max-width:54ch;margin-top:20px;line-height:1.6}
-  .content{padding:14px 0 80px}
+  .content{padding:14px 26px 80px}
   .content h2{font-size:1.5rem;margin:40px 0 16px;letter-spacing:-.02em;padding-top:14px;border-top:1px solid var(--line)}
   .content h2:first-child{border-top:none;padding-top:0;margin-top:0}
   .content h3{font-size:1.14rem;margin:26px 0 10px;letter-spacing:-.01em}
@@ -188,13 +186,13 @@ ${contentHtml}
   <div class="sig-av">V</div>
   <div class="sig-meta">
     <b><a href="${esc(author.url)}">${esc(author.name)}</a></b>
-    <span>Publié le ${dateFr(datePublished)} · mis à jour le ${dateFr(dateModified)}</span>
+    <span>Faits vérifiés le ${dateFr(dateModified)} à partir des sources listées sur cette page</span>
   </div>
 </div>
 
 <div class="endcta">
-  <h3>L'app qui surveille les rappels pour vous</h3>
-  <p>Notifications push, scanner de code-barres, 17 sources officielles agrégées.</p>
+  <h3>L'application Veille Citoyenne</h3>
+  <p>L'application Veille Citoyenne affiche les fiches de rappel publiées sur RappelConso.</p>
   <a class="btn-ink" href="/#telecharger" onclick="dataLayer.push({event:'cta_download_click',page:location.pathname,position:'endcta'})">Télécharger l'application</a>
 </div>
 
@@ -218,7 +216,7 @@ ${related && related.length ? `
     <div class="foot-top">
       <div>
         <div class="foot-brand">Veille Citoyenne</div>
-        <p class="foot-tag">L'application qui rend les alertes officielles visibles et accessibles &agrave; tous. Sans donn&eacute;e, sans publicit&eacute;.</p>
+        <p class="foot-tag">L'application qui rend les alertes officielles visibles et accessibles &agrave; tous. Aucune donn&eacute;e revendue, sans publicit&eacute;.</p>
       </div>
       <div class="foot-col"><h4>Informations</h4><a href="/qui-sommes-nous.html">Qui sommes-nous</a><a href="/mission.html">Notre mission</a><a href="/comment-ca-marche.html">Comment &ccedil;a marche</a><a href="/#contact">Nous contacter</a></div>
       <div class="foot-col"><h4>Application</h4><a href="/#telecharger">T&eacute;l&eacute;charger</a><a href="/#fonctionnalites">Fonctionnalit&eacute;s</a><a href="/#tarifs">Tarifs</a><a href="/#faq">FAQ</a></div>
