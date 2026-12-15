@@ -28,9 +28,8 @@ const guide1 = {
   heroImageUrl: SITE + "/og-image.png",
   heroImageAlt: "Veille Citoyenne",
   datePublished: NOW,
-  dateModified: "2026-12-08T17:00:00+01:00",
+  dateModified: "2026-12-15T12:00:00+01:00",
   contentHtml: `
-<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
 <h2>Les étapes indiquées par service-public.gouv.fr</h2>
 <p>Dans une <a href="https://www.service-public.gouv.fr/particuliers/actualites/A18561" target="_blank" rel="noopener">page publiée le 27 octobre 2025</a>, service-public.gouv.fr indique, pour une personne qui possède un produit rappelé :</p>
@@ -49,7 +48,7 @@ const guide1 = {
 <h2>Sources</h2>
 <ul>
   <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A18561" target="_blank" rel="noopener">« RappelConso recense les rappels de produits dangereux ou défectueux »</a>, publié le 27 octobre 2025.</li>
-  <li>Institut national de la consommation, <a href="https://www.inc-conso.fr/content/rappels-de-produits-comment-ca-marche" target="_blank" rel="noopener">« Rappels de produits, comment ça marche ? »</a>, page consultée le 08/12/2026.</li>
+  <li>Institut national de la consommation, <a href="https://www.inc-conso.fr/content/rappels-de-produits-comment-ca-marche" target="_blank" rel="noopener">« Rappels de produits, comment ça marche ? »</a>, page consultée le 15/12/2026.</li>
 </ul>
 <p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
@@ -82,9 +81,8 @@ const guide2 = {
   heroImageUrl: SITE + "/og-image.png",
   heroImageAlt: "Veille Citoyenne",
   datePublished: NOW,
-  dateModified: "2026-12-08T17:00:00+01:00",
+  dateModified: "2026-12-15T12:00:00+01:00",
   contentHtml: `
-<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
 <h2>Ce qu'indiquent les sources</h2>
 <p>Selon l’<a href="https://www.inc-conso.fr/content/rappels-de-produits-comment-ca-marche" target="_blank" rel="noopener">Institut national de la consommation</a>, la personne qui a acheté un produit concerné par un rappel doit soit le détruire, soit le retourner en magasin afin d'obtenir un remboursement ou un échange.</p>
@@ -99,7 +97,7 @@ const guide2 = {
 
 <h2>Sources</h2>
 <ul>
-  <li>Institut national de la consommation, <a href="https://www.inc-conso.fr/content/rappels-de-produits-comment-ca-marche" target="_blank" rel="noopener">« Rappels de produits, comment ça marche ? »</a>, page consultée le 08/12/2026.</li>
+  <li>Institut national de la consommation, <a href="https://www.inc-conso.fr/content/rappels-de-produits-comment-ca-marche" target="_blank" rel="noopener">« Rappels de produits, comment ça marche ? »</a>, page consultée le 15/12/2026.</li>
   <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A18561" target="_blank" rel="noopener">« RappelConso recense les rappels de produits dangereux ou défectueux »</a>, publié le 27 octobre 2025.</li>
 </ul>
 <p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
@@ -132,9 +130,8 @@ const guide3 = {
   heroImageUrl: SITE + "/og-image.png",
   heroImageAlt: "Veille Citoyenne",
   datePublished: NOW,
-  dateModified: "2026-12-08T17:00:00+01:00",
+  dateModified: "2026-12-15T12:00:00+01:00",
   contentHtml: `
-<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
 <h2>Les données utilisées</h2>
 <p>La DGCCRF met à disposition sur <a href="https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits" target="_blank" rel="noopener">data.gouv.fr</a> la liste des fiches de rappel publiées sur RappelConso, avec les codes-barres (GTIN) des produits. L'application construit son index à partir des codes-barres valides de ces données.</p>
@@ -156,7 +153,7 @@ const guide3 = {
 <ul>
   <li>DGCCRF, <a href="https://www.data.gouv.fr/datasets/rappelconso-v2-rappels-de-produits" target="_blank" rel="noopener">jeu de données « RappelConso V2, rappels de produits »</a> sur data.gouv.fr.</li>
   <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A18561" target="_blank" rel="noopener">« RappelConso recense les rappels de produits dangereux ou défectueux »</a>, publié le 27 octobre 2025.</li>
-  <li>Code de l'application Veille Citoyenne, lu le 08/12/2026.</li>
+  <li>Code de l'application Veille Citoyenne, lu le 15/12/2026.</li>
 </ul>
 <p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
@@ -164,6 +161,7 @@ const guide3 = {
     { q: "Un scan sans résultat garantit-il que le produit n'est pas rappelé ?", r: "Non. L'application précise qu'un produit rappelé peut porter un code-barres différent de celui déclaré dans le rappel." }
   ],
   related: [
+    { url: "/guides/activer-notifications-rappels/", titre: "Notifications de Veille Citoyenne", resume: "Fonctionnement" },
     { url: "/rappels-alimentaires/produit-rappele-consomme-que-faire/", titre: "Produit rappelé", resume: "Les étapes indiquées par service-public.gouv.fr" },
     { url: "/rappels-alimentaires/", titre: "Rappels alimentaires", resume: "Rappels publiés sur RappelConso" }
   ],
@@ -432,44 +430,48 @@ const guide8 = {
   heroImageUrl: SITE + "/og-image.png",
   heroImageAlt: "Veille Citoyenne — Arnaques financières",
   datePublished: NOW,
-  dateModified: "2026-12-08T16:00:00+01:00",
+  dateModified: "2026-12-15T12:00:00+01:00",
   contentHtml: `
-<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
 <h2>Ce que contiennent les listes noires de l'AMF</h2>
 <p>Selon la <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">page « Listes noires et mises en garde » de l'AMF</a>, la liste répertorie les acteurs figurant sur les listes noires, ceux qui ont fait l'objet d'une mise en garde publiée par l'AMF, et ceux qui usurpent un acteur régulé. L'AMF y propose de télécharger six listes noires thématiques.</p>
 <p>Pour les produits bancaires (livrets, crédits, moyens de paiement) et d'assurance, la même page renvoie aux listes noires du site Assurance Banque Épargne Info Service.</p>
 
 <h2>Une société absente de la liste n'est pas pour autant autorisée</h2>
-<p>La page de l'AMF précise que si la société recherchée ne figure pas sur les listes noires, il faut tout de même vérifier qu'elle dispose des autorisations nécessaires pour exercer en France. Dans ses communiqués, l'AMF indique que ces listes sont mises à jour régulièrement mais n'ont pas vocation à être complètes.</p>
+<p>La page de l'AMF précise que si la société recherchée ne figure pas sur les listes noires, il faut tout de même vérifier qu'elle dispose des autorisations nécessaires pour exercer en France. Elle indique que ces listes sont mises à jour régulièrement mais ne peuvent pas être exhaustives.</p>
 
 <h2>Où vérifier une autorisation</h2>
-<p>La <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/faire-les-verifications" target="_blank" rel="noopener">page « Vérifier une autorisation » de l'AMF</a> renvoie vers deux registres :</p>
+<p>La <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/faire-les-verifications" target="_blank" rel="noopener">page « Vérifier une autorisation » de l'AMF</a> renvoie notamment vers deux registres :</p>
 <ul>
   <li><a href="https://www.regafi.fr" target="_blank" rel="noopener">Regafi</a>, pour vérifier si un prestataire de services d'investissement est agréé ;</li>
   <li><a href="https://www.orias.fr" target="_blank" rel="noopener">Orias</a>, pour vérifier si un conseiller en investissements financiers est habilité.</li>
 </ul>
 <p>L'AMF met en garde contre les usurpations d'identité : des escrocs se font passer pour des acteurs inscrits sur Regafi.</p>
-<p>En cas de doute, l'AMF invite à contacter Épargne Info Service au 01 53 45 62 00.</p>
+<p>En cas de doute ou de question, la page de l'AMF indique de contacter AMF Épargne Info Service au 01 53 45 62 00.</p>
 
 <h2>Dans l'application Veille Citoyenne</h2>
 <p>L'application reprend la liste noire de l'AMF publiée en données ouvertes sur data.gouv.fr. Comme la liste d'origine, elle n'est pas exhaustive.</p>
 
 <h2>Sources</h2>
 <ul>
-  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">Listes noires et mises en garde</a>, page consultée le 08/12/2026.</li>
-  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/faire-les-verifications" target="_blank" rel="noopener">Vérifier une autorisation</a>, page consultée le 08/12/2026.</li>
-  <li>AMF, <a href="https://www.amf-france.org/fr/actualites-publications/actualites/protection-des-epargnants-lamf-facilite-la-consultation-des-mises-en-garde-et-listes-noires-par-les" target="_blank" rel="noopener">actualité du 27 mai 2019 sur le tableau unique des listes noires</a>.</li>
+  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">Listes noires et mises en garde</a>, page consultée le 15/12/2026.</li>
+  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/faire-les-verifications" target="_blank" rel="noopener">Vérifier une autorisation</a>, page datée du 27 juillet 2026.</li>
+  <li>Code de l'application Veille Citoyenne, lu le 15/12/2026.</li>
 </ul>
 <p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Une société absente de la liste noire de l'AMF est-elle fiable ?", r: "Pas nécessairement. L'AMF indique que si une société ne figure pas sur ses listes noires, il faut tout de même vérifier qu'elle dispose des autorisations nécessaires pour exercer en France, et que ces listes n'ont pas vocation à être complètes." },
-    { q: "Où vérifier qu'un intermédiaire financier est autorisé ?", r: "L'AMF renvoie vers le registre Regafi pour les prestataires de services d'investissement et vers le registre de l'Orias pour les conseillers en investissements financiers." }
+    { q: "Une société absente de la liste noire de l'AMF est-elle autorisée ?", r: "Pas nécessairement. L'AMF indique que si une société ne figure pas sur ses listes noires, il faut tout de même vérifier qu'elle dispose des autorisations nécessaires pour exercer en France, et que ces listes ne peuvent pas être exhaustives." },
+    { q: "Où vérifier qu'un intermédiaire financier est autorisé ?", r: "L'AMF renvoie notamment vers le registre Regafi pour les prestataires de services d'investissement et vers le registre de l'Orias pour les conseillers en investissements financiers." }
   ],
   related: [
     { url: "/arnaques-finances/verifier-societe-autorisee/", titre: "Vérifier une autorisation", resume: "Regafi et Orias" },
     { url: "/arnaques-finances/crypto/", titre: "Crypto-actifs", resume: "Liste noire et liste blanche" },
+    { url: "/arnaques-finances/sms-frauduleux/", titre: "SMS frauduleux", resume: "Le 33700" },
+    { url: "/arnaques-finances/faux-conseiller-bancaire/", titre: "Faux conseiller bancaire", resume: "La définition officielle" },
+    { url: "/arnaques-finances/sentimentale/", titre: "Arnaque aux sentiments", resume: "Ce que dit service-public.gouv.fr" },
+    { url: "/arnaques-finances/cpf/", titre: "Démarchage CPF", resume: "La loi du 19 décembre 2022" },
+    { url: "/arnaques-finances/antai-fausse-amende/", titre: "Faux messages d'amende", resume: "Le site officiel de paiement" },
     { url: "/arnaques-finances/victime-que-faire/", titre: "Victime d'une escroquerie", resume: "Démarches officielles" }
   ],
   author: AUTHOR,
@@ -494,9 +496,8 @@ const guide9 = {
   heroImageUrl: SITE + "/og-image.png",
   heroImageAlt: "Veille Citoyenne",
   datePublished: NOW,
-  dateModified: "2026-12-08T17:00:00+01:00",
+  dateModified: "2026-12-15T12:00:00+01:00",
   contentHtml: `
-<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
 <h2>L'autorisation</h2>
 <p>Pour envoyer des notifications, l'application demande l'autorisation du navigateur. Sans cette autorisation, aucune notification n'est envoyée.</p>
@@ -519,7 +520,7 @@ const guide9 = {
 
 <h2>Sources</h2>
 <ul>
-  <li>Code de l'application Veille Citoyenne, lu le 08/12/2026.</li>
+  <li>Code de l'application Veille Citoyenne, lu le 15/12/2026.</li>
 </ul>
 <p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
@@ -527,6 +528,7 @@ const guide9 = {
     { q: "Les notifications fonctionnent-elles sans autorisation ?", r: "Non. L'application demande l'autorisation du navigateur avant d'envoyer des notifications." }
   ],
   related: [
+    { url: "/qualite-eau-robinet/ma-commune/", titre: "Eau du robinet de ma commune", resume: "Les données Hub'Eau" },
     { url: "/guides/scanner-code-barres/", titre: "Scanner un code-barres", resume: "Fonctionnement et limites" },
     { url: "/rappels-alimentaires/", titre: "Rappels alimentaires", resume: "Rappels publiés sur RappelConso" }
   ],
@@ -548,9 +550,8 @@ const guide10 = {
   heroImageUrl: SITE + "/og-image.png",
   heroImageAlt: "Veille Citoyenne",
   datePublished: NOW,
-  dateModified: "2026-12-08T17:00:00+01:00",
+  dateModified: "2026-12-15T12:00:00+01:00",
   contentHtml: `
-<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
 <h2>Ce que contiennent les données</h2>
 <p>Selon la <a href="https://hubeau.eaufrance.fr/page/api-qualite-eau-potable" target="_blank" rel="noopener">page de l'API « Qualité de l'eau potable » de Hub'Eau</a>, les données portent sur les résultats du contrôle sanitaire de l'eau distribuée, commune par commune. Elles comprennent les prélèvements, les résultats d'analyses et les liens entre communes et unités de distribution.</p>
@@ -562,8 +563,8 @@ const guide10 = {
 
 <h2>Sources</h2>
 <ul>
-  <li>Hub'Eau, <a href="https://hubeau.eaufrance.fr/page/api-qualite-eau-potable" target="_blank" rel="noopener">API « Qualité de l'eau potable »</a>, page consultée le 08/12/2026.</li>
-  <li>Code de l'application Veille Citoyenne, lu le 08/12/2026.</li>
+  <li>Hub'Eau, <a href="https://hubeau.eaufrance.fr/page/api-qualite-eau-potable" target="_blank" rel="noopener">API « Qualité de l'eau potable »</a>, page consultée le 15/12/2026.</li>
+  <li>Code de l'application Veille Citoyenne, lu le 15/12/2026.</li>
 </ul>
 <p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
@@ -638,50 +639,40 @@ function makeArnaqueGuide({ slug, title, h1, h1Highlight, description, eyebrow =
     slugPage: slug, title, h1, h1Highlight, description, eyebrow,
     breadcrumb: [{ name: "Accueil", url: SITE + "/" }, { name: "Arnaques financières", url: SITE + "/arnaques-finances/" }, { name: crumbLabel, url: SITE + slug }],
     lead, heroImageUrl: SITE + "/og-image.png", heroImageAlt: "Veille Citoyenne — " + title,
-    datePublished: NOW, dateModified: NOW,
+    datePublished: NOW, dateModified: "2026-12-15T12:00:00+01:00",
     contentHtml, faq, related, author: AUTHOR,
   };
 }
 
 const guide12 = makeArnaqueGuide({
   slug: "/arnaques-finances/sentimentale/",
-  title: "Arnaque aux sentiments : ce que disent les sources officielles",
-  h1: "Arnaque aux sentiments : les sources officielles",
+  title: "Arnaque aux sentiments : ce que dit service-public.gouv.fr",
+  h1: "Arnaque aux sentiments : ce que dit service-public.gouv.fr",
   h1Highlight: "sentiments",
-  description: "Arnaque aux sentiments : définition, signalement et plainte en ligne, d'après service-public.gouv.fr et le ministère de l'Économie.",
+  description: "Arnaque aux sentiments : définition et plainte en ligne sous conditions, d'après service-public.gouv.fr.",
   eyebrow: "Arnaques",
   crumbLabel: "Arnaque aux sentiments",
-  lead: "Service-public.gouv.fr définit l'escroquerie aux sentiments et indique comment porter plainte. Cette page reprend ce que disent les sources officielles, datées et attribuées.",
+  lead: "Service-public.gouv.fr définit l'escroquerie aux sentiments et indique comment porter plainte. Cette page reprend ce que dit cette fiche, datée et attribuée.",
   contentHtml: `
-<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
 <h2>La définition officielle</h2>
-<p>Selon <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34928/0_0_1_0_1?idFicheParent=F34124" target="_blank" rel="noopener">service-public.gouv.fr</a> (fiche vérifiée le 10 novembre 2026), l'escroquerie aux sentiments est une infraction : un individu malveillant aborde une personne, généralement sur un service de communication en ligne, et lui exprime des sentiments amoureux ou amicaux afin de la tromper pour obtenir de l'argent ou ses informations bancaires.</p>
+<p>Selon <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34928/0_0_1_0_1?idFicheParent=F34124" target="_blank" rel="noopener">service-public.gouv.fr</a> (fiche vérifiée le 10 novembre 2026), l'escroquerie aux sentiments est une infraction : un individu malveillant aborde une personne, généralement sur un service de communication en ligne, et lui exprime des sentiments amoureux ou amicaux pour obtenir quelque chose en retour, par exemple de l'argent.</p>
 
-<h2>Ce qu'indique le ministère de l'Économie</h2>
-<p>Dans une <a href="https://www.economie.gouv.fr/particuliers/mes-droits-conso/eviter-les-arnaques/arnaque-sentimentale-en-ligne-brouteur-comment-les-reperer-et-sen-proteger" target="_blank" rel="noopener">page datée du 2 septembre 2026</a>, le ministère de l'Économie indique, pour une personne qui réalise qu'elle est victime :</p>
-<ul>
-  <li>rompre tout contact avec l'escroc, sans supprimer les preuves (messages, courriels, justificatifs de transfert d'argent, captures d'écran du profil) ;</li>
-  <li>signaler le profil auprès du site de rencontre ou du réseau social ;</li>
-  <li>signaler l'arnaque sur la plateforme <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">Pharos</a> ;</li>
-  <li>déposer plainte.</li>
-</ul>
-
-<h2>La plainte en ligne</h2>
-<p>Service-public.gouv.fr indique qu'une victime d'escroquerie aux sentiments peut déposer plainte en ligne depuis la plateforme THESEE. La démarche diffère selon que l'escroquerie s'accompagne ou non d'un chantage en ligne.</p>
+<h2>La plainte en ligne, sous conditions</h2>
+<p>La même fiche indique qu'une victime peut déposer plainte en ligne depuis la plateforme THESEE lorsque la relation est restée virtuelle et qu'une demande d'argent a été faite. Dans les autres cas, la plainte se dépose sur place ou par courrier.</p>
+<p>Pour une personne mineure, la fiche prévoit un signalement et non une plainte en ligne. La démarche diffère aussi lorsque l'escroquerie s'accompagne d'un chantage en ligne.</p>
 <p>Le ministère de la Justice indique le numéro d'Info Escroqueries : 0 805 805 817, appel gratuit depuis la France, du lundi au vendredi de 9 h à 18 h 30.</p>
 
 <h2>Sources</h2>
 <ul>
   <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34928/0_0_1_0_1?idFicheParent=F34124" target="_blank" rel="noopener">fiche « Arnaque aux sentiments : escroquerie, chantage, sextorsion »</a>, vérifiée le 10 novembre 2026.</li>
-  <li>Ministère de l'Économie, <a href="https://www.economie.gouv.fr/particuliers/mes-droits-conso/eviter-les-arnaques/arnaque-sentimentale-en-ligne-brouteur-comment-les-reperer-et-sen-proteger" target="_blank" rel="noopener">page sur l'arnaque sentimentale en ligne</a>, datée du 2 septembre 2026.</li>
-  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Arnaque, fraude, escroquerie »</a>, consultée le 08/12/2026.</li>
+  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Je suis victime d'arnaque, de fraude et d'escroquerie »</a>, mise à jour le 19 décembre 2025.</li>
 </ul>
 <p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
     { q: "L'arnaque aux sentiments est-elle une infraction ?", r: "Oui. Service-public.gouv.fr indique que l'escroquerie aux sentiments est une infraction." },
-    { q: "Peut-on porter plainte en ligne ?", r: "Oui. Service-public.gouv.fr indique qu'une victime d'escroquerie aux sentiments peut déposer plainte en ligne depuis la plateforme THESEE." }
+    { q: "Peut-on porter plainte en ligne ?", r: "Oui, sous conditions. Service-public.gouv.fr indique que la plainte en ligne depuis la plateforme THESEE est possible lorsque la relation est restée virtuelle et qu'une demande d'argent a été faite." }
   ],
   related: [
     { url: "/arnaques-finances/", titre: "Arnaques financières", resume: "Listes noires de l'AMF" },
@@ -691,37 +682,37 @@ const guide12 = makeArnaqueGuide({
 
 const guide13 = makeArnaqueGuide({
   slug: "/arnaques-finances/antai-fausse-amende/",
-  title: "Faux messages d'amende : ce que disent les services officiels",
-  h1: "Faux messages d'amende : les adresses officielles",
-  h1Highlight: "officielles",
-  description: "Faux SMS et courriels d'amende : le site officiel de paiement et les moyens de signalement indiqués par les services de l'État.",
+  title: "Faux messages d'amende : le site officiel de paiement",
+  h1: "Faux messages d'amende : le site officiel de paiement",
+  h1Highlight: "officiel",
+  description: "Faux SMS et courriels d'amende : le site officiel de paiement et les moyens de signalement indiqués par le service amendes.gouv.fr.",
   eyebrow: "Arnaques",
   crumbLabel: "Faux messages d'amende",
-  lead: "Des messages frauduleux se font passer pour l'Agence nationale de traitement automatisé des infractions (ANTAI). Cette page reprend ce qu'indiquent les services de l'État sur le site officiel de paiement et sur le signalement.",
+  lead: "Cette page reprend ce qu'a indiqué le service amendes.gouv.fr, dans une réponse publiée le 9 novembre 2023 sur la plateforme Services Publics+, à propos des messages de paiement d'amende reçus par SMS ou par courriel.",
   contentHtml: `
-<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
 <h2>Le site officiel de paiement</h2>
-<p>Dans une <a href="https://www.plus.transformation.gouv.fr/experiences/4190216_paiement-amendes" target="_blank" rel="noopener">réponse publiée sur la plateforme Services Publics+</a>, le service amendes.gouv.fr indique que si le lien de paiement reçu par SMS ou par courriel ne redirige pas vers l'unique site officiel de paiement des amendes, www.amendes.gouv.fr, l'expéditeur du message n'est pas l'ANTAI.</p>
+<p>Dans une <a href="https://www.plus.transformation.gouv.fr/experiences/4190216_paiement-amendes" target="_blank" rel="noopener">réponse publiée le 9 novembre 2023 sur la plateforme Services Publics+</a>, signée pour la direction générale des finances publiques, le service amendes.gouv.fr indique que si le lien de paiement reçu par SMS ou par courriel ne redirige pas vers l'unique site officiel de paiement des amendes, www.amendes.gouv.fr, l'expéditeur du message n'est pas l'Agence nationale de traitement automatisé des infractions (ANTAI).</p>
+<p>La plateforme signale que cette réponse a plus d'un an et peut ne plus être à jour.</p>
 
 <h2>Le signalement</h2>
 <p>La même réponse indique de transférer le message au 33700, la plateforme de signalement des spams vocaux et SMS, et de signaler le site frauduleux sur <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">internet-signalement.gouv.fr</a>.</p>
 
 <h2>En cas d'escroquerie</h2>
-<p>Selon service-public.gouv.fr, une victime d'escroquerie peut déposer plainte à la police, à la gendarmerie, ou par courrier auprès du procureur ; pour certaines escroqueries, la plainte peut être déposée en ligne. Le service en ligne THESEE permet de savoir si la plainte en ligne est possible (fiche « Escroquerie », vérifiée le 28 mai 2025).</p>
+<p>Selon service-public.gouv.fr (fiche « Escroquerie », vérifiée le 27 novembre 2026), une victime d'escroquerie peut déposer plainte à la police, à la gendarmerie, ou par courrier auprès du procureur. Pour certaines escroqueries, la plainte peut être déposée en ligne : le service en ligne THESEE permet de savoir si c'est possible.</p>
 <p>Le ministère de la Justice indique le numéro d'Info Escroqueries : 0 805 805 817, appel gratuit depuis la France, du lundi au vendredi de 9 h à 18 h 30.</p>
 
 <h2>Sources</h2>
 <ul>
-  <li>Services Publics+, <a href="https://www.plus.transformation.gouv.fr/experiences/4190216_paiement-amendes" target="_blank" rel="noopener">réponse du service amendes.gouv.fr à un usager</a>, consultée le 08/12/2026.</li>
-  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A16378" target="_blank" rel="noopener">fiche « Escroquerie »</a>, vérifiée le 28 mai 2025, et <a href="https://www.service-public.gouv.fr/particuliers/actualites/A15295" target="_blank" rel="noopener">page sur le dépôt de plainte pour escroquerie</a>.</li>
-  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Arnaque, fraude, escroquerie »</a>, consultée le 08/12/2026.</li>
+  <li>Services Publics+, <a href="https://www.plus.transformation.gouv.fr/experiences/4190216_paiement-amendes" target="_blank" rel="noopener">réponse du service amendes.gouv.fr à un usager</a>, publiée le 9 novembre 2023.</li>
+  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1520" target="_blank" rel="noopener">fiche « Escroquerie »</a>, vérifiée le 27 novembre 2026.</li>
+  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Je suis victime d'arnaque, de fraude et d'escroquerie »</a>, mise à jour le 19 décembre 2025.</li>
 </ul>
 <p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Quel est le site officiel pour payer une amende ?", r: "Le service amendes.gouv.fr indique que l'unique site officiel de paiement des amendes est www.amendes.gouv.fr." },
-    { q: "Où signaler un faux SMS d'amende ?", r: "Le service amendes.gouv.fr indique de transférer le message au 33700 et de signaler le site frauduleux sur internet-signalement.gouv.fr." }
+    { q: "Quel est le site officiel pour payer une amende ?", r: "Dans une réponse du 9 novembre 2023, le service amendes.gouv.fr indique que l'unique site officiel de paiement des amendes est www.amendes.gouv.fr." },
+    { q: "Où signaler un faux SMS d'amende ?", r: "Dans la même réponse, le service amendes.gouv.fr indique de transférer le message au 33700 et de signaler le site frauduleux sur internet-signalement.gouv.fr." }
   ],
   related: [
     { url: "/arnaques-finances/", titre: "Arnaques financières", resume: "Listes noires de l'AMF" },
@@ -735,32 +726,33 @@ const guide14 = makeArnaqueGuide({
   title: "Démarchage CPF : ce que dit la loi du 19 décembre 2022",
   h1: "Démarchage CPF : ce que dit la loi",
   h1Highlight: "loi",
-  description: "Compte personnel de formation : la loi du 19 décembre 2022 interdit le démarchage des titulaires. Ce que dit le texte, avec les sources.",
+  description: "Compte personnel de formation : la loi du 19 décembre 2022 interdit le démarchage des titulaires, sauf pour une formation en cours. Ce qu'en dit vie-publique.fr.",
   eyebrow: "Arnaques",
   crumbLabel: "Démarchage CPF",
-  lead: "La loi du 19 décembre 2022 vise à lutter contre la fraude au compte personnel de formation (CPF) et interdit le démarchage de ses titulaires. Cette page reprend ce qu'en disent les sources officielles.",
+  lead: "La loi du 19 décembre 2022 vise à lutter contre la fraude au compte personnel de formation (CPF) et interdit le démarchage de ses titulaires. Cette page reprend ce qu'en dit vie-publique.fr.",
   contentHtml: `
-<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
 <h2>Ce que dit la loi</h2>
-<p>Selon <a href="https://www.vie-publique.fr/loi/286642-loi-fraude-cpf-compte-personnel-de-formation" target="_blank" rel="noopener">vie-publique.fr</a>, la loi visant à lutter contre la fraude au compte personnel de formation et à interdire le démarchage de ses titulaires a été promulguée le 19 décembre 2022 et publiée au Journal officiel du 20 décembre 2022. Elle a pour objectif de mieux lutter contre le démarchage abusif et la fraude dans l'utilisation du CPF.</p>
-<p>La direction des affaires juridiques du ministère de l'Économie précise que cette loi, n° 2022-1587, prohibe tout démarchage ou prospection commerciale des titulaires d'un CPF par téléphone, SMS, courrier électronique ou sur un réseau social.</p>
+<p>Selon <a href="https://www.vie-publique.fr/loi/286642-loi-fraude-cpf-compte-personnel-de-formation" target="_blank" rel="noopener">vie-publique.fr</a>, la loi n° 2022-1587 visant à lutter contre la fraude au compte personnel de formation et à interdire le démarchage de ses titulaires a été promulguée le 19 décembre 2022 et publiée au Journal officiel du 20 décembre 2022.</p>
+<p>La même page indique que la loi interdit le démarchage des titulaires d'un CPF par téléphone, par SMS, par courriel ou sur les réseaux sociaux.</p>
+
+<h2>L'exception prévue</h2>
+<p>Vie-publique.fr précise que le démarchage reste permis au titre d'une action de formation en cours entre le titulaire du compte et l'organisme de formation.</p>
 
 <h2>En cas d'escroquerie</h2>
-<p>Selon service-public.gouv.fr, une victime d'escroquerie peut déposer plainte à la police, à la gendarmerie, ou par courrier auprès du procureur ; pour certaines escroqueries, la plainte peut être déposée en ligne. Le service en ligne THESEE permet de savoir si la plainte en ligne est possible (fiche « Escroquerie », vérifiée le 28 mai 2025).</p>
+<p>Selon service-public.gouv.fr (fiche « Escroquerie », vérifiée le 27 novembre 2026), une victime d'escroquerie peut déposer plainte à la police, à la gendarmerie, ou par courrier auprès du procureur. Pour certaines escroqueries, la plainte peut être déposée en ligne : le service en ligne THESEE permet de savoir si c'est possible.</p>
 <p>Le ministère de la Justice indique le numéro d'Info Escroqueries : 0 805 805 817, appel gratuit depuis la France, du lundi au vendredi de 9 h à 18 h 30.</p>
 
 <h2>Sources</h2>
 <ul>
-  <li>Vie-publique.fr, <a href="https://www.vie-publique.fr/loi/286642-loi-fraude-cpf-compte-personnel-de-formation" target="_blank" rel="noopener">« Loi du 19 décembre 2022 visant à lutter contre la fraude au compte personnel de formation »</a>.</li>
-  <li>Ministère de l'Économie, direction des affaires juridiques, <a href="https://www.economie.gouv.fr/node/3219485" target="_blank" rel="noopener">lettre du 12 janvier 2023</a>.</li>
-  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A16378" target="_blank" rel="noopener">fiche « Escroquerie »</a>, vérifiée le 28 mai 2025, et <a href="https://www.service-public.gouv.fr/particuliers/actualites/A15295" target="_blank" rel="noopener">page sur le dépôt de plainte pour escroquerie</a>.</li>
-  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Arnaque, fraude, escroquerie »</a>, consultée le 08/12/2026.</li>
+  <li>Vie-publique.fr, <a href="https://www.vie-publique.fr/loi/286642-loi-fraude-cpf-compte-personnel-de-formation" target="_blank" rel="noopener">« Loi du 19 décembre 2022 visant à lutter contre la fraude au compte personnel de formation »</a>, page consultée le 15/12/2026.</li>
+  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1520" target="_blank" rel="noopener">fiche « Escroquerie »</a>, vérifiée le 27 novembre 2026.</li>
+  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Je suis victime d'arnaque, de fraude et d'escroquerie »</a>, mise à jour le 19 décembre 2025.</li>
 </ul>
 <p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Le démarchage téléphonique pour le CPF est-il autorisé ?", r: "Non. Selon la direction des affaires juridiques du ministère de l'Économie, la loi n° 2022-1587 du 19 décembre 2022 prohibe tout démarchage ou prospection commerciale des titulaires d'un CPF par téléphone, SMS, courrier électronique ou sur un réseau social." }
+    { q: "Le démarchage téléphonique pour le CPF est-il autorisé ?", r: "Non, sauf exception. Selon vie-publique.fr, la loi du 19 décembre 2022 interdit le démarchage des titulaires d'un CPF par téléphone, par SMS, par courriel ou sur les réseaux sociaux. Il reste permis au titre d'une action de formation en cours." }
   ],
   related: [
     { url: "/arnaques-finances/", titre: "Arnaques financières", resume: "Listes noires de l'AMF" },
@@ -770,48 +762,44 @@ const guide14 = makeArnaqueGuide({
 
 const guide15 = makeArnaqueGuide({
   slug: "/arnaques-finances/sms-frauduleux/",
-  title: "SMS frauduleux : le 33700 et les signalements officiels",
-  h1: "SMS frauduleux : le 33700 et les signalements",
+  title: "SMS suspects : le 33700 et les signalements officiels",
+  h1: "SMS suspects : le 33700 et les signalements",
   h1Highlight: "33700",
-  description: "SMS frauduleux et hameçonnage : le dispositif 33700 et les autres moyens de signalement indiqués par la DGCCRF, l'Arcep et le ministère de l'Économie.",
+  description: "SMS suspects et hameçonnage : le dispositif 33700 et les autres moyens de signalement indiqués par l'Arcep et le ministère de l'Économie.",
   eyebrow: "Arnaques",
   crumbLabel: "SMS frauduleux",
-  lead: "Le dispositif 33700 permet de signaler les SMS et appels frauduleux. Cette page reprend ce qu'en disent la DGCCRF, l'Arcep et le ministère de l'Économie.",
+  lead: "Le dispositif 33700 permet de signaler des SMS, MMS ou appels jugés suspects. Cette page reprend ce qu'en disent l'Arcep et le ministère de l'Économie.",
   contentHtml: `
-<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
 <h2>Ce qu'est l'hameçonnage</h2>
-<p>Dans une <a href="https://www.economie.gouv.fr/particuliers/phishing-hameconnage-filoutage" target="_blank" rel="noopener">page datée du 12 septembre 2025</a>, le ministère de l'Économie définit l'hameçonnage comme une arnaque : un courriel ou un SMS suspect peut être une tentative de dérober des données personnelles.</p>
+<p>Dans une <a href="https://www.economie.gouv.fr/particuliers/phishing-hameconnage-filoutage" target="_blank" rel="noopener">page datée du 3 décembre 2026</a>, le ministère de l'Économie présente l'hameçonnage comme une technique frauduleuse destinée à obtenir des données personnelles.</p>
 
 <h2>Le 33700</h2>
-<p>Selon l’<a href="https://www.arcep.fr/demarches-et-services/sms-appels-et-courriers-electroniques-indesirables-et-ou-frauduleux.html" target="_blank" rel="noopener">Arcep</a>, le dispositif 33700 est un système de signalement qui permet d'alerter gratuitement les opérateurs sur des SMS, MMS ou appels jugés suspects.</p>
-<p>La <a href="https://www.economie.gouv.fr/dgccrf/sms-et-appels-indesirables-le-33-700-facilite-le-signalement-des-numeros-frauduleux" target="_blank" rel="noopener">DGCCRF</a> indique qu'un spam reçu par SMS peut être transféré, sans commentaire, au numéro 33 700, ou signalé sur le site www.33700.fr. Elle précise que le 33 700 ne concerne que les appels frauduleux, et non le démarchage.</p>
+<p>Selon l’<a href="https://www.arcep.fr/demarches-et-services/sms-appels-et-courriers-electroniques-indesirables-et-ou-frauduleux.html" target="_blank" rel="noopener">Arcep</a> (page mise à jour le 10 décembre 2026), le dispositif 33700 est un système de signalement qui permet d'alerter gratuitement les opérateurs sur des SMS, MMS ou appels jugés suspects.</p>
 
-<h2>Les autres signalements</h2>
-<p>Le ministère de l'Économie indique, selon le cas :</p>
+<h2>Les signalements indiqués par le ministère de l'Économie</h2>
+<p>La page du ministère indique, selon le cas :</p>
 <ul>
   <li>pour un courriel suspect : signal-spam.fr ;</li>
   <li>pour un site internet suspect : la plateforme « Phishing Initiative » ;</li>
-  <li>pour un SMS suspect : le 33700.</li>
+  <li>pour un SMS suspect : la plateforme 33 700.</li>
 </ul>
 
 <h2>En cas d'escroquerie</h2>
-<p>Selon service-public.gouv.fr, une victime d'escroquerie peut déposer plainte à la police, à la gendarmerie, ou par courrier auprès du procureur ; pour certaines escroqueries, la plainte peut être déposée en ligne. Le service en ligne THESEE permet de savoir si la plainte en ligne est possible (fiche « Escroquerie », vérifiée le 28 mai 2025).</p>
+<p>Selon service-public.gouv.fr (fiche « Escroquerie », vérifiée le 27 novembre 2026), une victime d'escroquerie peut déposer plainte à la police, à la gendarmerie, ou par courrier auprès du procureur. Pour certaines escroqueries, la plainte peut être déposée en ligne : le service en ligne THESEE permet de savoir si c'est possible.</p>
 <p>Le ministère de la Justice indique le numéro d'Info Escroqueries : 0 805 805 817, appel gratuit depuis la France, du lundi au vendredi de 9 h à 18 h 30.</p>
 
 <h2>Sources</h2>
 <ul>
-  <li>Ministère de l'Économie, <a href="https://www.economie.gouv.fr/particuliers/phishing-hameconnage-filoutage" target="_blank" rel="noopener">page « Phishing (hameçonnage ou filoutage) »</a>, datée du 12 septembre 2025.</li>
-  <li>DGCCRF, <a href="https://www.economie.gouv.fr/dgccrf/sms-et-appels-indesirables-le-33-700-facilite-le-signalement-des-numeros-frauduleux" target="_blank" rel="noopener">« SMS et appels indésirables : le 33 700 facilite le signalement des numéros frauduleux »</a>, 7 mai 2024.</li>
-  <li>Arcep, <a href="https://www.arcep.fr/demarches-et-services/sms-appels-et-courriers-electroniques-indesirables-et-ou-frauduleux.html" target="_blank" rel="noopener">fiche pratique sur les SMS, appels et courriers électroniques indésirables ou frauduleux</a>.</li>
-  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A16378" target="_blank" rel="noopener">fiche « Escroquerie »</a>, vérifiée le 28 mai 2025, et <a href="https://www.service-public.gouv.fr/particuliers/actualites/A15295" target="_blank" rel="noopener">page sur le dépôt de plainte pour escroquerie</a>.</li>
-  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Arnaque, fraude, escroquerie »</a>, consultée le 08/12/2026.</li>
+  <li>Ministère de l'Économie, <a href="https://www.economie.gouv.fr/particuliers/phishing-hameconnage-filoutage" target="_blank" rel="noopener">page « Phishing (hameçonnage ou filoutage) »</a>, datée du 3 décembre 2026.</li>
+  <li>Arcep, <a href="https://www.arcep.fr/demarches-et-services/sms-appels-et-courriers-electroniques-indesirables-et-ou-frauduleux.html" target="_blank" rel="noopener">fiche pratique sur les SMS, appels et courriers électroniques indésirables ou frauduleux</a>, mise à jour le 10 décembre 2026.</li>
+  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1520" target="_blank" rel="noopener">fiche « Escroquerie »</a>, vérifiée le 27 novembre 2026.</li>
+  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Je suis victime d'arnaque, de fraude et d'escroquerie »</a>, mise à jour le 19 décembre 2025.</li>
 </ul>
 <p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Comment signaler un SMS frauduleux ?", r: "La DGCCRF indique qu'un spam reçu par SMS peut être transféré, sans commentaire, au numéro 33 700, ou signalé sur le site www.33700.fr." },
-    { q: "Le 33700 sert-il aussi contre le démarchage ?", r: "Non. La DGCCRF précise que le 33 700 ne concerne que les appels frauduleux, et non le démarchage." }
+    { q: "Où signaler un SMS suspect ?", r: "Le ministère de l'Économie indique de le signaler sur la plateforme 33 700. Selon l'Arcep, ce dispositif permet d'alerter gratuitement les opérateurs sur des SMS, MMS ou appels jugés suspects." }
   ],
   related: [
     { url: "/arnaques-finances/", titre: "Arnaques financières", resume: "Listes noires de l'AMF" },
@@ -824,27 +812,24 @@ const guide16 = makeArnaqueGuide({
   title: "Fraude au faux conseiller bancaire : la définition officielle",
   h1: "Faux conseiller bancaire : la définition officielle",
   h1Highlight: "officielle",
-  description: "Fraude au faux conseiller bancaire : la définition donnée par Cybermalveillance.gouv.fr et le ministère de l'Économie, et les démarches officielles.",
+  description: "Fraude au faux conseiller bancaire : la définition donnée par Cybermalveillance.gouv.fr et les démarches indiquées par les services de l'État.",
   eyebrow: "Arnaques",
   crumbLabel: "Faux conseiller bancaire",
-  lead: "Cybermalveillance.gouv.fr et le ministère de l'Économie décrivent la fraude au faux conseiller bancaire. Cette page reprend leurs définitions et les démarches indiquées par les services de l'État.",
+  lead: "Cybermalveillance.gouv.fr décrit la fraude au faux conseiller bancaire. Cette page reprend sa définition et les démarches indiquées par les services de l'État.",
   contentHtml: `
-<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
 <h2>La définition officielle</h2>
 <p>Selon la <a href="https://www.Cybermalveillance.gouv.fr/medias/2023/01/240208_FicheReflexe_FraudeFauxConseillerBancaire.pdf" target="_blank" rel="noopener">fiche réflexe de Cybermalveillance.gouv.fr</a>, la fraude au faux conseiller bancaire est une forme d'escroquerie dans laquelle l'escroc contacte la victime en prétendant être un agent du service anti-fraude de sa banque, dont il usurpe parfois le numéro, pour lui faire valider des opérations frauduleuses sur ses comptes bancaires.</p>
-<p>Le <a href="https://www.economie.gouv.fr/particuliers/operations-bancaires-distance-protection-securite-risque-fraude-piratage-donnees" target="_blank" rel="noopener">ministère de l'Économie</a> précise que le numéro affiché peut ressembler à celui de l'agence ou du service client.</p>
 
 <h2>En cas d'escroquerie</h2>
-<p>Selon service-public.gouv.fr, une victime d'escroquerie peut déposer plainte à la police, à la gendarmerie, ou par courrier auprès du procureur ; pour certaines escroqueries, la plainte peut être déposée en ligne. Le service en ligne THESEE permet de savoir si la plainte en ligne est possible (fiche « Escroquerie », vérifiée le 28 mai 2025).</p>
+<p>Selon service-public.gouv.fr (fiche « Escroquerie », vérifiée le 27 novembre 2026), une victime d'escroquerie peut déposer plainte à la police, à la gendarmerie, ou par courrier auprès du procureur. Pour certaines escroqueries, la plainte peut être déposée en ligne : le service en ligne THESEE permet de savoir si c'est possible.</p>
 <p>Le ministère de la Justice indique le numéro d'Info Escroqueries : 0 805 805 817, appel gratuit depuis la France, du lundi au vendredi de 9 h à 18 h 30.</p>
 
 <h2>Sources</h2>
 <ul>
   <li>Cybermalveillance.gouv.fr, <a href="https://www.Cybermalveillance.gouv.fr/medias/2023/01/240208_FicheReflexe_FraudeFauxConseillerBancaire.pdf" target="_blank" rel="noopener">fiche réflexe « Fraude au faux conseiller bancaire »</a> (PDF).</li>
-  <li>Ministère de l'Économie, <a href="https://www.economie.gouv.fr/particuliers/operations-bancaires-distance-protection-securite-risque-fraude-piratage-donnees" target="_blank" rel="noopener">page sur la sécurité des opérations bancaires à distance</a>.</li>
-  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A16378" target="_blank" rel="noopener">fiche « Escroquerie »</a>, vérifiée le 28 mai 2025, et <a href="https://www.service-public.gouv.fr/particuliers/actualites/A15295" target="_blank" rel="noopener">page sur le dépôt de plainte pour escroquerie</a>.</li>
-  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Arnaque, fraude, escroquerie »</a>, consultée le 08/12/2026.</li>
+  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1520" target="_blank" rel="noopener">fiche « Escroquerie »</a>, vérifiée le 27 novembre 2026.</li>
+  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Je suis victime d'arnaque, de fraude et d'escroquerie »</a>, mise à jour le 19 décembre 2025.</li>
 </ul>
 <p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
@@ -862,15 +847,14 @@ const guide17 = makeArnaqueGuide({
   title: "Victime d'une escroquerie : les démarches indiquées par l'État",
   h1: "Victime d'une escroquerie : les démarches officielles",
   h1Highlight: "officielles",
-  description: "Victime d'une escroquerie : plainte, plainte en ligne THESEE, signalement Pharos et Info Escroqueries, d'après service-public.gouv.fr et le ministère de la Justice.",
+  description: "Victime d'une escroquerie : plainte, service THESEE, signalement Pharos et Info Escroqueries, d'après service-public.gouv.fr et le ministère de la Justice.",
   eyebrow: "Arnaques",
   crumbLabel: "Victime d'une escroquerie",
   lead: "Service-public.gouv.fr et le ministère de la Justice indiquent les démarches ouvertes à une victime d'escroquerie. Cette page les reprend, datées et attribuées.",
   contentHtml: `
-<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
 <h2>Porter plainte</h2>
-<p>Selon service-public.gouv.fr, une victime d'escroquerie peut déposer plainte à la police, à la gendarmerie, ou par courrier auprès du procureur ; pour certaines escroqueries, la plainte peut être déposée en ligne. Le service en ligne THESEE permet de savoir si la plainte en ligne est possible (fiche « Escroquerie », vérifiée le 28 mai 2025). La même fiche précise que la plainte effectuée sur THESEE est transmise à la Police nationale pour traitement.</p>
+<p>Selon service-public.gouv.fr (fiche « Escroquerie », vérifiée le 27 novembre 2026), une victime d'escroquerie peut déposer plainte à la police, à la gendarmerie, ou par courrier auprès du procureur. Pour certaines escroqueries, la plainte peut être déposée en ligne : le service en ligne THESEE permet de savoir si c'est possible. La même fiche précise que la plainte effectuée sur THESEE est transmise à la Police nationale pour traitement.</p>
 
 <h2>Signaler</h2>
 <p>Le <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">ministère de la Justice</a> indique qu'une personne victime ou témoin d'une infraction sur internet peut faire un signalement sur <a href="https://www.internet-signalement.gouv.fr" target="_blank" rel="noopener">Pharos</a>.</p>
@@ -880,13 +864,13 @@ const guide17 = makeArnaqueGuide({
 
 <h2>Sources</h2>
 <ul>
-  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/actualites/A16378" target="_blank" rel="noopener">fiche « Escroquerie »</a>, vérifiée le 28 mai 2025, et <a href="https://www.service-public.gouv.fr/particuliers/actualites/A15295" target="_blank" rel="noopener">page sur le dépôt de plainte pour escroquerie</a>.</li>
-  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Arnaque, fraude, escroquerie »</a>, consultée le 08/12/2026.</li>
+  <li>Service-public.gouv.fr, <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1520" target="_blank" rel="noopener">fiche « Escroquerie »</a>, vérifiée le 27 novembre 2026.</li>
+  <li>Ministère de la Justice, <a href="https://www.justice.fr/je-suis-victime/atteintes-biens/arnaque-fraude-escroquerie" target="_blank" rel="noopener">page « Je suis victime d'arnaque, de fraude et d'escroquerie »</a>, mise à jour le 19 décembre 2025.</li>
 </ul>
 <p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Où porter plainte pour une escroquerie ?", r: "Selon service-public.gouv.fr, à la police, à la gendarmerie, ou par courrier auprès du procureur. Pour certaines escroqueries commises en ligne, la plainte peut être déposée en ligne sur le service THESEE." },
+    { q: "Où porter plainte pour une escroquerie ?", r: "Selon service-public.gouv.fr, à la police, à la gendarmerie, ou par courrier auprès du procureur. Pour certaines escroqueries, la plainte peut être déposée en ligne : le service THESEE permet de savoir si c'est possible." },
     { q: "Quel est le numéro d'Info Escroqueries ?", r: "Le ministère de la Justice indique le 0 805 805 817, appel gratuit depuis la France, du lundi au vendredi de 9 h à 18 h 30." }
   ],
   related: [
@@ -899,32 +883,35 @@ const guide18 = makeArnaqueGuide({
   title: "Crypto-actifs : liste noire et liste blanche de l'AMF",
   h1: "Crypto-actifs : liste noire et liste blanche de l'AMF",
   h1Highlight: "AMF",
-  description: "Crypto-actifs : la liste noire des sites non autorisés et la liste blanche des prestataires, d'après les publications de l'Autorité des marchés financiers.",
+  description: "Crypto-actifs : qui peut proposer ces services en France depuis juillet 2026, la liste blanche et la liste noire de l'Autorité des marchés financiers.",
   eyebrow: "Arnaques",
   crumbLabel: "Crypto-actifs",
-  lead: "L'Autorité des marchés financiers (AMF) publie une liste noire de sites non autorisés à proposer des crypto-actifs et une liste blanche de prestataires autorisés. Cette page reprend ce qu'en disent ses publications.",
+  lead: "Depuis le 2 juillet 2026, le cadre européen s'applique à tous les prestataires de services sur crypto-actifs. Cette page reprend ce qu'en disent les publications de l'Autorité des marchés financiers (AMF).",
   contentHtml: `
-<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h2>La liste noire</h2>
-<p>L'AMF publie la liste des sites internet proposant illégalement en France des crypto-actifs ou des services sur crypto-actifs. Elle est accessible depuis sa page <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">« Listes noires et mises en garde »</a>.</p>
-<p>L'AMF avertit que ses listes noires ne sont pas exhaustives : un établissement ou une plateforme qui n'y figure pas n'est pas nécessairement fiable pour autant.</p>
+<h2>Qui peut proposer ces services</h2>
+<p>Dans une <a href="https://www.amf-france.org/fr/espace-epargnants/actualites-mises-en-garde/entree-en-application-du-reglement-europeen-mica-quelles-consequences-pour-les-detenteurs-de-cryptos" target="_blank" rel="noopener">page datée du 27 juillet 2026</a>, l'AMF indique que seuls les prestataires de services sur crypto-actifs (PSCA) autorisés peuvent fournir ces services.</p>
+<p>Dans un <a href="https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/crypto-actifs-la-fin-de-la-periode-de-transition-entre-la-loi-pacte-et-le-reglement-europeen-mica" target="_blank" rel="noopener">communiqué du 6 juillet 2026</a>, l'AMF indique que la période transitoire courait jusqu'au 1er juillet 2026 et qu'elle est révolue depuis le 2 juillet. Le cadre européen prévoit une autorisation obligatoire pour offrir des services sur les crypto-actifs.</p>
 
 <h2>La liste blanche</h2>
-<p>Selon l'AMF, pour proposer en France des services sur crypto-actifs, un intermédiaire doit disposer du statut de prestataire de services sur actifs numériques (PSAN) ou de prestataire de services sur crypto-actifs (PSCA). La <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-blanches" target="_blank" rel="noopener">liste blanche</a> recensant ces professionnels est publiée sur son site.</p>
-<p>L'AMF indique que le régime des PSAN est remplacé, depuis le 30 décembre 2024, par un régime européen qui a créé le statut de PSCA, avec une période de transition pour les PSAN enregistrés ou agréés.</p>
+<p>La page du 27 juillet 2026 invite à ne se fier qu'aux sociétés qui figurent sur la <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-blanches" target="_blank" rel="noopener">liste blanche</a> de l'AMF, qu'elle dit régulièrement mise à jour.</p>
+
+<h2>La liste noire</h2>
+<p>La page <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">« Listes noires et mises en garde »</a> de l'AMF propose une liste noire thématique consacrée aux crypto-actifs.</p>
+<p>L'AMF y précise que ses listes ne peuvent pas être exhaustives : une société qui n'y figure pas n'est pas pour autant autorisée.</p>
 
 <h2>Sources</h2>
 <ul>
-  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">Listes noires et mises en garde</a>, page consultée le 08/12/2026.</li>
-  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-blanches" target="_blank" rel="noopener">Listes blanches</a>.</li>
-  <li>AMF, <a href="https://www.amf-france.org/fr/actualites-publications/actualites/lamf-alerte-les-epargnants-sur-limportance-de-consulter-la-liste-blanche-des-prestataires-de" target="_blank" rel="noopener">« L'AMF alerte les épargnants sur l'importance de consulter la liste blanche des PSAN »</a>.</li>
+  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/actualites-mises-en-garde/entree-en-application-du-reglement-europeen-mica-quelles-consequences-pour-les-detenteurs-de-cryptos" target="_blank" rel="noopener">« Entrée en application du règlement européen MiCA : quelles conséquences pour les détenteurs de cryptos ? »</a>, 27 juillet 2026.</li>
+  <li>AMF, <a href="https://www.amf-france.org/fr/actualites-publications/communiques/communiques-de-lamf/crypto-actifs-la-fin-de-la-periode-de-transition-entre-la-loi-pacte-et-le-reglement-europeen-mica" target="_blank" rel="noopener">communiqué sur la fin de la période de transition entre la loi Pacte et le règlement européen MiCA</a>, 6 juillet 2026.</li>
+  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-blanches" target="_blank" rel="noopener">Listes blanches</a>, page consultée le 15/12/2026.</li>
+  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">Listes noires et mises en garde</a>, page consultée le 15/12/2026.</li>
 </ul>
 <p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
   faq: [
-    { q: "Une plateforme absente de la liste noire de l'AMF est-elle fiable ?", r: "Pas nécessairement. L'AMF avertit que ses listes noires ne sont pas exhaustives et qu'une plateforme qui n'y figure pas n'est pas nécessairement fiable pour autant." },
-    { q: "Comment savoir si un prestataire crypto est autorisé en France ?", r: "L'AMF publie une liste blanche des prestataires de services sur actifs numériques (PSAN) et des prestataires de services sur crypto-actifs (PSCA) autorisés." }
+    { q: "Une plateforme absente de la liste noire de l'AMF est-elle autorisée ?", r: "Pas nécessairement. L'AMF précise que ses listes noires ne peuvent pas être exhaustives et qu'une société qui n'y figure pas n'est pas pour autant autorisée." },
+    { q: "Qui peut proposer des services sur crypto-actifs en France ?", r: "Selon l'AMF (page du 27 juillet 2026), seuls les prestataires de services sur crypto-actifs (PSCA) autorisés. La période transitoire est révolue depuis le 2 juillet 2026." }
   ],
   related: [
     { url: "/arnaques-finances/", titre: "Arnaques financières", resume: "Listes noires de l'AMF" },
@@ -942,26 +929,26 @@ const guide19 = makeArnaqueGuide({
   crumbLabel: "Vérifier une autorisation",
   lead: "L'Autorité des marchés financiers (AMF) indique où vérifier qu'un intermédiaire financier est autorisé à exercer en France. Cette page reprend ses indications.",
   contentHtml: `
-<div class="warning"><p><b>Brouillon en cours de relecture</b> : page non publiée. Faits vérifiés le 08/12/2026 à partir des sources listées en bas de page.</p></div>
 
-<h2>Les deux registres indiqués par l'AMF</h2>
-<p>La <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/faire-les-verifications" target="_blank" rel="noopener">page « Vérifier une autorisation » de l'AMF</a> renvoie vers :</p>
+<h2>Les registres indiqués par l'AMF</h2>
+<p>La <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/faire-les-verifications" target="_blank" rel="noopener">page « Vérifier une autorisation » de l'AMF</a>, datée du 27 juillet 2026, renvoie notamment vers :</p>
 <ul>
   <li><a href="https://www.regafi.fr" target="_blank" rel="noopener">Regafi</a>, pour vérifier si un prestataire de services d'investissement est agréé ;</li>
   <li>l’<a href="https://www.orias.fr" target="_blank" rel="noopener">Orias</a>, pour vérifier si un conseiller en investissements financiers est habilité. Selon l'AMF, l'Orias recense l'ensemble des intermédiaires en assurance, banque et finance.</li>
 </ul>
+<p>La même page renvoie aussi aux listes blanches de l'AMF.</p>
 
 <h2>Les usurpations d'identité</h2>
 <p>L'AMF appelle à l'attention lors de cette vérification : des escrocs se font passer pour des acteurs inscrits sur Regafi.</p>
 
 <h2>Les listes noires</h2>
 <p>L'AMF présente ses <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">listes noires</a> comme un autre outil de vérification. Elle précise qu'une société absente des listes noires doit tout de même disposer des autorisations nécessaires pour exercer en France.</p>
-<p>En cas de doute, l'AMF invite à contacter Épargne Info Service au 01 53 45 62 00.</p>
+<p>En cas de doute ou de question, la page de l'AMF indique de contacter AMF Épargne Info Service au 01 53 45 62 00.</p>
 
 <h2>Sources</h2>
 <ul>
-  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/faire-les-verifications" target="_blank" rel="noopener">Vérifier une autorisation</a>, page consultée le 08/12/2026.</li>
-  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">Listes noires et mises en garde</a>, page consultée le 08/12/2026.</li>
+  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/faire-les-verifications" target="_blank" rel="noopener">Vérifier une autorisation</a>, page datée du 27 juillet 2026.</li>
+  <li>AMF, <a href="https://www.amf-france.org/fr/espace-epargnants/proteger-son-epargne/listes-noires-et-mises-en-garde" target="_blank" rel="noopener">Listes noires et mises en garde</a>, page consultée le 15/12/2026.</li>
 </ul>
 <p>Une erreur sur cette page ? Écrivez à <a href="mailto:contact@veillecitoyenne.fr">contact@veillecitoyenne.fr</a>.</p>
 `,
