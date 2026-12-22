@@ -6,8 +6,28 @@
   <atom:link href="https://veillecitoyenne.fr/rss/rappels-alimentaires.xml" rel="self" type="application/rss+xml"/>
   <description>Rappels officiels de rappels alimentaires en France, agrégés depuis RappelConso. Mise à jour en continu.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Tue, 22 Dec 2026 15:55:49 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 21:30:11 GMT</lastBuildDate>
   <generator>Veille Citoyenne</generator>
+  <item>
+    <title>Rôti de porc orloff — Auchan</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24458/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0225/</guid>
+    <pubDate>Tue, 22 Dec 2026 18:36:47 GMT</pubDate>
+    <dc:date>2026-12-22T18:36:47+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Salmonella spp (agent responsable de la salmonellose). Lot : tous les lots vendus en rayon boucherie stand entre le 14/12/2026 au 21/12/2026 inclus. Vendu chez : Uniquement l&apos;hyper de poitiers sud.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/a41c501b-b845-4ed2-b154-b4dcbd7f9300.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Parepous 180g et 200g — Delices de guyane</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24461/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0228/</guid>
+    <pubDate>Tue, 22 Dec 2026 16:06:48 GMT</pubDate>
+    <dc:date>2026-12-22T16:06:48+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots (DDM 01/02/2027). Vendu chez : Cf : liste des points de vente.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/47f556f3-0081-4642-be63-91a346e634fb.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Foie gras canard entier 190 gr et 350 gr, terrine au roquefort, terrine de canard, terrine de chevreuil, terrine de lapin, terrine de lièvre, terrine de porc aux olives, terrine de porc aux poireaux, terrine de sanglier — La drosera gourmande</title>
     <link>https://rappel.conso.gouv.fr/fiche-rappel/24398/interne</link>
@@ -487,26 +507,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Défaut de fabrication, défaut d&apos;étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement. Lot : tous les lots. Vendu chez : Covifruit - olivet, epicerie entre nous et blois -, art et gourmandise - salbris, ferme du lieu neuf - romorantin, ferme des poulardieres - thoury, station eni - chomont, epicerie st marie - sully/loire, epicerie chez jen - muides/loire.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/a1839a66-ddc7-4f88-8b63-05ebdcf2dc2f.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Aoc touraine chenonceaux - 2024 - le cerf - domaine les braconniers — Aoc touraine chenonceaux - 2024 - le cerf - domaine les braconniers</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24361/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0132/</guid>
-    <pubDate>Thu, 10 Dec 2026 15:20:02 GMT</pubDate>
-    <dc:date>2026-12-10T15:20:02+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Inertes (verre, métal, plastique, papier, textile…)|blessures. Lot : l202407. Vendu chez : Distributeurs en restauration, échantillons pour presse ou commerce, dégustation caveau de vente. un échantillon en belgique cf pj.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/23b1f8b5-d5c7-419b-8988-3967e235bf02.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Plats cuisinés à base de gibier delices de sologne — Délices de sologne</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24362/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0133/</guid>
-    <pubDate>Thu, 10 Dec 2026 15:11:17 GMT</pubDate>
-    <dc:date>2026-12-10T15:11:17+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Défaut de fabrication, défaut d&apos;étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement. Lot : tous les lots. Vendu chez : Covifruit - olivet, epicerie entre nous et blois -, art et gourmandise - salbris, ferme du lieu neuf - romorantin, ferme des poulardieres - thoury, station eni - chamont, epicerie st marie - sully/loire, epicerie chez jenn - muides/loire.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/1f71fedb-6dbf-47e8-b468-b6eeda8e52d9.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
