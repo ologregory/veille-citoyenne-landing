@@ -6,8 +6,38 @@
   <atom:link href="https://veillecitoyenne.fr/rss/rappels-alimentaires.xml" rel="self" type="application/rss+xml"/>
   <description>Rappels officiels de rappels alimentaires en France, agrégés depuis RappelConso. Mise à jour en continu.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Wed, 23 Dec 2026 11:32:47 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 19:02:48 GMT</lastBuildDate>
   <generator>Veille Citoyenne</generator>
+  <item>
+    <title>Bacon</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24482/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0249/</guid>
+    <pubDate>Wed, 23 Dec 2026 15:56:10 GMT</pubDate>
+    <dc:date>2026-12-23T15:56:10+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Listeria monocytogenes (agent responsable de la listériose). Lot : vendu entre le 14/12/26 et le 18/12/26. Vendu chez : Carrefour tourville la riviere.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/15ee8d89-5e3d-4358-9035-0b88503348ce.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Parepous 180g et 200g — Delices de guyane</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24483/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0250/</guid>
+    <pubDate>Wed, 23 Dec 2026 14:24:18 GMT</pubDate>
+    <dc:date>2026-12-23T14:24:18+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Défaut de fabrication, défaut d&apos;étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement. Lot : tous les lots (DDM 01/02/2027). Vendu chez : Cf : liste des points de vente.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/a8e2d4db-b75c-4ab9-ab16-c08dde5d9e16.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Porte-clés en peluche — Olli ella</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24469/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0236/</guid>
+    <pubDate>Wed, 23 Dec 2026 12:55:12 GMT</pubDate>
+    <dc:date>2026-12-23T12:55:12+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Étouffement. Lot : porte-clés peluche - lamby pookie; porte-clés peluche - lamby pip; porte-clés peluche - fox finnley; porte-clés peluche - cat nox; porte-clés peluche - bunny twiggy; porte-clés peluche - bunny flopsy. Vendu chez : Lina et compagnie – www.linaetcompagnie.com.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/dd64c2cc-3043-49a3-9416-2554d649b3b1.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Confiserie à la noix de coco — Disneyland paris</title>
     <link>https://rappel.conso.gouv.fr/fiche-rappel/24467/interne</link>
@@ -87,16 +117,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Salmonella spp (agent responsable de la salmonellose). Lot : tous les lots vendus en rayon boucherie stand entre le 14/12/2026 au 21/12/2026 inclus. Vendu chez : Uniquement l&apos;hyper de poitiers sud.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/a41c501b-b845-4ed2-b154-b4dcbd7f9300.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Parepous 180g et 200g — Delices de guyane</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24461/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0228/</guid>
-    <pubDate>Tue, 22 Dec 2026 16:06:48 GMT</pubDate>
-    <dc:date>2026-12-22T16:06:48+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les lots (DDM 01/02/2027). Vendu chez : Cf : liste des points de vente.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/47f556f3-0081-4642-be63-91a346e634fb.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Foie gras canard entier 190 gr et 350 gr, terrine au roquefort, terrine de canard, terrine de chevreuil, terrine de lapin, terrine de lièvre, terrine de porc aux olives, terrine de porc aux poireaux, terrine de sanglier — La drosera gourmande</title>
@@ -487,26 +507,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Autre risque. Lot : f029-d003 (DLC 01/08/2027); f082-d004 (DLC 01/10/2027); f090-d004 (DLC 01/10/2027). Vendu chez : Leclerc lagord.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/40a8e3e7-fecc-42a1-8be5-5eeaa1545e8a.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Nems porc40g — Papylee</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24380/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0148/</guid>
-    <pubDate>Fri, 11 Dec 2026 14:11:19 GMT</pubDate>
-    <dc:date>2026-12-11T14:11:19+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Substances allergisantes non déclarées. Lot : . Vendu chez : Leclerc, auchan, carrefour, superu, monoprix, intermarché.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/e48e930d-2201-4656-a16f-d1453378558b.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Gummies 30mg pomme / myrtille / coca / fraise -- gummies 10mg cola / blackberry / cola / apple</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24336/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0107/</guid>
-    <pubDate>Fri, 11 Dec 2026 08:51:21 GMT</pubDate>
-    <dc:date>2026-12-11T08:51:21+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Autre risque. Lot : n°gp260472090426 - gm260472090426 - gc260472090426. Vendu chez : France entière.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/e0946504-bf31-4a7b-9cb4-502cd8257b9a.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
