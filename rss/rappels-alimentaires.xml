@@ -6,8 +6,18 @@
   <atom:link href="https://veillecitoyenne.fr/rss/rappels-alimentaires.xml" rel="self" type="application/rss+xml"/>
   <description>Rappels officiels de rappels alimentaires en France, agrégés depuis RappelConso. Mise à jour en continu.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Thu, 24 Dec 2026 17:18:59 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 22:59:08 GMT</lastBuildDate>
   <generator>Veille Citoyenne</generator>
+  <item>
+    <title>Chips saveur truffe — Netto</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24497/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0264/</guid>
+    <pubDate>Thu, 24 Dec 2026 19:02:53 GMT</pubDate>
+    <dc:date>2026-12-24T19:02:53+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Autres contaminants chimiques. Lot : 204l2 - tout horaire (DDM 20/03/2027). Vendu chez : Netto.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/2a27908b-59ab-4351-8ab0-6526cfa07d79.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Multifit aliment oiseau du ciel 1 kg 4047777138952 — Multifit</title>
     <link>https://rappel.conso.gouv.fr/fiche-rappel/24453/interne</link>
@@ -497,16 +507,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Substances allergisantes non déclarées. Lot : . Vendu chez : Voir liste des commerces.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/2ce8188a-d522-4f21-9591-737edcc80bb6.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Boudin blancs forestier — La montlouisienne</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24440/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0208/</guid>
-    <pubDate>Mon, 21 Dec 2026 13:59:28 GMT</pubDate>
-    <dc:date>2026-12-21T13:59:28+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Inertes (verre, métal, plastique, papier, textile…)|étouffement. Lot : 490426 (DLC 19/12/2026). Vendu chez : Limoujoux, casanovas, boucherie gallais, lkb (descartes).</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/92b00420-3158-4b77-a1f2-f2c63b719024.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
