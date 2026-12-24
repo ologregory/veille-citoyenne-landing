@@ -6,8 +6,38 @@
   <atom:link href="https://veillecitoyenne.fr/rss/rappels-alimentaires.xml" rel="self" type="application/rss+xml"/>
   <description>Rappels officiels de rappels alimentaires en France, agrégés depuis RappelConso. Mise à jour en continu.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Thu, 24 Dec 2026 00:24:56 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 08:54:52 GMT</lastBuildDate>
   <generator>Veille Citoyenne</generator>
+  <item>
+    <title>Rotis de canard / chapon / pintade - farce de volaille forestiere / foie gras / miel agrumes</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24468/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0235/</guid>
+    <pubDate>Thu, 24 Dec 2026 08:59:25 GMT</pubDate>
+    <dc:date>2026-12-24T08:59:25+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Salmonella spp (agent responsable de la salmonellose). Lot : 26349 (DLC 23/12/2026). Vendu chez : Ce cavac marcy volailles.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/a88195cc-3c5b-42ad-b553-edaef0db5c15.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Terrine de chevreuil aux cepes</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24486/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0253/</guid>
+    <pubDate>Thu, 24 Dec 2026 08:57:49 GMT</pubDate>
+    <dc:date>2026-12-24T08:57:49+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Substances allergisantes non déclarées. Lot : . Vendu chez : Magasins u.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/8114852f-daca-4be6-8e17-ad5203aca72b.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Croissants rolls frais emballes</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24488/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0255/</guid>
+    <pubDate>Thu, 24 Dec 2026 08:48:58 GMT</pubDate>
+    <dc:date>2026-12-24T08:48:58+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Substances allergisantes non déclarées. Lot : . Vendu chez : Magasins u.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/40aea48b-4c08-4e24-bfb7-c2064dbfac65.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Bacon</title>
     <link>https://rappel.conso.gouv.fr/fiche-rappel/24482/interne</link>
@@ -477,36 +507,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Blessures. Lot : 230002 (DDM 26/01/2027); 225002 (DDM 08/07/2027). Vendu chez : Le fourgon, chronodrive.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/9e2f0bbd-08c8-4685-bee5-c2af3f28a380.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Pâtes alphabet — Le fourgon</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24379/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0147/</guid>
-    <pubDate>Fri, 11 Dec 2026 17:20:57 GMT</pubDate>
-    <dc:date>2026-12-11T17:20:57+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Blessures. Lot : 350014 (DDM 30/09/2028). Vendu chez : Le fourgon, chronodrive.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/bf17183d-8cc4-4338-a1e0-2c1cd612fb66.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Hache a cuisiner a la dinde — Maitre coq</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24376/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0144/</guid>
-    <pubDate>Fri, 11 Dec 2026 16:02:17 GMT</pubDate>
-    <dc:date>2026-12-11T16:02:17+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Salmonella spp (agent responsable de la salmonellose). Lot : 26341 (DLC 20/12/2026). Vendu chez : Auchan, e.leclerc, intermarché, système u.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/d4953984-43b2-41ae-bc85-7c0f3b102aa0.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Bloc de foie gras de canard mi-cuit — Ernest soulard</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24381/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0149/</guid>
-    <pubDate>Fri, 11 Dec 2026 15:01:03 GMT</pubDate>
-    <dc:date>2026-12-11T15:01:03+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Autre risque. Lot : f029-d003 (DLC 01/08/2027); f082-d004 (DLC 01/10/2027); f090-d004 (DLC 01/10/2027). Vendu chez : Leclerc lagord.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/40a8e3e7-fecc-42a1-8be5-5eeaa1545e8a.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
