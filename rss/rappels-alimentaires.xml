@@ -6,8 +6,38 @@
   <atom:link href="https://veillecitoyenne.fr/rss/rappels-alimentaires.xml" rel="self" type="application/rss+xml"/>
   <description>Rappels officiels de rappels alimentaires en France, agrégés depuis RappelConso. Mise à jour en continu.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Wed, 30 Dec 2026 11:56:31 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 23:33:09 GMT</lastBuildDate>
   <generator>Veille Citoyenne</generator>
+  <item>
+    <title>Auchan la cocina en espana tortilla chorizo 500g — Auchan</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24535/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0156/</guid>
+    <pubDate>Wed, 30 Dec 2026 15:56:03 GMT</pubDate>
+    <dc:date>2026-12-30T15:56:03+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les numéros inscrits à la suite de la dlc du 02/02/27 (DLC 02/02/2027). Vendu chez : Auchan.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/619dca1d-22e5-49b7-8678-b494c9a06bfc.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Soupes de poisson artisanale 890g — La fabrique chez vincent</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24533/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0299/</guid>
+    <pubDate>Wed, 30 Dec 2026 15:17:08 GMT</pubDate>
+    <dc:date>2026-12-30T15:17:08+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Bacillus cereus|clostridium botulinum (agent responsable du botulisme)|escherichia coli|listeria monocytogenes (agent responsable de la listériose)|salmonella spp (agent responsable de la salmonellose)|staphylococcus aureus (agent responsable d&apos;intoxination staphylococcique). Lot : 633616019 (DDM 01/12/2028). Vendu chez : E. leclerc soustons.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/6228e724-b408-4c3c-93e6-5e8da7eed53a.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Civet de biche — Maison ginisty</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24534/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0300/</guid>
+    <pubDate>Wed, 30 Dec 2026 14:48:30 GMT</pubDate>
+    <dc:date>2026-12-30T14:48:30+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Défaut de fabrication, défaut d&apos;étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement. Lot : tous lots fabriqués ayant une ddm jusqu&apos;au 31/12/2030. (DDM 31/12/2030). Vendu chez : Vendu en remise directe par la boucherie ginisty et sur bienmanger.com.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/e3fa8a41-195d-47de-aa98-439c4b473589.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Terrines — Les gourmets du perche</title>
     <link>https://rappel.conso.gouv.fr/fiche-rappel/24530/interne</link>
@@ -27,16 +57,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Salmonella spp (agent responsable de la salmonellose). Lot : 08/12/2026 (DLC 23/12/2026). Vendu chez : Magasin de producteur l&apos;arc paysan le teil, magasin de producteurs la chèvre et le chou villeneuve de berg,.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/0cbb86df-4058-4c0e-ab20-53c6dbf1a7e7.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Auchan la cocina en espana tortilla chorizo 500g — Auchan</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24527/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0156/</guid>
-    <pubDate>Wed, 30 Dec 2026 09:20:12 GMT</pubDate>
-    <dc:date>2026-12-30T09:20:12+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : . Vendu chez : Auchan.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/a2fbaee5-a155-4e73-a900-04b702497f3c.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Salade de harengs — Saint nicolas gourmet</title>
@@ -487,26 +507,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Toxines endogènes : histamine. Lot : date d&apos;emballage au 07/12/2026 (DLC 12/12/2026). Vendu chez : Super u carpentras.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/fef3692c-e0d6-48ad-8c65-2b1c473efa7a.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Rotis de canard / chapon / pintade - farce de volaille forestiere / foie gras / miel agrumes</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24468/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0235/</guid>
-    <pubDate>Thu, 24 Dec 2026 08:59:25 GMT</pubDate>
-    <dc:date>2026-12-24T08:59:25+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Salmonella spp (agent responsable de la salmonellose). Lot : 26349 (DLC 23/12/2026). Vendu chez : Ce cavac marcy volailles.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/a88195cc-3c5b-42ad-b553-edaef0db5c15.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Terrine de chevreuil aux cepes</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24486/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0253/</guid>
-    <pubDate>Thu, 24 Dec 2026 08:57:49 GMT</pubDate>
-    <dc:date>2026-12-24T08:57:49+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Substances allergisantes non déclarées. Lot : . Vendu chez : Magasins u.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/8114852f-daca-4be6-8e17-ad5203aca72b.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
