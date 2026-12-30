@@ -6,8 +6,48 @@
   <atom:link href="https://veillecitoyenne.fr/rss/rappels-alimentaires.xml" rel="self" type="application/rss+xml"/>
   <description>Rappels officiels de rappels alimentaires en France, agrégés depuis RappelConso. Mise à jour en continu.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Wed, 30 Dec 2026 02:45:27 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 11:56:31 GMT</lastBuildDate>
   <generator>Veille Citoyenne</generator>
+  <item>
+    <title>Terrines — Les gourmets du perche</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24530/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0296/</guid>
+    <pubDate>Wed, 30 Dec 2026 10:10:45 GMT</pubDate>
+    <dc:date>2026-12-30T10:10:45+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Autre risque. Lot : tous les lots (DLC 01/05/2028). Vendu chez : 61 degrés l&apos;aigle, tout frais tout fruits à mortagne au perche.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/de111ad6-1eec-4438-987f-d9fb438b2d6f.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Godiveaux de porc — Gaec du serre de courpatas</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24519/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0286/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:51:24 GMT</pubDate>
+    <dc:date>2026-12-30T09:51:24+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Salmonella spp (agent responsable de la salmonellose). Lot : 08/12/2026 (DLC 23/12/2026). Vendu chez : Magasin de producteur l&apos;arc paysan le teil, magasin de producteurs la chèvre et le chou villeneuve de berg,.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/0cbb86df-4058-4c0e-ab20-53c6dbf1a7e7.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Auchan la cocina en espana tortilla chorizo 500g — Auchan</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24527/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0156/</guid>
+    <pubDate>Wed, 30 Dec 2026 09:20:12 GMT</pubDate>
+    <dc:date>2026-12-30T09:20:12+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : . Vendu chez : Auchan.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/a2fbaee5-a155-4e73-a900-04b702497f3c.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Salade de harengs — Saint nicolas gourmet</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24524/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0291/</guid>
+    <pubDate>Wed, 30 Dec 2026 08:31:08 GMT</pubDate>
+    <dc:date>2026-12-30T08:31:08+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Listeria monocytogenes (agent responsable de la listériose). Lot : dlc 31/12/2026 dlc 03/01/2027 (DLC 31/12/2026). Vendu chez : Intermarche les saverney, drapeau et universite.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/a7c0ff24-f187-4c17-93f5-293cab8d4790.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Les haricots verts très fins bio surgelés 600g franprix — Franprix</title>
     <link>https://rappel.conso.gouv.fr/fiche-rappel/24529/interne</link>
@@ -467,46 +507,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Substances allergisantes non déclarées. Lot : . Vendu chez : Magasins u.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/8114852f-daca-4be6-8e17-ad5203aca72b.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Croissants rolls frais emballes</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24488/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0255/</guid>
-    <pubDate>Thu, 24 Dec 2026 08:48:58 GMT</pubDate>
-    <dc:date>2026-12-24T08:48:58+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Substances allergisantes non déclarées. Lot : . Vendu chez : Magasins u.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/40aea48b-4c08-4e24-bfb7-c2064dbfac65.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Bacon</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24482/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0249/</guid>
-    <pubDate>Wed, 23 Dec 2026 15:56:10 GMT</pubDate>
-    <dc:date>2026-12-23T15:56:10+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Listeria monocytogenes (agent responsable de la listériose). Lot : vendu entre le 14/12/26 et le 18/12/26. Vendu chez : Carrefour tourville la riviere.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/15ee8d89-5e3d-4358-9035-0b88503348ce.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Parepous 180g et 200g — Delices de guyane</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24483/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0250/</guid>
-    <pubDate>Wed, 23 Dec 2026 14:24:18 GMT</pubDate>
-    <dc:date>2026-12-23T14:24:18+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Défaut de fabrication, défaut d&apos;étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement. Lot : tous les lots (DDM 01/02/2027). Vendu chez : Cf : liste des points de vente.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/a8e2d4db-b75c-4ab9-ab16-c08dde5d9e16.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Porte-clés en peluche — Olli ella</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24469/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0236/</guid>
-    <pubDate>Wed, 23 Dec 2026 12:55:12 GMT</pubDate>
-    <dc:date>2026-12-23T12:55:12+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Étouffement. Lot : porte-clés peluche - lamby pookie; porte-clés peluche - lamby pip; porte-clés peluche - fox finnley; porte-clés peluche - cat nox; porte-clés peluche - bunny twiggy; porte-clés peluche - bunny flopsy. Vendu chez : Lina et compagnie – www.linaetcompagnie.com.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/dd64c2cc-3043-49a3-9416-2554d649b3b1.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
