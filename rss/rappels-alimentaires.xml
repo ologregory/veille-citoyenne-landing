@@ -6,8 +6,28 @@
   <atom:link href="https://veillecitoyenne.fr/rss/rappels-alimentaires.xml" rel="self" type="application/rss+xml"/>
   <description>Rappels officiels de rappels alimentaires en France, agrégés depuis RappelConso. Mise à jour en continu.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Thu, 31 Dec 2026 09:29:53 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 17:57:24 GMT</lastBuildDate>
   <generator>Veille Citoyenne</generator>
+  <item>
+    <title>Huître de normandie igp n°4 (1,5kg) — -</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24544/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0308/</guid>
+    <pubDate>Thu, 31 Dec 2026 15:07:26 GMT</pubDate>
+    <dc:date>2026-12-31T15:07:26+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Anomalie d&apos;étiquetage. Lot : - (DLC 23/01/2027). Vendu chez : Certains supermarchés lidl. voir la liste en pièce jointe..</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/284b2a14-7c5d-4023-9952-f3d78dad81dd.jpg" type="image/jpeg" length="0"/>
+  </item>
+  <item>
+    <title>Filety sledziowe — Seko</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24540/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0304/</guid>
+    <pubDate>Thu, 31 Dec 2026 11:44:26 GMT</pubDate>
+    <dc:date>2026-12-31T11:44:26+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Listeria monocytogenes (agent responsable de la listériose). Lot : 327k0 (DLC 21/02/2027). Vendu chez : Voir fichier distribution.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/ed88890b-cc4a-4f78-984f-72cead92fcfa.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Samoussa poulet — Hoa nam</title>
     <link>https://rappel.conso.gouv.fr/fiche-rappel/24537/interne</link>
@@ -17,16 +37,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Salmonella spp (agent responsable de la salmonellose). Lot : 120827 (DDM 12/08/2027). Vendu chez : Voir fichier liste des clients retrait-rappel 11-12-2026.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/528ed543-f106-4695-a9dd-35f5120c2d34.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Auchan la cocina en espana tortilla chorizo 500g — Auchan</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24535/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0156/</guid>
-    <pubDate>Wed, 30 Dec 2026 15:56:03 GMT</pubDate>
-    <dc:date>2026-12-30T15:56:03+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Clostridium botulinum (agent responsable du botulisme). Lot : tous les numéros inscrits à la suite de la dlc du 02/02/27 (DLC 02/02/2027). Vendu chez : Auchan.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/619dca1d-22e5-49b7-8678-b494c9a06bfc.jpg" type="image/jpeg" length="0"/>
   </item>
   <item>
     <title>Soupes de poisson artisanale 890g — La fabrique chez vincent</title>
@@ -497,16 +507,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Aflatoxines. Lot : . Vendu chez : Clients professionnels.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/127db046-b364-446b-97d3-cbda59ef251a.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Mais avis nature — Avis nature</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24471/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0238/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:29:27 GMT</pubDate>
-    <dc:date>2026-12-24T09:29:27+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Aflatoxines. Lot : . Vendu chez : Clients professionnels.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/2ccd85ea-a505-491c-a145-ec26e094ecb6.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
