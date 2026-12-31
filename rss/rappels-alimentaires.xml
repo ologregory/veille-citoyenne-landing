@@ -6,8 +6,18 @@
   <atom:link href="https://veillecitoyenne.fr/rss/rappels-alimentaires.xml" rel="self" type="application/rss+xml"/>
   <description>Rappels officiels de rappels alimentaires en France, agrégés depuis RappelConso. Mise à jour en continu.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Thu, 31 Dec 2026 17:57:24 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 23:40:27 GMT</lastBuildDate>
   <generator>Veille Citoyenne</generator>
+  <item>
+    <title>Saint-nectaire laitier — Nos regions ont du talent</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24547/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0311/</guid>
+    <pubDate>Thu, 31 Dec 2026 18:27:53 GMT</pubDate>
+    <dc:date>2026-12-31T18:27:53+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Listeria monocytogenes (agent responsable de la listériose). Lot : . Vendu chez : Leclerc vitrolles.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/5add68a4-3c18-40e3-93f4-d80e96e41a7f.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Huître de normandie igp n°4 (1,5kg) — -</title>
     <link>https://rappel.conso.gouv.fr/fiche-rappel/24544/interne</link>
@@ -497,16 +507,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Aflatoxines. Lot : . Vendu chez : Clients professionnels.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/89814c20-7755-4c63-8ebf-16d9ec8ba6c0.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Mais regal — Regal</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24472/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0239/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:30:01 GMT</pubDate>
-    <dc:date>2026-12-24T09:30:01+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Aflatoxines. Lot : . Vendu chez : Clients professionnels.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/127db046-b364-446b-97d3-cbda59ef251a.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
