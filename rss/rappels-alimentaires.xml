@@ -6,8 +6,18 @@
   <atom:link href="https://veillecitoyenne.fr/rss/rappels-alimentaires.xml" rel="self" type="application/rss+xml"/>
   <description>Rappels officiels de rappels alimentaires en France, agrégés depuis RappelConso. Mise à jour en continu.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Thu, 31 Dec 2026 01:05:29 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 09:29:53 GMT</lastBuildDate>
   <generator>Veille Citoyenne</generator>
+  <item>
+    <title>Samoussa poulet — Hoa nam</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24537/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0302/</guid>
+    <pubDate>Thu, 31 Dec 2026 08:49:00 GMT</pubDate>
+    <dc:date>2026-12-31T08:49:00+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Salmonella spp (agent responsable de la salmonellose). Lot : 120827 (DDM 12/08/2027). Vendu chez : Voir fichier liste des clients retrait-rappel 11-12-2026.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/528ed543-f106-4695-a9dd-35f5120c2d34.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Auchan la cocina en espana tortilla chorizo 500g — Auchan</title>
     <link>https://rappel.conso.gouv.fr/fiche-rappel/24535/interne</link>
@@ -497,16 +507,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Aflatoxines. Lot : . Vendu chez : Clients professionnels.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/2ccd85ea-a505-491c-a145-ec26e094ecb6.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Filets de maquereaux — Super u carpentras</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24495/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0262/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:10:21 GMT</pubDate>
-    <dc:date>2026-12-24T09:10:21+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Toxines endogènes : histamine. Lot : date d&apos;emballage au 07/12/2026 (DLC 12/12/2026). Vendu chez : Super u carpentras.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/fef3692c-e0d6-48ad-8c65-2b1c473efa7a.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
