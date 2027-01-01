@@ -6,8 +6,18 @@
   <atom:link href="https://veillecitoyenne.fr/rss/rappels-alimentaires.xml" rel="self" type="application/rss+xml"/>
   <description>Rappels officiels de rappels alimentaires en France, agrégés depuis RappelConso. Mise à jour en continu.</description>
   <language>fr-FR</language>
-  <lastBuildDate>Fri, 01 Jan 2027 16:45:13 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 23:44:38 GMT</lastBuildDate>
   <generator>Veille Citoyenne</generator>
+  <item>
+    <title>Graine de lin 650g metro chef — Metro chef</title>
+    <link>https://rappel.conso.gouv.fr/fiche-rappel/24549/interne</link>
+    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2027-01-0001/</guid>
+    <pubDate>Fri, 01 Jan 2027 17:30:15 GMT</pubDate>
+    <dc:date>2027-01-01T17:30:15+00:00T00:00:00+01:00</dc:date>
+    <category>Rappels alimentaires</category>
+    <description>Rappel Autres contaminants chimiques. Lot : p230718 (DDM 01/02/2029). Vendu chez : Metro france.</description>
+    <enclosure url="https://rappel.conso.gouv.fr/image/532282d7-4eba-4beb-8454-1b6d3fab073c.jpg" type="image/jpeg" length="0"/>
+  </item>
   <item>
     <title>Saint-nectaire laitier — Nos regions ont du talent</title>
     <link>https://rappel.conso.gouv.fr/fiche-rappel/24547/interne</link>
@@ -497,16 +507,6 @@
     <category>Rappels alimentaires</category>
     <description>Rappel Aflatoxines. Lot : . Vendu chez : Clients professionnels.</description>
     <enclosure url="https://rappel.conso.gouv.fr/image/3deec5ae-335c-44c3-b658-d006df7b8077.jpg" type="image/jpeg" length="0"/>
-  </item>
-  <item>
-    <title>Capremis equil initi / tradiponte perfo ini gr / tradiponte perfo ini fa — Evialis</title>
-    <link>https://rappel.conso.gouv.fr/fiche-rappel/24473/interne</link>
-    <guid isPermaLink="false">https://veillecitoyenne.fr/rappels-alimentaires/fiche/2026-12-0240/</guid>
-    <pubDate>Thu, 24 Dec 2026 09:30:38 GMT</pubDate>
-    <dc:date>2026-12-24T09:30:38+00:00T00:00:00+01:00</dc:date>
-    <category>Rappels alimentaires</category>
-    <description>Rappel Aflatoxines. Lot : . Vendu chez : Clients professionnels.</description>
-    <enclosure url="https://rappel.conso.gouv.fr/image/89814c20-7755-4c63-8ebf-16d9ec8ba6c0.jpg" type="image/jpeg" length="0"/>
   </item>
 </channel>
 </rss>
